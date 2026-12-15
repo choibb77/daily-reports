@@ -1,6 +1,40 @@
 {
   "reports": [
     {
+      "date": "2026-12-16",
+      "generated_at": "2026-12-16T08:00+09:00",
+      "events": 1,
+      "imminent": 3,
+      "up": 11,
+      "down": 3,
+      "signals": [
+        {
+          "name": "하나금융지주",
+          "group": "코스피",
+          "label": "구름대 아래로 이탈 임박",
+          "kind": "imminent"
+        },
+        {
+          "name": "현대모비스",
+          "group": "코스피",
+          "label": "아래에서 구름대 진입",
+          "kind": "event"
+        },
+        {
+          "name": "폴라리스오피스",
+          "group": "코스닥",
+          "label": "구름대 위로 돌파 임박",
+          "kind": "imminent"
+        },
+        {
+          "name": "유비벨록스",
+          "group": "코스닥",
+          "label": "아래에서 구름대 진입 임박",
+          "kind": "imminent"
+        }
+      ]
+    },
+    {
       "date": "2026-12-15",
       "generated_at": "2026-12-15T10:17+09:00",
       "events": 2,
