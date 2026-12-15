@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ko"><head><meta name="robots" content="noindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 트렌드 데일리 | 2026-09-09</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f8;color:#1c2938;font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif;font-size:16px;line-height:1.75}
+main{max-width:960px;margin:auto;padding:32px 22px 60px}header{border-bottom:4px solid #2856a3;margin-bottom:30px;padding-bottom:20px}
+h1{font-size:30px;line-height:1.35;margin:6px 0 18px}h2{font-size:23px;margin:36px 0 15px}h3{font-size:20px;line-height:1.5;margin:3px 0 10px}
+p{margin:10px 0;overflow-wrap:anywhere}a{color:#174f9c;text-underline-offset:3px;overflow-wrap:anywhere}article{background:#fff;border:1px solid #dce2eb;border-radius:12px;padding:24px;margin:18px 0}
+.meta{font-size:14px;color:#526278}.tag{font-size:13px;color:#174f9c;font-weight:700}.note{background:#e9eff9;border-left:4px solid #5176ad;padding:13px 17px;margin:18px 0}
+.sources{font-size:14px;border-top:1px solid #e2e7ef;padding-top:12px}.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;background:#fff;font-size:14px}th,td{text-align:left;border:1px solid #d6deea;padding:10px;vertical-align:top}th{background:#e6edf8}ul{padding-left:22px}li{margin:12px 0}footer{margin-top:35px;border-top:1px solid #d6deea;padding-top:15px;font-size:13px;color:#526278}
+@media(max-width:600px){main{padding:20px 14px 40px}h1{font-size:25px}article{padding:18px}h2{font-size:21px}h3{font-size:18px}}
+@media print{body{background:white}main{max-width:none;padding:0}article{break-inside:avoid}a{color:#222}}
+</style></head><body><main><header><p class="tag">검증과 활용 중심의 아침 보고서</p>
+<h1>🤖 AI 트렌드 데일리 | 2026-09-09</h1><p>이미지 편집, GitHub 도움말 검색, AI가 제시한 수학 증명을 오늘의 핵심으로 골랐습니다. 상세 읽을거리에는 언어 모델의 입력 참조를 살펴보는 도구와 실험실 반복 측정 자동화 사례를 담았습니다.</p>
+<p class="meta">작성 기준: 2026-09-09 07:22 KST · 최근 72시간 후보 33개 · 선정 5개</p></header>
+<div class="note">활성 출처 12곳 중 11곳 수집 성공, 1곳 실패. 최근 72시간 후보 33개에서 5개를 선정했습니다. arXiv는 수집 주소 설정 오류로 수집하지 못했고 자동 검증도 실행되지 않았습니다. 선정 연구는 발표자의 논문·저장소를 직접 확인했습니다. Last Week in AI는 주간 점검에만 사용했습니다.</div>
+<h2>오늘의 핵심 소식</h2>
+<article id="item-1"><p class="tag">공식 발표·이미지 편집 · 공식 발표·사용 문서·API 가격표 대조</p>
+<h3>1. ChatGPT가 스케치와 이미지 댓글로 수정 위치를 받습니다</h3><p class="meta">공식 발표 2026-09-08 · ChatGPT·ChatGPT Work·Codex의 전 요금제에 순차 배포 안내</p>
+<p><strong>핵심</strong> — OpenAI가 ChatGPT Images 2.5를 공개했습니다. 대강 그린 배치나 이미지 위 댓글로 원하는 구도와 수정할 곳을 전달하는 기능이 추가됐습니다.</p>
+<p><strong>의미</strong> — 홍보물의 문구·배경만 바꾸거나 같은 제품으로 여러 시안을 만들 때, 유지할 요소와 고칠 부분을 나눠 요청할 수 있습니다.</p>
+<p><strong>확인</strong> — 9월 8일부터 전 요금제에 순차 배포한다는 공식 발표이며, 편집 일관성과 속도 개선은 직접 시험하지 않았습니다.</p>
+<p>발표는 여러 번 수정해도 피사체와 기존 편집을 더 잘 유지한다고 설명합니다. API에는 일반적인 생성용 Flare와 정밀 편집용 Sunburst를 함께 발표했습니다. 후자는 생성 시간이 더 길다고 안내합니다.</p><p><strong>어디에 쓸까</strong> — ChatGPT에서 @Sketch로 구도를 그리거나, 이미지 댓글에 바꿀 부분과 유지할 부분을 적습니다. 실제 메뉴 노출은 순차 배포 상태에 따라 확인해야 합니다.</p>
+<p><strong>교차 검증과 한계</strong> — 공식 사용 문서에서 이미지 댓글 편집을, 가격표에서 두 새 API 모델의 등록을 확인했습니다. 다만 일반 사용 문서에는 기존 gpt-image-2 설명도 남아 있습니다. 계정별 전환 완료 시점과 실제 생성 속도·편집 품질은 직접 확인하지 못했습니다.</p>
+<p class="sources"><a href="https://openai.com/index/introducing-chatgpt-images-2-5/">OpenAI 출시 발표</a> · <a href="https://learn.chatgpt.com/docs/image-generation">이미지 댓글·편집 공식 안내</a> · <a href="https://developers.openai.com/api/docs/pricing">새 이미지 API 모델 공식 가격표</a></p></article>
+<article id="item-2"><p class="tag">연구 발표·검증 자료 공개 · 공식 발표·논문·원 저장소·문제 원문 확인</p>
+<h3>2. OpenAI가 유체 수학 난제의 증명과 검증 코드를 공개했습니다</h3><p class="meta">발표 2026-09-08 · 회사 설명상 해법 도출 9월 5일, 형식화·검사 완료 9월 6일</p>
+<p><strong>핵심</strong> — OpenAI가 물·공기의 흐름을 설명하는 나비에–스토크스 난제를 미공개 AI로 풀었다고 발표했습니다. 외부 힘을 가할 때 방정식 속 유체의 속도가 무한히 커질 수 있다는 논문과, 논리를 컴퓨터로 검사하는 Lean 증명 코드를 공개했습니다.</p>
+<p><strong>의미</strong> — AI 연구 결과를 평가할 때 설명문에 더해 공개된 논리 검증 자료를 확인할 수 있습니다. 사용한 모델은 미공개이므로 현재 구독 제품의 성능을 뜻하지 않습니다.</p>
+<p><strong>확인</strong> — 발표·논문·저장소를 확인했지만 증명을 실행·심사하지 않았고, Clay 수학연구소 페이지는 아직 미해결로 표시합니다.</p>
+<p>논문은 외부 힘이 매끄럽고 총 운동에너지가 제한된 조건에서도 3차원 흐름의 속도가 유한 시간 안에 발산하는 구성을 제시합니다. Clay의 원래 문제에는 외부 힘을 허용하는 C·D 항목도 있습니다. 현실의 물이 무한 속도로 움직인다는 실험 결과를 뜻하지 않습니다.</p><p><strong>어디에 쓸까</strong> — 연구 자동화를 평가할 때 문제의 가정, 주장한 정리, 읽을 수 있는 논문, 검사 가능한 코드를 함께 확인하는 사례로 볼 수 있습니다. 이는 보고서의 해석이며 수학적 타당성을 판정한 결과는 아닙니다.</p>
+<p><strong>교차 검증과 한계</strong> — 논문 서론·정리와 저장소의 C·D 설명을 Clay 원문과 대조했습니다. Lean 실행 및 독립 심사는 수행하지 않았습니다. Buckmaster의 공개 입장문은 선행 아이디어의 공로와 데이터 사용 가능성에 의문을 제기하면서 데이터 사용 여부를 모른다고 명시합니다. OpenAI는 특정 사용자 자료 접근을 부인하되 비식별 데이터의 학습 기여 가능성은 배제하지 않았습니다. 어느 쪽 주장도 자료 도용의 확정 증거로 다루지 않습니다.</p>
+<p class="sources"><a href="https://openai.com/index/navier-stokes-solution/">OpenAI 발표와 동시 연구 설명</a> · <a href="https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf">공개 논문</a> · <a href="https://github.com/openai/NavierStokesAndEuler">Lean 코드와 검사 안내</a> · <a href="https://www.claymath.org/millennium/navier-stokes-equation/">Clay의 현재 문제 상태</a> · <a href="https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf">Clay 공식 문제의 C·D 조건</a> · <a href="https://cims.nyu.edu/~tristanb/statement.pdf">Buckmaster의 공개 입장문</a></p></article>
+<article id="item-3"><p class="tag">공식 안내·개발자 지원 · 공식 변경 공지·운영팀 원문 대조</p>
+<h3>3. GitHub가 로그인 없는 AI 도움말 검색을 한곳에 모읍니다</h3><p class="meta">변경 공지 2026-09-08 · 연결된 운영팀 안내는 2026-09-01 · 기존 보고에 없던 점진 배포 안내</p>
+<p><strong>핵심</strong> — GitHub가 9월 8일 변경 공지에서 새 도움말 포털 help.github.com을 안내했습니다. 문서·지원·학습·커뮤니티 자료를 모아 로그인 없이 Copilot의 검색 답변을 받을 수 있게 합니다.</p>
+<p><strong>의미</strong> — Copilot 설정이나 계정 사용 조건을 찾을 때 여러 사이트를 따로 검색하던 일을 줄입니다. 새 화면이 보이지 않으면 기존 support.github.com을 계속 쓸 수 있습니다.</p>
+<p><strong>확인</strong> — 공식 공지와 운영팀 안내를 대조했으며 수 주간 순차 배포 중입니다. 로그인 불필요는 검색에 관한 설명입니다.</p>
+<p>새 포털은 제품 상태와 주요 공지도 함께 제공합니다. 기술 문서와 계정 지원 자료를 한곳에서 찾는 것이 이번 변화입니다.</p><p><strong>어디에 쓸까</strong> — GitHub 사용 중 막힌 설정·지원 조건을 검색하고, 답변이 안내하는 해당 문서를 확인합니다. 개별 지원 요청의 로그인·지원 자격까지 없어졌다고 해석하지 않습니다.</p>
+<p><strong>교차 검증과 한계</strong> — 변경 공지와 연결된 GitHub Community 운영팀 글의 기능·기존 주소 유지 설명이 일치합니다. 운영팀 글이 더 이른 날짜임을 표시했습니다. 새 포털의 검색 동작과 답변 정확성은 직접 검증하지 못했습니다.</p>
+<p class="sources"><a href="https://github.blog/changelog/2026-09-08-new-customer-portal-help-github-com/">GitHub 공식 변경 공지</a> · <a href="https://github.com/orgs/community/discussions/206502">연결된 운영팀 안내</a> · <a href="https://help.github.com/">새 도움말 포털</a></p></article>
+<h2>더 읽을 실전 자료</h2>
+<article id="item-4"><p class="tag">학습 도구·언어 모델 관찰 · 작성자 원문·공개 코드·모델 카드 확인</p>
+<h3>4. 언어 모델이 입력의 어느 부분을 참조했는지 살펴봅니다</h3><p class="meta">작성자 글 2026-09-07 · Hacker News 공유 2026-09-08 UTC</p>
+<p><strong>핵심</strong> — 개발자 Isham Faizal이 답변의 단어에 마우스를 대면 연결된 앞쪽 입력을 진하게 보여주는 도구를 공개했습니다. 작은 언어 모델이 주소나 날짜를 옮겨 쓰는 과정을 관찰할 수 있습니다.</p>
+<p><strong>의미</strong> — AI가 입력을 어떻게 이용하는지 교육하거나 문서 요약의 동작을 설명할 때, 준비된 예제로 입력과 답변을 나란히 살펴볼 수 있습니다.</p>
+<p><strong>확인</strong> — 작성자 글·코드·모델 설명을 대조했으며, 표시 강도는 단순화한 내부 계산으로 답의 정확성이나 실제 원인을 증명하지 않습니다.</p>
+<p>준비된 사무실 이전 요약·코드 수정 예제는 전체 모델을 내려받기 전에 볼 수 있습니다. 직접 입력을 생성하려면 브라우저용으로 내부 값을 노출한 Qwen3-0.6B 모델이 필요합니다.</p><p><strong>어디에 쓸까</strong> — 주소·날짜처럼 원문과 일치해야 하는 부분을 먼저 살펴봅니다. 직접 생성은 약 620MB 모델 다운로드가 필요하므로 가벼운 예제부터 확인하는 편이 맞습니다.</p>
+<p><strong>교차 검증과 한계</strong> — 원 저장소는 여러 층의 주의집중 계산을 합쳐 보여주며 최종 출력의 전체 인과적 영향은 측정하지 않는다고 설명합니다. 준비된 예제와 직접 생성을 구분했습니다. 설치·실행과 네트워크 전송 검사는 하지 않아 개인정보 보호를 검증했다고 쓰지 않았습니다.</p>
+<p class="sources"><a href="https://ishamf.dev/p/llm-attention-visualizer/">작성자 설명과 예제</a> · <a href="https://github.com/ishamf/llm-visualizer">공개 코드와 측정 한계</a> · <a href="https://huggingface.co/ishamf/Qwen3-0.6B-ONNX-Instrumented">관찰용 모델 설명</a></p></article>
+<article id="item-5"><p class="tag">연구 사례·반복 측정 자동화 · 공식 소개·공동 저자 기술 사례 대조</p>
+<h3>5. MIT 연구팀이 AI에 양자칩의 반복 측정과 결과 분석을 맡겼습니다</h3><p class="meta">소개 글 2026-09-08 · 기술 사례 문서 2026-09-04 · 문서의 측정 그림에는 6월 기록 포함</p>
+<p><strong>핵심</strong> — MIT 연구팀이 Codex와 GPT-5.6 Sol을 실험실 제어 소프트웨어에 연결했습니다. AI가 측정값을 읽고 다음 측정 조건을 조정하는 과정을 공개했습니다.</p>
+<p><strong>의미</strong> — 반복 시험을 자동화하려면 실행 코드뿐 아니라 선행 조건, 성공·실패 예시, 결과 기록을 함께 제공해야 한다는 구체적 사례입니다.</p>
+<p><strong>확인</strong> — 연구팀과 OpenAI의 공동 사례 자료이며, 약하고 잡음이 많은 신호에서는 연구자 지도가 필요했습니다. 독립 재현 결과는 아닙니다.</p>
+<p>기술 문서는 여섯 양자비트가 있는 칩을 대상으로 합니다. 연구팀은 제어 코드, 측정 순서, 성공·실패 그래프를 작업 지침으로 제공했습니다. 고정 주파수 네 양자비트의 목표 측정 40건 중 개선을 위한 연구자 개입은 4건이었다고 보고합니다.</p><p><strong>어디에 쓸까</strong> — 사내 반복 시험에도 입력 조건, 성공 판정 기준, 실패 예제, 결과 저장 위치를 한 묶음으로 준비하는 방식을 검토할 수 있습니다. 다른 업무로의 적용은 이 사례에서 도출한 해석입니다.</p>
+<p><strong>교차 검증과 한계</strong> — 기술 문서에서 연구실의 Jupyter 연결과 수개월의 작업 지침 정비를 확인했습니다. 40건은 네 고정 주파수 양자비트의 부분집합입니다. 주파수 조절형에서는 상당한 지도가 필요했고, 숙련 연구자보다 측정이 느린 경우도 있다고 설명합니다. 절약한 연구자의 관찰 시간과 실험 자체의 속도를 구분해야 합니다.</p>
+<p class="sources"><a href="https://openai.com/index/codex-quantum-computing-experiments/">OpenAI의 사례 소개</a> · <a href="https://cdn.openai.com/pdf/case-study-agentic-calibration-of-superconducting-qubits.pdf">MIT·OpenAI 공동 기술 사례</a></p></article>
+<h2>이번에 제외한 중요 항목</h2><p>제외·주간 점검 28개 후보를 아래와 같이 정리했습니다.</p><ul>
+<li><strong>사업 전망과 고객사 성과 수치</strong> — 사업 전망 글은 기존 Astra·연구 자동화 이야기와 겹칩니다. 1Password의 생산성 수치는 고객사 집단 관찰로 독립 재현 자료가 아니며, 이번에는 준비 조건과 한계를 더 구체적으로 밝힌 실험 사례를 선택했습니다.<br><span class="meta"><a href="https://openai.com/index/the-work-now-within-reach">후보 원문 1</a> · <a href="https://openai.com/index/1password">후보 원문 2</a></span></li>
+<li><strong>청소년 연구 지원금과 언론사 지원 사업</strong> — 특정 연구·기관 지원이 중심으로 일반 독자의 코딩·업무 자동화에 바로 적용할 변화가 적습니다. 언론사 지원은 전날 소개한 주제와도 겹칩니다.<br><span class="meta"><a href="https://openai.com/index/teen-development-research-grants">후보 원문 1</a> · <a href="https://openai.com/index/supporting-journalism-from-classrooms-to-newsrooms">후보 원문 2</a></span></li>
+<li><strong>유전체 지도·자율주행 모델·거절 범위 조정 연구</strong> — 공식 발표·모델 카드·연구자 글을 확인했지만 전문 분야 실험이 중심입니다. 연구 비중을 늘리기보다 이번 독자에게 직접적인 자료를 우선했습니다. 유전체 예측은 임상 진단 성과로, 자율주행 평가 수치는 도로 주행 안전으로 옮기지 않았습니다.<br><span class="meta"><a href="https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome">후보 원문 1</a> · <a href="https://reddit.com/r/LocalLLaMA/comments/1wauxg9/qwenqwendrive104b_hugging_face">후보 원문 2</a> · <a href="https://huggingface.co/blog/MultiverseComputingCAI/safety-for-whom">후보 원문 3</a></span></li>
+<li><strong>나비에–스토크스 관련 논쟁의 재전송</strong> — 같은 사건의 기사·의견·게시판 질문을 별도 소식으로 추가하지 않았습니다. 확인 가능한 당사자 입장문과 회사 설명을 연구 항목에 함께 연결했으며 자료 도용·학습 사용 여부는 확정하지 않았습니다.<br><span class="meta"><a href="https://techcrunch.com/2026/09/08/openai-fought-dirty-on-career-making-math-problem-says-nyu-mathematician">후보 원문 1</a> · <a href="https://reddit.com/r/LocalLLaMA/comments/1wazzes/on_the_value_of_human_ideas_what_data_poisoning">후보 원문 2</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=60426">후보 원문 3</a></span></li>
+<li><strong>AI 매매 에이전트 저장소 재공유</strong> — 원 저장소의 최신 주요 변경 안내는 8월입니다. 9월 8일 공유를 신규 출시로 다루지 않았고, 실제 수익 검증 자료로도 쓰지 않았습니다.<br><span class="meta"><a href="https://github.com/TauricResearch/TradingAgents">후보 원문 1</a></span></li>
+<li><strong>주간 뉴스와 기존 Astra 소개</strong> — 주간 글은 기존 발송 이력과 교차 점검에만 사용했습니다. Astra·공개 위키 사고·Fable 5.1 등은 이미 보고한 내용이라 반복하지 않았습니다.<br><span class="meta"><a href="https://lastweekin.ai/p/last-week-in-ai-343-gpt-6-openais">후보 원문 1</a> · <a href="https://lastweekin.ai/p/lwiai-podcast-255-gemini-37-jalapeno">후보 원문 2</a> · <a href="https://simonwillison.net/2026/Sep/5/introducing-gpt-6-astra-for-developers">후보 원문 3</a></span></li>
+<li><strong>Infercat 로컬 모델 원격 공유</strong> — 활용 팁 후보로 검토했지만 Reddit 본문 접근이 차단됐습니다. 초대·인증·연결 범위를 뒷받침할 원문 검토가 부족해 주요 소식에서 제외했습니다.<br><span class="meta"><a href="https://reddit.com/r/LocalLLaMA/comments/1waxlpb/i_built_infercat_share_your_local_ai_with_friends">후보 원문 1</a></span></li>
+<li><strong>국내 구독 후기와 회사용 요금제 질문</strong> — 본문을 확인하니 개인의 고가 요금제 만족 후기와 짧은 구매 질문입니다. 새로운 공식 할인·환불 조건이나 재현 가능한 절약법은 없었습니다.<br><span class="meta"><a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=60423">후보 원문 1</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=60427">후보 원문 2</a></span></li>
+<li><strong>DeepSeek 4.1 Flash 내부 시험 주장</strong> — 현재 공식 API 안내에는 V4 Flash·Pro와 이미지 입력 실험 모델이 안내됩니다. 공유된 임시 모델명·만료일·가격·동시 요청 조건을 공식 원문으로 대조하지 못해 출시 확정 소식으로 싣지 않았습니다.<br><span class="meta"><a href="https://reddit.com/r/LocalLLaMA/comments/1wan3nl/deepseek_flash_41_is_already_being_tested_via_api">후보 원문 1</a></span></li>
+<li><strong>Qwen 실행기별 대기시간 비교</strong> — 하드웨어·가중치 형식·메모리 배치·실험 패치가 얽힌 개인 측정입니다. 원문 전체와 패치 적용 상태의 추가 대조가 부족해 제목의 배수 차이를 일반 성능으로 옮기지 않았습니다.<br><span class="meta"><a href="https://reddit.com/r/LocalLLaMA/comments/1waydqj/qwen38flashnext_in_llamacpp_vs_sglang_vs">후보 원문 1</a></span></li>
+<li><strong>모델 협업 성향과 샘플링 질문</strong> — 모델 추천·추가 질문 능력·샘플링 구현에 관한 질문으로 확인된 새 해결책을 제시하지 않습니다.<br><span class="meta"><a href="https://reddit.com/r/LocalLLaMA/comments/1wau1zt/are_there_any_small_10b_models_that_you_would_say">후보 원문 1</a> · <a href="https://reddit.com/r/LocalLLaMA/comments/1wake1h/which_local_model_is_actually_good_at_knowing">후보 원문 2</a> · <a href="https://stackoverflow.com/questions/80001483/what-does-normal-random-sampling-mean-in-llm-text-generation">후보 원문 3</a></span></li>
+<li><strong>감상·밈·출시 기대와 이미지 순위 재공유</strong> — 감상·단순 기대·자극적 제목은 제외했습니다. 이미지 순위 글은 공식 출시 항목과 중복되며 평가 조건을 확인하지 않은 순위는 보고서에 옮기지 않았습니다.<br><span class="meta"><a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=60420">후보 원문 1</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=60386">후보 원문 2</a> · <a href="https://reddit.com/r/LocalLLaMA/comments/1wazp0v/a_hilarious_comment_about_llamacpp_its_a_fb">후보 원문 3</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=60385">후보 원문 4</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=60417">후보 원문 5</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=60425">후보 원문 6</a></span></li>
+</ul><h2>주간 교차 점검</h2>
+<p>Last Week in AI 제343회의 Astra·위키 사고·Fable 5.1을 이전 보고와 대조했습니다. 기존 보고에 포함된 내용이므로 오늘의 새 소식으로 추가하지 않았습니다. 제255회는 이전 점검 기록과 겹쳐 재전송하지 않았습니다. <a href="https://lastweekin.ai/p/last-week-in-ai-343-gpt-6-openais">Last Week in AI 원문</a></p>
+<h2>출처별 수집 상태</h2><p class="meta">후보 기여 수는 출처별 필터를 통과한 수입니다. 출처 간 중복·이전 발송 제외와 출처별 선정 상한 등의 후속 필터를 거친 최종 후보는 33개로, 아래 열의 합계와 다릅니다. Last Week in AI만 주간 점검용으로 240시간을 수집합니다.</p><div class="table-wrap"><table><thead><tr><th>출처</th><th>상태</th><th>확인한 항목 수</th><th>후보 기여 수</th><th>이번 선정</th><th>비고</th></tr></thead><tbody>
+<tr><td>OpenAI News</td><td>성공</td><td>1180</td><td>10</td><td>3</td><td></td></tr>
+<tr><td>Anthropic News</td><td>성공</td><td>13</td><td>0</td><td>0</td><td></td></tr>
+<tr><td>Google DeepMind</td><td>성공</td><td>100</td><td>1</td><td>0</td><td></td></tr>
+<tr><td>Hugging Face Blog</td><td>성공</td><td>860</td><td>1</td><td>0</td><td></td></tr>
+<tr><td>GitHub Changelog</td><td>성공</td><td>10</td><td>1</td><td>1</td><td></td></tr>
+<tr><td>Simon Willison LLM</td><td>성공</td><td>30</td><td>2</td><td>0</td><td></td></tr>
+<tr><td>Last Week in AI</td><td>성공</td><td>20</td><td>2</td><td>0</td><td>주간 점검용</td></tr>
+<tr><td>Hacker News AI</td><td>성공</td><td>6</td><td>6</td><td>1</td><td></td></tr>
+<tr><td>Stack Overflow AI 태그</td><td>성공</td><td>30</td><td>1</td><td>0</td><td></td></tr>
+<tr><td>arXiv AI/CL/LG</td><td>실패</td><td>—</td><td>0</td><td>0</td><td>수집 주소 설정 오류</td></tr>
+<tr><td>Reddit r/LocalLLaMA</td><td>성공</td><td>50</td><td>49</td><td>0</td><td></td></tr>
+<tr><td>Reddit r/MachineLearning</td><td>비활성</td><td>—</td><td>0</td><td>0</td><td></td></tr>
+<tr><td>DCinside AI 활용 갤러리</td><td>성공</td><td>45</td><td>43</td><td>0</td><td></td></tr>
+</tbody></table></div><footer>공식 출처라는 표시는 발표 내용의 확인 수준을 뜻하며 성능의 독립 재현을 뜻하지 않습니다. 이번 보고서는 원문·공개 코드·문서를 대조했으며 소개한 모델과 도구를 설치하거나 성능 시험을 하지는 않았습니다. 원문은 길게 복제하지 않고 요약했습니다.</footer></main></body></html>

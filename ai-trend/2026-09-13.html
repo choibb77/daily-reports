@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko"><head><meta name="robots" content="noindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 트렌드 데일리 | 2026-09-13</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f8;color:#1c2938;font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif;font-size:16px;line-height:1.75}
+main{max-width:960px;margin:auto;padding:32px 22px 60px}header{border-bottom:4px solid #2856a3;margin-bottom:30px;padding-bottom:20px}
+h1{font-size:30px;line-height:1.35;margin:6px 0 18px}h2{font-size:23px;margin:36px 0 15px}h3{font-size:20px;line-height:1.5;margin:3px 0 10px}
+p{margin:10px 0;overflow-wrap:anywhere}a{color:#174f9c;text-underline-offset:3px;overflow-wrap:anywhere}article{background:#fff;border:1px solid #dce2eb;border-radius:12px;padding:24px;margin:18px 0}
+.meta{font-size:14px;color:#526278}.tag{font-size:13px;color:#174f9c;font-weight:700}.note{background:#e9eff9;border-left:4px solid #5176ad;padding:13px 17px;margin:18px 0}
+.sources{font-size:14px;border-top:1px solid #e2e7ef;padding-top:12px}.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;background:#fff;font-size:14px}th,td{text-align:left;border:1px solid #d6deea;padding:10px;vertical-align:top}th{background:#e6edf8}ul{padding-left:22px}li{margin:12px 0}footer{margin-top:35px;border-top:1px solid #d6deea;padding-top:15px;font-size:13px;color:#526278}
+@media(max-width:600px){main{padding:20px 14px 40px}h1{font-size:25px}article{padding:18px}h2{font-size:21px}h3{font-size:18px}}
+@media print{body{background:white}main{max-width:none;padding:0}article{break-inside:avoid}a{color:#222}}
+</style></head><body><main><header><p class="tag">검증과 활용 중심의 아침 보고서</p>
+<h1>🤖 AI 트렌드 데일리 | 2026-09-13</h1><p>오늘은 AI를 실제 서비스에 연결할 때 생기는 동작 차이, 저장 서비스의 지연을 줄인 사례, 소프트웨어 배포소를 둘러싼 새 분석과 공식 답변을 정리했습니다. 각 항목은 적용 대상과 확인 수준을 함께 설명합니다.</p>
+<p class="meta">작성 기준: 2026-09-13 07:22 KST · 최근 72시간 후보 36개 · 선정 3개</p></header>
+<div class="note">활성 출처 12곳 중 11곳 수집 성공, 1곳 실패. 후보 36개 중 3개를 선정했습니다. arXiv는 수집 주소 설정 오류로 수집되지 않아 자동 철회 확인도 건너뛰었으며, 이번 보고서에는 논문을 선정하지 않았습니다. 미래 게시일이 붙은 후보 1개도 제외했습니다.</div>
+<h2>오늘의 핵심 소식</h2>
+<article id="item-1"><p class="tag">실전 활용·AI 서비스 운영 · 운영자 사례·공식 문서 대조</p>
+<h3>1. OpenRouter 운영 사례가 같은 모델의 업체별 차이를 짚었습니다</h3><p class="meta">운영자 원문 2026-09-07 · Simon Willison 소개 2026-09-11</p>
+<p><strong>핵심</strong> — 여러 회사의 AI 서버를 한 연결 창구로 쓰는 OpenRouter에서, 같은 모델도 실행 업체에 따라 이미지 인식과 외부 기능 실행이 달랐다는 운영 사례가 소개됐습니다. 모델 이름만 같다고 동작까지 같지는 않다는 관찰입니다.</p>
+<p><strong>의미</strong> — 자동화 앱의 답이 갑자기 달라지면 지시문뿐 아니라 어느 업체가 요청을 처리했는지도 살펴볼 이유가 있습니다. 검증한 업체만 허용할 수 있지만, 선택지를 줄이면 장애 때 대신 처리할 곳도 줄어듭니다.</p>
+<p><strong>확인</strong> — 운영자의 관찰과 공식 설정 문서를 대조했습니다. 업체별 성능은 독립 재현하지 않았으며, 새 기능 출시가 아닌 기존 설정을 활용하는 운영 팁입니다.</p>
+<p>작성자는 자신의 메시징 서비스에서 업체별 이미지 처리, 도구 호출 해석, 추론 설정 적용이 달랐다고 설명합니다. 본문의 특정 업체 점수와 속도는 그 시점의 측정이므로 현재 순위로 옮기지 않았습니다.</p><p><strong>어디에 쓸까</strong> — 모델별 /endpoints 조회로 제공 업체와 supported_parameters를 살펴본 뒤 실제 사용할 환경에서 대표 질문을 비교합니다. 요청의 provider.only는 허용 업체를 제한하고, provider.require_parameters=true는 요청한 설정을 지원하지 않는 업체를 제외합니다. 이는 보고서가 제안하는 점검 순서입니다.</p>
+<p><strong>교차 검증과 한계</strong> — 공식 문서상 provider.order는 시도 순서이고 provider.only는 허용 목록입니다. 기본 설정에서는 모르는 매개변수가 무시될 수 있습니다. 매개변수 지원 표시가 답의 품질을 보장하지는 않으며, 정상 HTTP 응답이라도 실제 답이나 도구 호출이 있는지 별도로 확인해야 한다는 것이 운영자의 지적입니다.</p>
+<p class="sources"><a href="https://mmoustafa.com/blog/so-you-want-to-use-openrouter/">운영자 원문</a> · <a href="https://openrouter.ai/docs/guides/routing/provider-selection">업체 선택 공식 문서</a> · <a href="https://openrouter.ai/docs/api/api-reference/endpoints/list-all-endpoints-for-a-model">모델별 업체 조회</a> · <a href="https://simonwillison.net/2026/Sep/11/so-you-want-to-use-openrouter/">발견한 소개 글</a></p></article>
+<article id="item-2"><p class="tag">공식 기술 사례·서비스 개선 · 공식 기술 회고·내부 측정</p>
+<h3>2. OpenAI가 저장 서비스의 지연 개선과 Rust 이식 과정을 공개했습니다</h3><p class="meta">공개 2026-09-11 · Rust 이식 2026년 2분기</p>
+<p><strong>핵심</strong> — OpenAI가 ChatGPT 등의 데이터를 읽고 쓰는 내부 서비스 Habitat의 개선 과정을 공개했습니다. 여러 앱에 흩어진 저장 코드를 독립 서비스로 모으고, Python의 지연 원인을 줄인 뒤 Rust로 옮긴 사례입니다.</p>
+<p><strong>의미</strong> — Python 자동화 서버가 가끔 오래 멈춘다면 평균 응답시간뿐 아니라 작업이 실행 순서를 기다리는 시간도 볼 필요가 있습니다. 이 사례에서는 설정 파일을 한꺼번에 읽는 작업과 특정 서버에 몰리는 연결이 지연을 키웠습니다.</p>
+<p><strong>확인</strong> — 공식 기술 회고이며 새 사용자 기능은 아닙니다. Rust 이식은 2026년 2분기에 진행됐고 발표 시점 요청의 95%를 처리 중으로, 완전 전환은 아직 예고 상태입니다.</p>
+<p>분산된 라이브러리를 서비스로 분리해 배포·권한 처리를 한곳에서 관리했습니다. 이후 두 엔지니어가 Codex와 GPT-5.5를 활용해 Rust로 이식했다고 설명합니다.</p><p><strong>어디에 쓸까</strong> — 사례의 점검 순서는 작업 대기시간 측정, 설정 갱신 시점 분산, 서버별 부하 확인입니다. 자신의 서버에서도 병목이 같다고 확인된 뒤 적용할 수 있습니다.</p>
+<p><strong>교차 검증과 한계</strong> — 이식 효과는 원 서비스의 규모와 부하 조건에서 얻은 내부 측정입니다. 특정 언어로 바꾸면 같은 효과가 난다는 근거는 아닙니다.</p>
+<p class="sources"><a href="https://openai.com/index/scaling-storage-one-billion-users-part-one/">기술 회고 원문</a></p></article>
+<article id="item-3"><p class="tag">공식 후속 설명·에이전트 보안 · 운영팀 공식 답변·연구진 추정 구분</p>
+<h3>3. RubyGems가 AI 공격 의혹에서 확인된 사실과 미확인 부분을 밝혔습니다</h3><p class="meta">사건 2026년 5월 · 취약점 수정 2026-07-09 · 연구·공식 답변 2026-09-11</p>
+<p><strong>핵심</strong> — Ruby 소프트웨어 배포소 RubyGems가 5월 악성 패키지 사건에 관한 새 연구에 답했습니다. 연구진은 OpenAI 에이전트를 지목했지만, 운영팀은 AI가 만들거나 게시했는지 판단할 수 없으며 프로그램용 접속 열쇠인 API 키 탈취 성공의 증거도 없다고 밝혔습니다.</p>
+<p><strong>의미</strong> — 패키지 관리자는 공격 주체 추정과 자신의 계정 점검을 구분해야 합니다. 과거 구형 API 키 보유자는 공식 안내에 따라 자신이 올리지 않은 버전이나 낯선 공동 관리자가 생겼는지 확인할 수 있습니다.</p>
+<p><strong>확인</strong> — 연구 원문과 9월 11일 운영팀 답변, 7월 보안 공지를 대조했습니다. 키 유출 취약점은 7월에 수정됐으며 이번 글은 새 공격 발생 공지가 아닙니다.</p>
+<p>운영팀은 당시 신규 가입을 일시 중단하고 악성 패키지 500개 이상을 내렸으며, 기존 사용자의 설치·게시 서비스는 계속됐고 5월 16일 가입을 재개했다고 설명합니다. 이 설명을 모든 패키지가 안전했다는 뜻으로 확대해서는 안 됩니다.</p><p><strong>어디에 쓸까</strong> — 구형 키를 보유했던 패키지 관리자는 버전·게시 취소·공동 관리자·등록된 자동 게시자·웹훅을 확인합니다. 7월 공지는 구형 키를 모두 폐기했지만, 키로 추가한 관리 권한까지 자동으로 사라지는 것은 아니라고 설명합니다.</p>
+<p><strong>교차 검증과 한계</strong> — 연구는 공개 패키지의 이름·내용과 다른 사건의 유사성을 근거로 책임 주체를 추정합니다. 내부 실행 기록을 보유하지 않아 의도·협력 방식·키 탈취 성공은 확정하지 못합니다. 이번 공식 답변도 책임 주체를 확인하지 않았으며, 근거 부족을 공격이나 악용이 전혀 없었다는 증명으로 해석하지 않았습니다.</p>
+<p class="sources"><a href="https://blog.rubygems.org/2026/09/11/update-may-spam-publishing-campaign.html">9월 운영팀 공식 답변</a> · <a href="https://rubyhack.ai/">연구진 원문</a> · <a href="https://blog.rubygems.org/2026/07/22/security-advisory-legacy-api-key-leak.html">7월 취약점 수정·관리자 점검 안내</a> · <a href="https://simonwillison.net/2026/Sep/12/openai-agents-rubygems/">추가 소개 글</a></p></article>
+<h2>이번에 제외한 중요 항목</h2><p>제외·주간 점검 33개 후보를 아래와 같이 정리했습니다.</p><ul>
+<li><strong>미래 게시일이 붙은 Perplexity 고객 사례</strong> — 수집 원본의 게시일은 9월 14일 00:00 UTC로 이번 보고 기준보다 미래입니다. 본문 직접 접근도 제한돼 오늘 공개된 소식으로 판단하지 않았습니다.<br><span class="meta"><a href="https://openai.com/index/perplexity-improving-accuracy-with-astra">후보 원문 1</a></span></li>
+<li><strong>RubyGems 사건 소개의 중복 후보</strong> — 같은 연구를 다룬 소개 글입니다. 별도 항목으로 반복하지 않고 선정한 원 연구 후보에 운영팀 공식 답변까지 대조해 통합했습니다.<br><span class="meta"><a href="https://simonwillison.net/2026/Sep/12/openai-agents-rubygems">후보 원문 1</a></span></li>
+<li><strong>개발자 역할·AI 코드 품질에 관한 인용과 의견</strong> — 역할 변화에 대한 감상과 검사 목록 중심입니다. 이번에는 구체적인 운영 조건과 새 공식 답변을 우선했고, 짧은 인용을 검증된 효과나 신규 기능으로 재구성하지 않았습니다.<br><span class="meta"><a href="https://simonwillison.net/2026/Sep/12/paul-ford">후보 원문 1</a> · <a href="https://simonwillison.net/2026/Sep/11/boris-cherny">후보 원문 2</a> · <a href="https://simonwillison.net/2026/Sep/11/feeling-sad-about-ai">후보 원문 3</a></span></li>
+<li><strong>Astra 고객 사례·Blender 연속 활용</strong> — 기존 모델·Blender 소개와 주제가 겹칩니다. Devin 고객 사례는 본문 접근이 제한됐고 별도로 확인한 새 이용 조건이 부족해 제외했습니다.<br><span class="meta"><a href="https://openai.com/index/cognition-devin-testing-with-astra">후보 원문 1</a> · <a href="https://simonwillison.net/2026/Sep/9/blender-viewer">후보 원문 2</a></span></li>
+<li><strong>금융업·항균 분자 연구·미국 공공기관 대상 자료</strong> — 특정 업종·연구·기관에 집중된 자료로 이번 독자의 일반 코딩·업무 자동화와 직접성이 낮습니다. 기관 전용 혜택을 개인 구독 할인으로 소개하지 않았습니다.<br><span class="meta"><a href="https://openai.com/index/introducing-chatgpt-financial-services">후보 원문 1</a> · <a href="https://openai.com/index/using-codex-chatgpt-to-search-for-new-antimicrobials">후보 원문 2</a> · <a href="https://openai.com/index/expanding-ai-access-us-government">후보 원문 3</a></span></li>
+<li><strong>Nex·DeepSeek의 특정 장비 속도 수치</strong> — 작성자 장비·실행기에 따른 측정 후보입니다. 원 모델과 실행기 조건, 비교 결과까지 충분히 대조하지 못해 범용 속도 개선이나 장비 추천으로 옮기지 않았습니다.<br><span class="meta"><a href="https://reddit.com/r/LocalLLaMA/comments/1wel0ub/nexn25minimlx4bit_on_apple_m5_max_1336_toks">후보 원문 1</a> · <a href="https://reddit.com/r/LocalLLaMA/comments/1wejdbe/deepseek_v41_flash_on_8_a40_40_toks_q2_k_and_32">후보 원문 2</a></span></li>
+<li><strong>AI 작곡·Suno 연결 실전 팁 후보</strong> — 원문을 읽고 짧은 선율을 골라 후속 생성에 쓰는 아이디어를 검토했습니다. Suno 공식 문서는 소유한 음원 업로드·확장을 안내하지만, 게시글의 REAPER 연결 구현과 Mashup·Sample 전체 절차·결과 품질은 대조하지 못했습니다. 후기는 만족도 의견이어서 제외했습니다.<br><span class="meta"><a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=67393">후보 원문 1</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=67389">후보 원문 2</a></span></li>
+<li><strong>국내 환불 신청·희망·쿠폰 사용 글</strong> — 세 원문 모두 읽었습니다. 개인의 환불 주장, 환불을 바라는 한 줄, 예전에 받은 쿠폰의 사용 후기이며 공식 조건·실제 환불 처리·현재 발급 가능 여부를 확인할 자료가 없습니다. 챗봇의 답변을 결제 취소 완료로 간주하지 않았습니다.<br><span class="meta"><a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=67376">후보 원문 1</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=67373">후보 원문 2</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=67405">후보 원문 3</a></span></li>
+<li><strong>로컬 모델 구성·장비·혼합 사용에 대한 질문</strong> — 메모리 관리 플러그인, 장비 증설, 오프라인 모델, 조직 허용 모델, 실행 속도와 클라우드·로컬 분담을 묻는 글입니다. 질문의 가정을 재현된 해결책이나 구독료 절감 결과로 바꾸지 않았습니다.<br><span class="meta"><a href="https://reddit.com/r/LocalLLaMA/comments/1weolwq/what_pidev_plugin_do_you_suggest_for_context">후보 원문 1</a> · <a href="https://reddit.com/r/LocalLLaMA/comments/1wehnsd/2rtx_3090_epyc_box_running_qwen38flashnext_at_38">후보 원문 2</a> · <a href="https://reddit.com/r/LocalLLaMA/comments/1weiooc/got_granted_2x_a100_80gb_sxm4_160gb_vram_for_3">후보 원문 3</a> · <a href="https://reddit.com/r/LocalLLaMA/comments/1wegs2w/for_those_of_you_forced_to_only_use_open_models">후보 원문 4</a> · <a href="https://reddit.com/r/LocalLLaMA/comments/1wemksd/suggestions_on_making_my_labs_3975_threadripper">후보 원문 5</a> · <a href="https://reddit.com/r/LocalLLaMA/comments/1web1jd/anybody_use_frontier_models_like_astrafable_for">후보 원문 6</a></span></li>
+<li><strong>2021년 Transformer 회로 해설 재소개</strong> — 새로 공유된 시점과 원 연구의 발표 시점이 다릅니다. 오늘의 신규 연구로 넣지 않았습니다.<br><span class="meta"><a href="https://transformer-circuits.pub/2021/framework/index.html">후보 원문 1</a></span></li>
+<li><strong>Claude 연령 확인 문서 재공유</strong> — 이전 회차에서 이미 확인한 문서이며 9월 신규 정책 시행을 뒷받침하는 별도 공지가 확인되지 않았습니다.<br><span class="meta"><a href="https://support.claude.com/en/articles/15171100-age-assurance-on-claude">후보 원문 1</a></span></li>
+<li><strong>나비에–스토크스 증명과 공로 논쟁 후속 글</strong> — 증명 공개·형식 검증 범위·공로 논쟁을 이미 보고했습니다. 별도 검증된 새 결론 없이 같은 사실과 논쟁을 반복하지 않았습니다.<br><span class="meta"><a href="https://economist.com/science-and-technology/2026/09/11/top-mathematicians-are-outraged-by-openais-methods">후보 원문 1</a> · <a href="https://johndcook.com/blog/2026/09/09/formal-method-revolution">후보 원문 2</a></span></li>
+<li><strong>게임 결과물 소개·커뮤니티 감상</strong> — 원문에 제작 과정·재사용 가능한 설정·검증된 해결책이 없거나 짧은 감상입니다. 결과물 링크만으로 개발 효과를 추정하지 않았습니다.<br><span class="meta"><a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=67401">후보 원문 1</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=67398">후보 원문 2</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=67381">후보 원문 3</a></span></li>
+<li><strong>WeChat 취약점 개발 속도 인용</strong> — 이미 검토한 주장으로, 짧은 인용만으로 현재 영향 범위와 개발 속도를 독립 확인하지 못해 재전송하지 않았습니다.<br><span class="meta"><a href="https://simonwillison.net/2026/Sep/10/calif-research">후보 원문 1</a></span></li>
+<li><strong>Last Week in AI 주간 점검</strong> — 공개 설명·목록을 기존 보고와 비교했습니다. 기존 모델 발표와 위키 사건을 일일 신규 소식으로 다시 넣지 않았습니다.<br><span class="meta"><a href="https://lastweekin.ai/p/lwiai-podcast-256-fable-51-astra">후보 원문 1</a> · <a href="https://lastweekin.ai/p/last-week-in-ai-343-gpt-6-openais">후보 원문 2</a></span></li>
+</ul><h2>주간 교차 점검</h2>
+<p>제256회의 공개 설명과 목차를 읽었으며 게시일 9월 9일과 녹음일 9월 3일을 구분했습니다. 제343회의 주요 모델·위키 사건 설명도 기존 보고와 겹칩니다. 오늘의 RubyGems 공식 답변은 기존 위키 사건과 별개로 검증했으며, 주간 글을 근거로 책임 주체를 확정하지 않았습니다. <a href="https://lastweekin.ai/p/lwiai-podcast-256-fable-51-astra">Last Week in AI 원문</a></p>
+<h2>출처별 수집 상태</h2><p class="meta">후보 기여 수는 출처별 필터를 통과한 수입니다. 출처 간 중복·이전 발송 제외와 출처별 선정 상한 등의 후속 필터를 거친 최종 후보는 36개로, 아래 열의 합계와 다릅니다. Last Week in AI만 주간 점검용으로 240시간을 수집합니다.</p><div class="table-wrap"><table><thead><tr><th>출처</th><th>상태</th><th>확인한 항목 수</th><th>후보 기여 수</th><th>이번 선정</th><th>비고</th></tr></thead><tbody>
+<tr><td>OpenAI News</td><td>성공</td><td>1192</td><td>9</td><td>1</td><td></td></tr>
+<tr><td>Anthropic News</td><td>성공</td><td>13</td><td>0</td><td>0</td><td></td></tr>
+<tr><td>Google DeepMind</td><td>성공</td><td>100</td><td>0</td><td>0</td><td></td></tr>
+<tr><td>Hugging Face Blog</td><td>성공</td><td>861</td><td>1</td><td>0</td><td></td></tr>
+<tr><td>GitHub Changelog</td><td>성공</td><td>10</td><td>5</td><td>0</td><td></td></tr>
+<tr><td>Simon Willison LLM</td><td>성공</td><td>30</td><td>9</td><td>1</td><td></td></tr>
+<tr><td>Last Week in AI</td><td>성공</td><td>20</td><td>2</td><td>0</td><td>주간 점검용</td></tr>
+<tr><td>Hacker News AI</td><td>성공</td><td>5</td><td>5</td><td>1</td><td></td></tr>
+<tr><td>Stack Overflow AI 태그</td><td>성공</td><td>30</td><td>0</td><td>0</td><td></td></tr>
+<tr><td>arXiv AI/CL/LG</td><td>실패</td><td>—</td><td>0</td><td>0</td><td>수집 주소 설정 오류</td></tr>
+<tr><td>Reddit r/LocalLLaMA</td><td>성공</td><td>50</td><td>49</td><td>0</td><td></td></tr>
+<tr><td>Reddit r/MachineLearning</td><td>비활성</td><td>—</td><td>0</td><td>0</td><td></td></tr>
+<tr><td>DCinside AI 활용 갤러리</td><td>성공</td><td>45</td><td>45</td><td>0</td><td></td></tr>
+</tbody></table></div><footer>공식 출처라는 표시는 발표 내용의 확인 수준을 뜻하며 성능의 독립 재현을 뜻하지 않습니다. 이번 보고서는 원문·공개 코드·문서를 대조했으며 소개한 모델과 도구를 설치하거나 성능 시험을 하지는 않았습니다. 원문은 길게 복제하지 않고 요약했습니다.</footer></main></body></html>

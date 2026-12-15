@@ -1,0 +1,12 @@
+{
+  "reports": [
+    {
+      "date": "2026-12-15",
+      "generated_at": "2026-12-15T10:02+09:00",
+      "events": 2,
+      "imminent": 0,
+      "up": 4,
+      "down": 3
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ko"><head><meta name="robots" content="noindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 트렌드 데일리 | 2026-09-08</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f8;color:#1c2938;font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif;font-size:16px;line-height:1.75}
+main{max-width:960px;margin:auto;padding:32px 22px 60px}header{border-bottom:4px solid #2856a3;margin-bottom:30px;padding-bottom:20px}
+h1{font-size:30px;line-height:1.35;margin:6px 0 18px}h2{font-size:23px;margin:36px 0 15px}h3{font-size:20px;line-height:1.5;margin:3px 0 10px}
+p{margin:10px 0;overflow-wrap:anywhere}a{color:#174f9c;text-underline-offset:3px;overflow-wrap:anywhere}article{background:#fff;border:1px solid #dce2eb;border-radius:12px;padding:24px;margin:18px 0}
+.meta{font-size:14px;color:#526278}.tag{font-size:13px;color:#174f9c;font-weight:700}.note{background:#e9eff9;border-left:4px solid #5176ad;padding:13px 17px;margin:18px 0}
+.sources{font-size:14px;border-top:1px solid #e2e7ef;padding-top:12px}.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;background:#fff;font-size:14px}th,td{text-align:left;border:1px solid #d6deea;padding:10px;vertical-align:top}th{background:#e6edf8}ul{padding-left:22px}li{margin:12px 0}footer{margin-top:35px;border-top:1px solid #d6deea;padding-top:15px;font-size:13px;color:#526278}
+@media(max-width:600px){main{padding:20px 14px 40px}h1{font-size:25px}article{padding:18px}h2{font-size:21px}h3{font-size:18px}}
+@media print{body{background:white}main{max-width:none;padding:0}article{break-inside:avoid}a{color:#222}}
+</style></head><body><main><header><p class="tag">검증과 활용 중심의 아침 보고서</p>
+<h1>🤖 AI 트렌드 데일리 | 2026-09-08</h1><p>오늘은 AI 평가 기준의 변화, 로컬 코딩·CAD 활용, 조직의 도입 방식과 사용량 확인에 초점을 맞춰 6개를 골랐습니다. 중복 발표와 검증이 부족한 성능·결제 주장은 제외했습니다.</p>
+<p class="meta">작성 기준: 2026-09-08 07:23 KST · 최근 72시간 후보 31개 · 선정 6개</p></header>
+<div class="note">활성 출처 12곳 모두 수집에 성공했습니다. 최근 72시간에서 중복·이전 발송을 걸러낸 후보는 31개입니다. arXiv 자동 검증은 32건을 확인했으며 철회·취소로 제외된 항목은 없었습니다. 선정 논문은 v1 원문과 공개 저장소를 별도로 대조했습니다.</div>
+<h2>오늘 꼭 볼 소식 3</h2>
+<article id="item-1"><p class="tag">평가기관 공식 변경 · Reddit 발견→평가기관 공식 방법론 확인</p>
+<h3>1. AI 성능표, 점수보다 평가 버전부터 확인</h3><p class="meta">Reddit 공유 2026-09-07 UTC · 공식 변경 이력은 2026년 9월 v4.3으로 표시</p>
+<p>v4.3은 은행 업무 평가를 AutomationBench-AA로 교체하고, Terminal-Bench를 66개 과제의 v4.0으로 올렸습니다. AutomationBench-AA는 비공개 657개 과제에서 여러 모의 업무 앱의 API를 사용합니다. 최종 상태를 프로그램으로 채점하며, 보호 조건을 하나라도 어기면 해당 과제는 0점입니다.</p><p><strong>어디에 쓸까</strong> — 업무용 에이전트를 고를 때 종합 순위와 함께 자동화·코딩 항목을 따로 확인하세요. 사내 평가에도 목표 달성 여부와 지켜야 할 조건을 나눠 기록하는 방식을 참고할 만합니다. 평가 버전을 맞추라는 제안은 방법론 변경에 따른 본 보고서의 해석입니다.</p>
+<p><strong>교차 검증과 한계</strong> — 게시글의 변경 요약을 평가기관의 현재 방법론·버전 이력과 대조했습니다. 이 지표는 주로 영어 과제를 다루므로 한국어 성능 순위로 옮기지 않았습니다. 비공개 과제의 외부 재현과 개별 모델의 순위 검증은 수행하지 않았습니다.</p>
+<p class="sources"><a href="https://artificialanalysis.ai/methodology/intelligence-benchmarking">Artificial Analysis 공식 방법론과 변경 이력</a> · <a href="https://www.reddit.com/r/LocalLLaMA/comments/1wa0nrk/artificial_analysis_intelligence_index_v43/">발견한 Reddit 글</a></p></article>
+<article id="item-2"><p class="tag">실전 활용·로컬 코딩 · 작성자 안내+VS Code·Lemonade 공식 문서 확인</p>
+<h3>2. VS Code에 로컬 모델 연결, 구독 없이 채팅·도구 사용</h3><p class="meta">활용 안내 공유 2026-09-07 UTC · 기반 기능은 VS Code 1.122부터 제공, 오늘의 신규 기능 출시와 구분</p>
+<p>안내는 Lemonade에서 모델을 실행한 뒤 VS Code의 Manage Language Models → Add Models → Custom Endpoint로 연결하는 방법을 설명합니다. VS Code 공식 문서는 BYOK 채팅·도구·MCP가 GitHub 로그인과 Copilot 요금제 없이 작동한다고 명시합니다. 에이전트용 모델은 도구 호출을 지원해야 합니다.</p><p><strong>어디에 쓸까</strong> — 안내의 로컬 구성은 API 종류를 responses로 두고 http://localhost:13305/v1/responses를 사용합니다. 모델 ID는 실제 로드한 값과 맞추세요. 보조 모델 오류가 나면 chat.utilityModel과 chat.utilitySmallModel을 로컬 모델로 지정합니다. 작은 코드 요약이나 테스트 초안부터 확인하는 편이 좋습니다.</p>
+<p><strong>교차 검증과 한계</strong> — VS Code 1.122 변경 기록, 현재 언어 모델 문서와 Lemonade의 /v1/responses 지원을 대조했습니다. 인라인 제안·의미 기반 검색 등은 로그인 요구가 남고, 조직 정책이 BYOK를 막을 수도 있습니다. 작성자의 장비·128K 문맥 성능과 코딩 품질은 독립 재현하지 않았으며 특정 PC 구매나 유료 서비스의 완전 대체를 권하지 않습니다.</p>
+<p class="sources"><a href="https://admcpr.com/easy-local-copilot-with-vs-code-and-lemonade/">작성자 설정 안내</a> · <a href="https://code.visualstudio.com/docs/agent-customization/language-models">VS Code 공식 모델 연결 문서</a> · <a href="https://code.visualstudio.com/updates/v1_122#_use-byok-without-a-github-sign-in">VS Code 1.122의 로그인 없는 BYOK</a> · <a href="https://lemonade-server.ai/docs/api/openai/">Lemonade 공식 API 지원</a> · <a href="https://www.reddit.com/r/LocalLLaMA/comments/1w9puz3/easy_local_copilot_with_vs_code_and_lemonade/">발견한 Reddit 글</a></p></article>
+<article id="item-3"><p class="tag">공식 발표·조직 도입 · OpenAI 공동 발표+주관기관 일정 확인</p>
+<h3>3. 언론사 AI 도입, 교육에서 업무 시제품까지 지원</h3><p class="meta">공동 발표 2026-09-07 · 교육은 8월 진행 · 집중 지원은 2026-09-17~12-15 예정</p>
+<p>프로그램은 편집 업무와 사업·운영 개선을 함께 다룹니다. 8월 교육에 이어 선정된 우크라이나 언론사 10곳을 대상으로 12주간 맞춤 지원을 진행하고, 업무 시제품과 도입 계획을 만들도록 돕습니다. OpenAI는 참여 기관에 API 크레딧을 제공한다고 밝혔습니다.</p><p><strong>어디에 쓸까</strong> — 조직의 AI 도입을 교육 참석으로 끝내지 않고, 담당 과제 선정·멘토링·시제품·후속 계획까지 연결하는 구조를 참고할 만합니다. 이는 프로그램 설계에서 얻은 시사점이며 이미 입증된 생산성 성과는 아닙니다.</p>
+<p><strong>교차 검증과 한계</strong> — OpenAI 공동 발표와 WAN-IFRA의 단계별 일정·대상 기관 수를 대조했습니다. 발표일, 이미 진행한 교육, 앞으로 시작할 집중 지원을 구분했습니다. 우크라이나 언론사를 위한 프로그램이며 한국 일반 이용자가 신청할 수 있는 무료 API 혜택으로 소개하지 않습니다.</p>
+<p class="sources"><a href="https://openai.com/index/supporting-independent-journalism-in-ukraine/">OpenAI 공동 발표</a> · <a href="https://wan-ifra.org/events/newsroom-ai-catalyst-ukraine/">WAN-IFRA 대상·일정·지원 내용</a></p></article>
+<h2>커뮤니티 실전 팁</h2>
+<article id="item-4"><p class="tag">실전 활용·CAD 자동화 · Reddit+FreeCAD MCP·llama.cpp 원 저장소 확인</p>
+<h3>4. 로컬 모델로 FreeCAD 조작, 설치 경로와 연결부터 확인</h3><p class="meta">활용 예제 공유 2026-09-07 UTC · 관련 도구의 최초 공개일과 구분</p>
+<p>사용자는 FreeCAD 애드온, MCP 서버와 로컬 모델을 연결해 기계 부품 형상을 생성하는 과정을 공유했습니다. 이미지 입력을 지원하는 모델에는 맞는 mmproj를 연결해 화면을 읽도록 구성했습니다. FreeCAD MCP 저장소의 RPC 시작 절차와 llama.cpp의 stdio MCP 지원을 확인했습니다.</p><p><strong>어디에 쓸까</strong> — 애드온 경로는 운영체제뿐 아니라 FreeCAD 버전과 설치 방식에 따라 다릅니다. Windows는 저장소가 안내하는 %APPDATA%\FreeCAD\Mod\를 기준으로 확인하고, Linux 예제 경로를 그대로 복사하지 마세요. 새 문서와 단순 형상으로 연결을 확인한 뒤 단계별 치수를 점검하세요.</p>
+<p><strong>교차 검증과 한계</strong> — 공유 글의 핵심 연결 옵션과 애드온 설치·재시작·RPC 시작 절차를 원 저장소 문서와 대조했습니다. 제작 가능한 부품이라는 게시자 평가나 강도·공차는 검증하지 않았습니다. 도구의 임의 실행을 모두 허용하거나 최대 반복 횟수를 크게 높이는 설정은 권장하지 않았고, 여기서는 설치나 CAD 실행을 수행하지 않았습니다.</p>
+<p class="sources"><a href="https://github.com/neka-nat/freecad-mcp">FreeCAD MCP 설치·RPC 안내</a> · <a href="https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md#MCP-servers">llama.cpp 서버의 MCP 지원</a> · <a href="https://www.reddit.com/r/LocalLLaMA/comments/1w9r73k/9_easy_steps_for_llamacpp_a_local_model_freecad/">발견한 Reddit 활용 글</a></p></article>
+<h2>구독·결제 체크</h2>
+<article id="item-5"><p class="tag">현재 사용 조건 확인 · HN 주장→공식 현재 조건 확인·변경 시점 미확인</p>
+<h3>5. Codex 한도, 5시간 기준과 내 재설정 시각을 확인</h3><p class="meta">HN 글 2026-09-07 16:40 UTC · 공식 문서 확인 2026-09-08 KST · 복원 시행일 미확인</p>
+<p>HN 글은 Plus와 Business standard의 5시간 한도가 돌아왔다고 주장합니다. 현재 공식 문서는 모델별 로컬 메시지 예상량을 5시간 단위로 제시하고, 로컬 메시지와 클라우드 대화가 이용 한도를 공유하며 주간 제한도 적용될 수 있다고 설명합니다. 표의 숫자는 고정 메시지 개수가 아닙니다.</p><p><strong>어디에 쓸까</strong> — 사용량 화면이나 Codex CLI의 /status로 계정에 실제 적용된 남은 한도와 재설정 시각을 확인하세요. 문맥·추론·도구 사용 등에 따라 소비량이 달라지므로 메시지 횟수만으로 비용을 추정하지 않는 편이 좋습니다. 한도가 부족하면 가벼운 모델로 작업을 이어갈지 먼저 판단하세요.</p>
+<p><strong>교차 검증과 한계</strong> — HN 공식 API의 게시글 본문을 읽고 공식 가격·사용량 안내와 대조했습니다. HN 글에는 시행 공지나 비교 가능한 전후 자료가 없으므로 이번에 한도가 복원됐다는 사실과 날짜는 확정하지 않았습니다. 국내 게시판의 초기화·결제 질문을 새 할인이나 혜택 보장으로 옮기지 않았습니다.</p>
+<p class="sources"><a href="https://learn.chatgpt.com/docs/pricing">OpenAI 공식 사용량·가격 문서</a> · <a href="https://news.ycombinator.com/item?id=49600233">발견한 HN 글</a> · <a href="https://hacker-news.firebaseio.com/v0/item/49600233.json">본문을 확인한 HN 공식 API</a></p></article>
+<h2>주목할 연구</h2>
+<article id="item-6"><p class="tag">연구·에이전트 평가 도구 · arXiv v1+저자 저장소·실험 수치 외부 재현 전</p>
+<h3>6. 리팩터링 에이전트, 검색 방식과 협업 비용을 따로 평가</h3><p class="meta">논문 제출 2026-09-04 · 피드 공지 2026-09-07 · v1, EMNLP 2026 System Demonstrations 채택 표기</p>
+<p>논문은 격리된 작업 공간에서 모델·검색 방식·지시의 구체성·협업 구성을 바꿔 평가합니다. Python 100개 과제의 qwen3.6-flash 실험에서 구조 기반 검색은 86%, 다중 에이전트 요청 구성은 66%를 기록했습니다. 협업은 100개 중 81개에서만 실제 시작됐고, 그 부분집합의 성공률은 70.4%였습니다.</p><p><strong>어디에 쓸까</strong> — 리팩터링 평가에 요청한 구조 변경을 했는지와 기존 기능·빌드·테스트를 유지했는지를 각각 기록하세요. 공개 플랫폼은 과제별 변경 내역과 실행 기록·토큰 정보를 남깁니다. 현재 설치 안내는 Docker Compose v2와 호환 모델 제공자의 API 키를 요구합니다.</p>
+<p><strong>교차 검증과 한계</strong> — v1 본문·제한 사항과 저자 저장소를 대조했고 철회·취소 표시는 없었습니다. 논문은 고정 예산의 단일 실행 결과이며 불확실성 추정이 없습니다. 현재 저장소는 Java 177개 복합 과제의 별도 결과도 소개하므로 Python 결과와 섞지 않았습니다. 특정 구성의 관찰을 모든 모델·언어에서 다중 에이전트가 열등하다는 결론으로 일반화하지 않습니다.</p>
+<p class="sources"><a href="https://arxiv.org/abs/2609.04898">arXiv 논문·버전 상태</a> · <a href="https://arxiv.org/html/2609.04898v1">v1 본문과 한계</a> · <a href="https://github.com/PiSchool/refactor-platform">저자 평가 플랫폼</a></p></article>
+<h2>이번에 제외한 중요 항목</h2><p>제외·주간 점검 25개 후보를 아래와 같이 정리했습니다.</p><ul>
+<li><strong>Astra 개발자 소개 재공유</strong> — 모델 출시·활용 내용은 이전 보고와 겹칩니다. 별도 검증된 새 기능이나 접근 조건이 없어 반복하지 않았습니다.<br><span class="meta"><a href="https://simonwillison.net/2026/Sep/5/introducing-gpt-6-astra-for-developers">후보 원문 1</a></span></li>
+<li><strong>LLM 글쓰기를 비판하는 2025년 글</strong> — 최근 HN에서 다시 공유됐지만 원문은 2025년 12월 기고입니다. 새 발표·구체적인 활용 변화가 아닌 논평이므로 제외했습니다.<br><span class="meta"><a href="https://bcantrill.dtrace.org/2025/12/05/your-intellectual-fly-is-open">후보 원문 1</a></span></li>
+<li><strong>토큰 무작위 추출·듀얼 GPU 구성 질문</strong> — 질문은 검토했지만 후보 자료에 검증된 답이나 완결된 재현 절차가 없습니다. 특히 장비 구매 효율은 단순 사양 조합만으로 판단하지 않았습니다.<br><span class="meta"><a href="https://stackoverflow.com/questions/80001483/what-does-normal-random-sampling-mean-in-llm-text-generation">후보 원문 1</a> · <a href="https://reddit.com/r/LocalLLaMA/comments/1w9y7ii/is_anyone_running_dual_gpus_with_x570_or_x870">후보 원문 2</a></span></li>
+<li><strong>Qwen의 작업별 추론 토큰 상한 팁</strong> — 실전 팁으로 검토했으나 권장 상한은 게시자의 경험치입니다. 본문 추가 접근에서 유효한 내용을 확보하지 못했고, 모델·서버 버전별 검증과 품질 비교도 부족합니다. 같은 Reddit 출처에서는 원 문서로 확인한 3개를 우선했습니다.<br><span class="meta"><a href="https://reddit.com/r/LocalLLaMA/comments/1wa5odg/guidehow_to_work_around_qwen38_overthink">후보 원문 1</a></span></li>
+<li><strong>exllamav3 속도 우위·양자화 성능 99% 주장</strong> — 특정 장비·양자화·평가 세트의 개인 측정입니다. 전체 로그와 동일 조건의 외부 재현을 확인하지 못해 속도 우위나 BF16 성능 보존을 일반화하지 않았습니다. 본문 추가 접근에서도 유효한 내용을 확보하지 못했습니다.<br><span class="meta"><a href="https://reddit.com/r/LocalLLaMA/comments/1wa1jkb/exllamav3_comfortably_beats_llamacpp_running">후보 원문 1</a> · <a href="https://reddit.com/r/LocalLLaMA/comments/1wa5dp9/my_qwen3827b_taskaware_quant_reaches_99_of_bf16">후보 원문 2</a></span></li>
+<li><strong>음식 사진의 열량 추정 비교</strong> — 무작위 음식 25개의 개인 실험으로 표본이 작고 로컬·원격 실행이 섞여 있습니다. 영양 판단이나 모델의 보편 정확도로 옮기기 어렵고 오늘의 코딩·자동화 활용과 직접성이 낮습니다.<br><span class="meta"><a href="https://reddit.com/r/LocalLLaMA/comments/1w9jmo8/benchmarking_calories_evaluation_with_llms">후보 원문 1</a></span></li>
+<li><strong>GRACE의 근거 그래프·전문가 검토 연구</strong> — 논문 원문은 확인했지만 코드 공개 링크의 저장소가 확인 당시 비어 있었습니다. 즉시 활용·재현할 자료가 있는 RefactorPlatform을 연구 항목으로 우선했습니다. 철회된 논문이라는 뜻은 아닙니다.<br><span class="meta"><a href="https://arxiv.org/abs/2609.04442">후보 원문 1</a></span></li>
+<li><strong>가격 예측·채용·기업 지식 설계·중국어 맥락·거절 경계·수의학 평가 연구</strong> — 자동 검증상 활성 논문이지만 오늘은 코딩·자동화의 직접 활용과 연구 비중을 고려해 제외했습니다. 초록의 주장만으로 실무 효과, 투자 성과나 임상 정확성을 보증하지 않았습니다.<br><span class="meta"><a href="https://arxiv.org/abs/2609.05235">후보 원문 1</a> · <a href="https://arxiv.org/abs/2609.04286">후보 원문 2</a> · <a href="https://arxiv.org/abs/2609.04377">후보 원문 3</a> · <a href="https://arxiv.org/abs/2609.04384">후보 원문 4</a> · <a href="https://arxiv.org/abs/2609.04482">후보 원문 5</a> · <a href="https://arxiv.org/abs/2609.04598">후보 원문 6</a></span></li>
+<li><strong>국내 커뮤니티의 한도 초기화·구매 질문과 반응</strong> — 결제 팁 후보와 관련 글을 검토했지만 적용 서비스·요금제·신청 기한을 확인할 공식 조건이 부족합니다. 확인한 구매 질문 본문도 짧은 고민에 그쳤습니다. 은어만으로 결제 우회를 추정하거나 새 결제의 혜택을 보장하지 않았습니다. 확인 가능한 현재 Codex 한도만 별도 선정 항목에 담았습니다.<br><span class="meta"><a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=58768">후보 원문 1</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=58752">후보 원문 2</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=58788">후보 원문 3</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=58791">후보 원문 4</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=58759">후보 원문 5</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=58757">후보 원문 6</a></span></li>
+<li><strong>자동화 수익 가정·과대광고에 대한 감상</strong> — 수익 글 본문은 특정 시급을 계속 벌 수 있다는 가정의 질문이며 검증된 수입·작업 방식이 없습니다. 감상 글도 재현 가능한 새 팁이 없어 제외했습니다.<br><span class="meta"><a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=58785">후보 원문 1</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=58763">후보 원문 2</a></span></li>
+<li><strong>Last Week in AI 주간 묶음 2건</strong> — 제343회는 모델 경쟁·에이전트 운영 통제·실제 작업 완료 평가의 흐름을 교차 점검하는 데 사용했습니다. Astra, 공개 위키 사고, Fable 5.1과 데이터 보관 정책은 9월 2~7일 보고와 겹쳐 재전송하지 않았습니다. 제255회도 이전에 점검한 주간 자료입니다.<br><span class="meta"><a href="https://lastweekin.ai/p/last-week-in-ai-343-gpt-6-openais">후보 원문 1</a> · <a href="https://lastweekin.ai/p/lwiai-podcast-255-gemini-37-jalapeno">후보 원문 2</a></span></li>
+</ul><h2>주간 교차 점검</h2>
+<p>9월 7일 공개된 제343회를 이전 보고와 대조했습니다. 모델 발표 자체보다 실제 업무 완료 여부와 운영 통제를 함께 평가해야 한다는 흐름을 점검했습니다. Astra·위키 사고·Fable 5.1은 이미 다뤘고, 오늘 별도로 보완할 검증된 큰 변화는 추리지 않았습니다. 광고·프로모션이나 사건의 추가 주장은 공식 확인 없이 새 항목으로 옮기지 않았습니다. <a href="https://lastweekin.ai/p/last-week-in-ai-343-gpt-6-openais">Last Week in AI 원문</a></p>
+<h2>출처별 수집 상태</h2><p class="meta">후보 기여 수는 출처별 필터를 통과한 수입니다. 출처 간 중복·이전 발송 제외와 출처별 선정 상한 등의 후속 필터를 거친 최종 후보는 31개로, 아래 열의 합계와 다릅니다. Last Week in AI만 주간 점검용으로 240시간을 수집합니다.</p><div class="table-wrap"><table><thead><tr><th>출처</th><th>상태</th><th>확인한 항목 수</th><th>후보 기여 수</th><th>이번 선정</th><th>비고</th></tr></thead><tbody>
+<tr><td>OpenAI News</td><td>성공</td><td>1173</td><td>3</td><td>1</td><td></td></tr>
+<tr><td>Anthropic News</td><td>성공</td><td>13</td><td>0</td><td>0</td><td></td></tr>
+<tr><td>Google DeepMind</td><td>성공</td><td>100</td><td>0</td><td>0</td><td></td></tr>
+<tr><td>Hugging Face Blog</td><td>성공</td><td>859</td><td>0</td><td>0</td><td></td></tr>
+<tr><td>GitHub Changelog</td><td>성공</td><td>10</td><td>0</td><td>0</td><td></td></tr>
+<tr><td>Simon Willison LLM</td><td>성공</td><td>30</td><td>4</td><td>0</td><td></td></tr>
+<tr><td>Last Week in AI</td><td>성공</td><td>20</td><td>2</td><td>0</td><td>주간 점검용</td></tr>
+<tr><td>Hacker News AI</td><td>성공</td><td>5</td><td>5</td><td>1</td><td></td></tr>
+<tr><td>Stack Overflow AI 태그</td><td>성공</td><td>30</td><td>1</td><td>0</td><td></td></tr>
+<tr><td>arXiv AI/CL/LG</td><td>성공</td><td>529</td><td>259</td><td>1</td><td></td></tr>
+<tr><td>Reddit r/LocalLLaMA</td><td>성공</td><td>50</td><td>49</td><td>3</td><td></td></tr>
+<tr><td>Reddit r/MachineLearning</td><td>비활성</td><td>—</td><td>0</td><td>0</td><td></td></tr>
+<tr><td>DCinside AI 활용 갤러리</td><td>성공</td><td>45</td><td>44</td><td>0</td><td></td></tr>
+</tbody></table></div><footer>공식 출처라는 표시는 발표 내용의 확인 수준을 뜻하며 성능의 독립 재현을 뜻하지 않습니다. 이번 보고서는 원문·공개 코드·문서를 대조했으며 소개한 모델과 도구를 설치하거나 성능 시험을 하지는 않았습니다. 원문은 길게 복제하지 않고 요약했습니다.</footer></main></body></html>

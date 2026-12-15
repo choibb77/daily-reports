@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ko"><head><meta name="robots" content="noindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 트렌드 데일리 | 2026-09-12</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f8;color:#1c2938;font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif;font-size:16px;line-height:1.75}
+main{max-width:960px;margin:auto;padding:32px 22px 60px}header{border-bottom:4px solid #2856a3;margin-bottom:30px;padding-bottom:20px}
+h1{font-size:30px;line-height:1.35;margin:6px 0 18px}h2{font-size:23px;margin:36px 0 15px}h3{font-size:20px;line-height:1.5;margin:3px 0 10px}
+p{margin:10px 0;overflow-wrap:anywhere}a{color:#174f9c;text-underline-offset:3px;overflow-wrap:anywhere}article{background:#fff;border:1px solid #dce2eb;border-radius:12px;padding:24px;margin:18px 0}
+.meta{font-size:14px;color:#526278}.tag{font-size:13px;color:#174f9c;font-weight:700}.note{background:#e9eff9;border-left:4px solid #5176ad;padding:13px 17px;margin:18px 0}
+.sources{font-size:14px;border-top:1px solid #e2e7ef;padding-top:12px}.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;background:#fff;font-size:14px}th,td{text-align:left;border:1px solid #d6deea;padding:10px;vertical-align:top}th{background:#e6edf8}ul{padding-left:22px}li{margin:12px 0}footer{margin-top:35px;border-top:1px solid #d6deea;padding-top:15px;font-size:13px;color:#526278}
+@media(max-width:600px){main{padding:20px 14px 40px}h1{font-size:25px}article{padding:18px}h2{font-size:21px}h3{font-size:18px}}
+@media print{body{background:white}main{max-width:none;padding:0}article{break-inside:avoid}a{color:#222}}
+</style></head><body><main><header><p class="tag">검증과 활용 중심의 아침 보고서</p>
+<h1>🤖 AI 트렌드 데일리 | 2026-09-12</h1><p>오늘은 수정 후 재검토와 반복 작업 예약처럼 개발자가 실제로 쓰는 흐름의 변화를 먼저 살폈습니다. 이미지 작업 연결, 데이터 공개 도구의 보안 수정, 조직 사용량 지표와 로컬 모델 도구는 이용 조건과 함께 정리했습니다.</p>
+<p class="meta">작성 기준: 2026-09-12 07:25 KST · 최근 72시간 후보 51개 · 선정 7개</p></header>
+<div class="note">활성 출처 12곳 수집 성공, 실패 0곳. 최근 72시간 후보 51개 중 7개를 선정했습니다. arXiv 자동 확인 32건에서 철회·취소로 제외된 항목은 없었으며 이번 보고서에는 논문을 선정하지 않았습니다.</div>
+<h2>오늘의 핵심 소식</h2>
+<article id="item-1"><p class="tag">공식 발표·코드 검토 · 공식 공지·사용 문서 대조</p>
+<h3>1. Copilot이 재검토 때 해결된 의견을 자동으로 닫습니다</h3><p class="meta">변경 공지 2026-09-11</p>
+<p><strong>핵심</strong> — GitHub의 AI 코드 검토가 수정된 코드를 다시 읽고, 해결됐다고 판단한 자신의 검토 의견을 자동으로 닫습니다. 제안된 수정을 적용할 때는 변경 기록에 남길 메시지도 작성합니다.</p>
+<p><strong>의미</strong> — 수정을 여러 번 올리는 개발자는 이미 처리한 의견을 일일이 정리하는 일을 줄이고, 남은 문제에 집중할 수 있습니다. 다만 수정 후 재검토를 요청하거나 새 변경마다 검토하도록 설정해야 합니다.</p>
+<p><strong>확인</strong> — 공식 공지·사용 문서 확인. 자동으로 의견을 닫는 기능과 재검토 실행 설정은 별개이며, 회사가 제시한 정확도·비용 개선은 독립 재현하지 않았습니다.</p>
+<p>검토 도구가 소스 파일을 읽는 데 더해 빌드·테스트 명령 등으로 코드를 확인할 수 있도록 확대됐습니다. 가벼운 검토 단계인 Lite에도 여러 에이전트가 각자 살핀 결과를 합치는 방식이 적용됐습니다. 모든 저장소에서 모든 테스트를 실행한다는 보장은 아닙니다.</p><p><strong>어디에 쓸까</strong> — 코드를 고쳐 올린 뒤 검토자 목록에서 Copilot 재검토를 요청합니다. 매번 실행하려면 저장소 자동 검토 규칙에서 새 변경 검토(Review new pushes)를 켭니다. 검토용 실행 환경에 필요한 의존성·명령이 준비돼 있는지도 확인합니다.</p>
+<p><strong>교차 검증과 한계</strong> — 공지의 의견 자동 닫기는 재검토 중 이뤄집니다. 사용 문서는 새 변경을 올리는 것만으로 재검토가 시작되지는 않는다고 설명합니다. 검토 환경과 방화벽 설정을 별도로 구성할 수 있으며, 품질 개선 수치는 GitHub 내부 실험입니다. 기존에 보고한 병합 승인 기능과 이번 변경을 구별했습니다.</p>
+<p class="sources"><a href="https://github.blog/changelog/2026-09-11-auto-resolution-and-analysis-updates-in-copilot-code-review">변경 공지</a> · <a href="https://docs.github.com/en/copilot/how-tos/use-copilot-agents/request-a-code-review/use-code-review">재검토·실행 환경 설정</a></p></article>
+<article id="item-2"><p class="tag">공식 발표·반복 업무 자동화 · 공식 릴리스·실행 조건 대조</p>
+<h3>2. VS Code에서 AI 작업을 매일·매주 예약할 수 있습니다</h3><p class="meta">VS Code 1.137 출시 2026-09-09 · GitHub 주간 공지 2026-09-10</p>
+<p><strong>핵심</strong> — VS Code 1.137이 저장한 지시문과 실행 설정으로 AI 작업을 반복하는 Automations를 시험 공개했습니다. 매시간·매일·매주 실행하거나 필요할 때 직접 실행할 수 있습니다.</p>
+<p><strong>의미</strong> — 예를 들어 매일 최근 코드 변경을 요약하거나 새 이슈를 분류하는 작업을 저장해 두고 결과 기록을 확인할 수 있습니다. 먼저 수동으로 한 번 실행해 범위와 결과를 확인한 뒤 예약하는 방식입니다.</p>
+<p><strong>확인</strong> — 공식 문서 확인. 순차 배포 중이며 실행 컴퓨터가 깨어 있고 작업을 실행하는 프로그램이 켜져 있어야 합니다. 각 실행에는 선택한 모델의 사용량이 발생합니다.</p>
+<p>설정에서 chat.automations.enabled를 켜고 Agents 창의 Automations에서 작업·폴더·모델·권한을 정합니다. 정식 배포판에서는 설정이 기본적으로 꺼져 있고 Insiders에서는 켜져 있습니다. 일간·주간 일정은 실행 환경의 현지 시간대를 사용합니다.</p><p><strong>어디에 쓸까</strong> — 작업을 수동 일정으로 만들고 지금 실행(Run now)한 다음 실행 이력(History)에서 응답과 변경을 읽습니다. 적절하면 매일 또는 매주 일정으로 바꿉니다. 파일을 바꿀 필요가 없는 요약 작업은 지시문에 읽기 범위를 구체적으로 적는 방식을 제안합니다.</p>
+<p><strong>교차 검증과 한계</strong> — Agent Host 기반 일정은 해당 프로세스, 다른 일정은 VS Code 창이 실행 중이어야 합니다. 중단 후 누락 일정이 한 번 보충 실행될 수 있지만 모든 누락분이 재실행된다고 보장하지 않습니다. 같은 자동화는 한 번에 한 세션만 실행하며 조직 정책·승인 요구가 그대로 적용됩니다. 주간 묶음의 HydraFusion·JetBrains 내용은 기존 보고와 겹쳐 다시 설명하지 않았습니다.</p>
+<p class="sources"><a href="https://code.visualstudio.com/docs/agents/run/automations">예약 작업 공식 문서</a> · <a href="https://aka.ms/VSCode/137">VS Code 1.137 릴리스</a> · <a href="https://github.blog/changelog/2026-09-10-github-copilot-weekly-releases-september-7">발견한 GitHub 주간 공지</a></p></article>
+<article id="item-3"><p class="tag">공식 활용 예제·이미지 작업 · 공식 활용 글·문서·공개 코드 대조</p>
+<h3>3. Gradio 예제가 이미지 생성·편집 단계를 한 화면에 연결합니다</h3><p class="meta">예제 소개 2026-09-10 · 예제 설정의 Gradio 버전 6.26.0</p>
+<p><strong>핵심</strong> — Hugging Face가 이미지 생성·편집 도구 AUTOMATIC1111의 주요 기능을 Gradio 작업 흐름으로 구성한 Workflow1111을 소개했습니다. 입력·모델·결과를 선으로 연결해 이미지 생성, 배경 제거 등 여러 단계를 조합합니다.</p>
+<p><strong>의미</strong> — 같은 이미지를 여러 도구에 다시 올리는 대신, 한 입력을 편집·분석·영상화 단계로 이어 보낼 수 있습니다. 완성한 흐름은 프로그램이나 AI에 연결하는 외부 도구로도 호출할 수 있습니다.</p>
+<p><strong>확인</strong> — 소개 글·개발 문서·예제 코드 확인. 외부 모델은 로그인한 사용자의 이용 한도를 쓰며, 웹 화면에서 여러 단계를 동시에 실행하는 방식은 코드로 호출할 때는 적용되지 않습니다.</p>
+<p>예제에는 문장으로 이미지 만들기, 원본 이미지 편집, 배경 제거, 생성 조건 읽기, 이미지의 영상화 등이 들어 있습니다. 외부 서비스 호출과 자체 Python 처리를 함께 연결합니다. 로컬 Python 함수라고 해서 반드시 외부 통신이 없는 것은 아닙니다.</p><p><strong>어디에 쓸까</strong> — 공개 예제를 복제하고 본인 Hugging Face 계정으로 연결한 뒤 필요한 흐름 하나부터 바꿉니다. 자체 GPU로 모델을 실행하려면 그 모델을 불러오는 Python 함수를 준비해 연결해야 합니다. API 연동 전에는 client.view_api()로 실제 입력·출력 묶음을 확인합니다.</p>
+<p><strong>교차 검증과 한계</strong> — 현재 공식 문서에서 API는 연결된 처리 흐름 단위로 생성되며, 그 흐름에 결과가 여러 개면 함께 반환한다고 설명합니다. 또한 웹 화면은 독립 분기를 병렬로 실행하지만 API는 현재 순차 실행합니다. 소개 글의 &#x27;출력마다 API&#x27;나 병렬 속도를 문자 그대로 일반화하지 않았습니다. 공개 코드의 호출자 토큰 처리와 MCP 실행 설정을 확인했으며 이미지 품질·속도는 시험하지 않았습니다.</p>
+<p class="sources"><a href="https://huggingface.co/blog/gradio-workflow-1111">공식 예제 소개</a> · <a href="https://gradio.app/guides/workflows">작업 흐름·API의 현재 동작</a> · <a href="https://huggingface.co/spaces/ysharma/Workflow1111/tree/main">예제와 공개 코드</a></p></article>
+<h2>추가로 볼 실전 자료</h2>
+<article id="item-4"><p class="tag">개발자 사례·보안 수정 · 프로젝트 공식 공지·변경 기록 대조</p>
+<h3>4. Datasette가 AI 감사와 사람의 교차 검토를 거쳐 보안판을 배포했습니다</h3><p class="meta">변경 기록 기준 2026-09-10 · 공식 블로그 공지 2026-09-11</p>
+<p><strong>핵심</strong> — SQLite 데이터를 웹으로 조회·공유하는 Datasette가 안정판 0.65.4와 시험판 1.0a39를 배포했습니다. 비공개 데이터의 권한 확인, 질의문 구성, 응답 캐시 등에서 발견된 문제를 수정했습니다.</p>
+<p><strong>의미</strong> — 인증된 사용자에게 비공개 표를 제공하는 인터넷 공개 서버 운영자가 우선 확인할 업데이트입니다. 개발팀은 한 사람이 문제 재현 테스트를 만들고 다른 사람이 수정을 맡는 방식으로 AI 감사 결과를 검토했습니다.</p>
+<p><strong>확인</strong> — 프로젝트 공지·두 버전 변경 기록 확인. Datasette Cloud에는 적용됐다고 발표했으며, 자체 운영 서버는 사용 중인 배포 계열의 업데이트를 확인해야 합니다.</p>
+<p>외부 제보를 계기로 여러 AI 모델로 유사 문제를 찾은 뒤 사람이 수정과 검토를 진행했다고 설명합니다. 안정판에는 선택된 수정이 반영됐고, 시험판에는 추가 권한·HTML·인증 관련 수정도 포함됐습니다. 두 버전의 수정 범위가 완전히 같지는 않습니다.</p><p><strong>어디에 쓸까</strong> — 공개 서버가 비공개 데이터를 함께 다룬다면 현재 버전과 인증 플러그인 구성을 확인하고 해당 계열의 보안판을 적용합니다. 자체 개발에서도 문제를 보여 주는 테스트와 수정 구현을 서로 다른 사람이 검토하는 절차를 참고할 수 있습니다.</p>
+<p><strong>교차 검증과 한계</strong> — 두 변경 기록에서 권한 검사·질의문 처리·비공개 응답 캐시 수정이 실제 포함됐음을 대조했습니다. 일부 재현 테스트는 이용자의 업데이트 시간을 확보하려고 공개를 미뤘다고 합니다. AI 사용을 모든 취약점 제거의 증거나 특정 모델 간 성능 비교로 해석하지 않았습니다.</p>
+<p class="sources"><a href="https://datasette.io/blog/2026/september-security-releases/">공식 보안 공지</a> · <a href="https://docs.datasette.io/en/stable/changelog.html#v0-65-4">안정판 0.65.4 변경 기록</a> · <a href="https://docs.datasette.io/en/latest/changelog.html#v1-0-a39">시험판 1.0a39 변경 기록</a> · <a href="https://simonwillison.net/2026/Sep/11/datasette-security">개발자의 작업 방식 설명</a></p></article>
+<article id="item-5"><p class="tag">공식 발표·조직 사용량 관리 · 공식 공지·조회 조건 대조</p>
+<h3>5. Copilot 사용량 보고서가 VS Code Agents 창 활동을 따로 집계합니다</h3><p class="meta">정식 지표 추가 공지 2026-09-11</p>
+<p><strong>핵심</strong> — GitHub가 조직·기업용 Copilot 보고서에 VS Code의 전용 Agents 창 사용자 수, 세션 수, 사용자 메시지 수를 추가했습니다. 하루 단위와 28일 보고서, 사용자별 보고서에서 확인할 수 있습니다.</p>
+<p><strong>의미</strong> — 도입 담당자는 전용 Agents 창을 실제로 쓰는 팀과 이용 추이를 기존 편집기 기능 사용량과 구별할 수 있습니다. 활동 횟수 자체가 코드 품질이나 절약한 시간을 뜻하지는 않습니다.</p>
+<p><strong>확인</strong> — 공식 공지·API 문서 확인. 사용량 수집 정책과 조회 권한이 필요하며, 데이터가 없는 선택 항목은 누락되거나 null일 수 있습니다.</p>
+<p>이번 지표는 별도로 열리는 VS Code Agents 창에 한정됩니다. 편집기 창의 Agent Mode나 일반 집계와 동일한 수치로 취급하면 안 됩니다. 기업·조직 합계와 사용자별 사용 여부·횟수를 구분합니다.</p><p><strong>어디에 쓸까</strong> — 권한이 있는 관리자는 Copilot usage metrics 정책을 켜고 해당 기간 보고서를 조회합니다. 보고서를 가공할 때 새 필드가 없거나 null인 경우를 0회 사용으로 곧바로 치환하지 않는 처리를 제안합니다.</p>
+<p><strong>교차 검증과 한계</strong> — 공지에서 대상 창과 선택 필드의 누락 규칙을 확인했고 API 문서에서 정책·기업 조회 권한을 대조했습니다. 신규 일간 집계는 daily_active_vscode_agent_users, 사용자 여부는 used_vscode_agent, 횟수 묶음은 totals_by_vscode_agent입니다. 개인 요금제의 모든 사용자가 이 관리 보고서를 볼 수 있다는 뜻은 아닙니다.</p>
+<p class="sources"><a href="https://github.blog/changelog/2026-09-11-add-vs-code-agents-to-copilot-usage-metrics">지표 변경 공지</a> · <a href="https://docs.github.com/rest/copilot/copilot-usage-metrics">사용량 보고서 API</a></p></article>
+<article id="item-6"><p class="tag">커뮤니티 실전 팁·로컬 코드 학습 · 원 저장소·기본 설정 확인, 효과 재현은 미실시</p>
+<h3>6. CodeFinetuner로 내 저장소에 맞는 코드 자동완성을 학습할 수 있습니다</h3><p class="meta">커뮤니티 소개 수집 2026-09-12 KST · 저장소의 최초 출시일로 해석하지 않음</p>
+<p><strong>핵심</strong> — CodeFinetuner는 소스에서 함수·문장 일부를 가린 학습 예제를 만들고, 작은 코드 모델을 추가 학습해 편집기 자동완성에 연결하는 도구입니다. 데이터 준비·학습·평가·로컬 실행용 파일 변환을 한 흐름으로 묶습니다.</p>
+<p><strong>의미</strong> — 자주 쓰는 함수와 코드 형태가 많은 프로젝트에서, 일반 모델과 프로젝트에 맞춘 모델의 자동완성을 비교할 수 있습니다. 작업 전체를 맡기는 코딩 에이전트보다는 커서 위치의 코드 이어 쓰기에 해당합니다.</p>
+<p><strong>확인</strong> — 커뮤니티 소개를 원 저장소·설정 파일로 대조했습니다. Python 3.12 이상과 학습 환경 준비가 필요하며, 평가 점수가 실제 편집기의 완성 품질을 보장하지 않습니다.</p>
+<p>기본 예제는 Qwen2.5-Coder-3B와 C 소스 확장자 .c·.h를 사용합니다. 다른 언어는 파서와 코드 블록 정의를 확인해야 합니다. 학습 후 GGUF라는 로컬 실행용 모델 파일로 변환해 llama.vscode 또는 llama.vim 등에 연결합니다.</p><p><strong>어디에 쓸까</strong> — 훈련·검증·시험용 코드를 나눠 준비하고, 모델·언어·파일 확장자를 실제 저장소에 맞춥니다. 기본 모델과 추가 학습 모델을 같은 시험 데이터로 비교한 뒤 편집기에서도 확인합니다. 로컬 학습을 택할 때와 외부 GPU에 코드를 올릴 때의 데이터 위치는 달라집니다.</p>
+<p><strong>교차 검증과 한계</strong> — README의 평가는 가장 가능성이 높은 결과를 고르는 방식이며, 편집기 확장은 여러 후보에서 결과를 뽑으므로 수치가 그대로 재현되지 않는다고 명시합니다. 기본 설정은 C 언어이며 임의 언어·ABAP 지원을 확인한 것은 아닙니다. 선택적 실행 추적은 기본 비활성입니다. Reddit 본문 접근은 실패해 원 저장소를 근거로 설명했으며 최소 GPU 용량·학습 시간·개선율은 추정하지 않았습니다.</p>
+<p class="sources"><a href="https://github.com/cuolm/codefinetuner">원 저장소와 사용 문서</a> · <a href="https://github.com/cuolm/codefinetuner/blob/master/config/codefinetuner_config.yaml">기본 모델·언어·평가 설정</a> · <a href="https://github.com/cuolm/codefinetuner/blob/master/pyproject.toml">Python 요구 조건</a> · <a href="https://www.reddit.com/r/LocalLLaMA/comments/1wdp9qc/codefinetuner_finetune_a_local_code_autocomplete/">발견한 커뮤니티 글</a></p></article>
+<article id="item-7"><p class="tag">커뮤니티 실전 팁·로컬 모델 메모리 · 개인 구현·공개 코드 대조, 성능은 미검증</p>
+<h3>7. llama-manager가 대화 길이에 따라 메모리 설정을 바꾸는 시험판을 공개했습니다</h3><p class="meta">커뮤니티 소개 수집 2026-09-12 KST</p>
+<p><strong>핵심</strong> — llama-manager는 로컬 모델의 대화가 길어져 메모리가 부족해지면 설정을 단계적으로 바꾸는 도구입니다. 생성 가속 기능을 끄거나 이미지 처리 부분을 CPU로 옮기고, 필요할 때 대화 계산 기록의 저장 정밀도를 낮춥니다.</p>
+<p><strong>의미</strong> — 처음부터 긴 대화에 맞춰 모든 설정을 타협하지 않고, 사용 중 필요한 단계에 도달했을 때 조정하는 방식을 시험할 수 있습니다. 다만 뒤 단계로 갈수록 생성 속도나 결과가 달라질 수 있습니다.</p>
+<p><strong>확인</strong> — 커뮤니티 정보·검증 필요. 작성자 저장소와 설정은 확인했지만, 별도 수정한 llama.cpp와 단일 GPU를 쓰는 시험판이며 장시간 안정성·출력 품질은 재현하지 않았습니다.</p>
+<p>작성자의 시험 환경은 Ubuntu Server·RTX 5090·CUDA 13.1입니다. 소개 글의 최대 대화 길이 사례도 마지막 단계에서는 대화 계산 기록을 압축합니다. 제목만 보고 압축 없이 최대 길이를 달성했다고 해석하면 안 됩니다.</p><p><strong>어디에 쓸까</strong> — 시험하려면 Node.js·npm과 프로젝트가 지정한 llama.cpp 수정판 빌드가 필요합니다. 설정의 ladder에서 적용 순서를 정하고, 기본 정밀도 하한과 유휴 해제 조건을 읽어야 합니다. 같은 모델을 여러 사람이 함께 쓰는 운영 서버에 곧바로 적용하는 용도로 제안하지 않습니다.</p>
+<p><strong>교차 검증과 한계</strong> — README는 CPU 단독·다중 장치 추론을 지원하지 않고, 설정 변화가 개별 요청이 아니라 모델 전체에 적용된다고 명시합니다. 24GB 사례는 실제 다른 장비 측정이 아니라 메모리 여유 설정으로 흉내 낸 결과입니다. 계산 기록 변환 코드도 개선 중입니다. 저장소 기본 유휴 해제 10분과 예제 파일의 3,000초 설정은 구별했습니다.</p>
+<p class="sources"><a href="https://github.com/wadealexc/llama-manager">프로젝트·알려진 제한</a> · <a href="https://github.com/wadealexc/llama-manager/blob/main/config.example.yaml">설정 예제</a> · <a href="https://www.reddit.com/r/LocalLLaMA/comments/1wdqit1/running_qwen3827bq4_at_max_context_on_a_32_gb_gpu/">작성자 사용기와 댓글</a></p></article>
+<h2>이번에 제외한 중요 항목</h2><p>제외·주간 점검 44개 후보를 아래와 같이 정리했습니다.</p><ul>
+<li><strong>기존 발표와 후속 소개의 중복</strong> — Astra·Blender 연속 사례·Agents API·나비에–스토크스 증명 소개는 앞선 보고와 주요 사실이 겹칩니다. 새로 확인된 적용 조건이 없는 반복 설명은 보내지 않습니다.<br><span class="meta"><a href="https://openai.com/index/gpt-6-astra-next-generation-work">후보 원문 1</a> · <a href="https://simonwillison.net/2026/Sep/9/blender-viewer">후보 원문 2</a> · <a href="https://developers.openai.com/api/docs/guides/agents-api/overview">후보 원문 3</a> · <a href="https://johndcook.com/blog/2026/09/09/formal-method-revolution">후보 원문 4</a> · <a href="https://simonwillison.net/2026/Sep/8/on-navier-stokes">후보 원문 5</a></span></li>
+<li><strong>수학 연구의 공로·자료 사용 논쟁</strong> — 관련 논쟁은 앞선 보고에서 다뤘습니다. 이번 보도와 게시물의 새 주장·당사자 입장·연구 자료를 충분히 대조하지 못해 확정 사실로 전달하지 않습니다.<br><span class="meta"><a href="https://economist.com/science-and-technology/2026/09/11/top-mathematicians-are-outraged-by-openais-methods">후보 원문 1</a> · <a href="https://mathstodon.xyz/@andreasthom/117240535270608201">후보 원문 2</a></span></li>
+<li><strong>특정 업종·기관과 내부 운영·정책 자료</strong> — 대규모 저장소 설계, 금융업 전용 제품, 항균물질 연구, 미국 정부 기관 지원, 정책 기고와 이사회 인사는 검토했으나 이번 독자의 코딩·일상 자동화에 직접 적용할 변화부터 우선했습니다. 특정 기관 지원을 일반 구독 할인으로 해석하지 않습니다.<br><span class="meta"><a href="https://openai.com/index/scaling-storage-one-billion-users-part-one">후보 원문 1</a> · <a href="https://openai.com/index/introducing-chatgpt-financial-services">후보 원문 2</a> · <a href="https://openai.com/index/using-codex-chatgpt-to-search-for-new-antimicrobials">후보 원문 3</a> · <a href="https://openai.com/index/expanding-ai-access-us-government">후보 원문 4</a> · <a href="https://openai.com/index/ai-policy-window">후보 원문 5</a> · <a href="https://openai.com/index/paul-christiano-joins-openai-foundation-board">후보 원문 6</a></span></li>
+<li><strong>AI 코드 검토 원칙의 인용</strong> — 테스트·보안 검토의 필요성을 설명하는 의견입니다. 새 기능이나 재현 가능한 적용 자료가 있는 Datasette의 구체적 작업 사례를 대신 선정했습니다.<br><span class="meta"><a href="https://simonwillison.net/2026/Sep/11/boris-cherny">후보 원문 1</a></span></li>
+<li><strong>Claude 연령 확인 글의 재공유</strong> — 공식 문서 표기일이 2026년 5월 18일입니다. 커뮤니티 재공유를 9월의 새 연령 정책이나 모든 이용자에 대한 새 신분증 의무로 소개하지 않습니다.<br><span class="meta"><a href="https://support.claude.com/en/articles/15171100-age-assurance-on-claude">후보 원문 1</a></span></li>
+<li><strong>평가 검색·실험 재현·검색 답변 안전·채점 보호 연구</strong> — 코딩·자동화와 연결되는 연구 후보입니다. 범위와 초록을 검토했지만 논문 전체·코드·평가 조건까지 충분히 대조하지 못해 이번에는 문서로 조건을 확인한 사용 도구를 우선했습니다.<br><span class="meta"><a href="https://arxiv.org/abs/2609.11115">후보 원문 1</a> · <a href="https://arxiv.org/abs/2609.11117">후보 원문 2</a> · <a href="https://arxiv.org/abs/2609.11758">후보 원문 3</a> · <a href="https://arxiv.org/abs/2609.11028">후보 원문 4</a></span></li>
+<li><strong>전문 영역과 이론 중심 연구</strong> — 수술실 음성 제어, 다중 입력 공격 이론, 사회행동 모사, 정신건강 낙인 분석은 별도 전문 검토가 필요합니다. 이번 실무 동향 보고서에서는 직접성과 설명 분량을 고려해 제외했습니다.<br><span class="meta"><a href="https://arxiv.org/abs/2609.11231">후보 원문 1</a> · <a href="https://arxiv.org/abs/2609.10613">후보 원문 2</a> · <a href="https://arxiv.org/abs/2509.18052">후보 원문 3</a> · <a href="https://arxiv.org/abs/2604.25053">후보 원문 4</a></span></li>
+<li><strong>취약점 발견 주장 인용</strong> — 원 취약점의 영향 범위·수정 상태까지 충분히 대조하지 못했습니다. 검증된 보안 공지와 수정 버전이 있는 Datasette를 우선했습니다.<br><span class="meta"><a href="https://simonwillison.net/2026/Sep/10/calif-research">후보 원문 1</a></span></li>
+<li><strong>국내 구독·포인트·사용량 초기화 글</strong> — 원문은 모델 예상, 결제 포인트 표시 질문 또는 실질 본문이 없는 글이었습니다. 새로운 공식 할인·초기화 혜택·조건 변경은 확인되지 않아 절약 팁으로 선정하지 않았습니다.<br><span class="meta"><a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=65385">후보 원문 1</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=65428">후보 원문 2</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=65408">후보 원문 3</a></span></li>
+<li><strong>국내 개인 감상·일반 글·게임 제작 후기</strong> — 개인 경험과 감상 또는 비기술적 글입니다. 게임 제작 후기는 원문을 읽었으나 공개 코드·설정·비교 조건이 부족해 일반 성능이나 따라 할 수 있는 작업법으로 옮기지 않았습니다.<br><span class="meta"><a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=65418">후보 원문 1</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=65384">후보 원문 2</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=65411">후보 원문 3</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=65415">후보 원문 4</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=65395">후보 원문 5</a></span></li>
+<li><strong>장비별 모델·GPU 구매 질문</strong> — 장비에 무엇을 실행할지 묻는 글로, 새 검증 결과나 구체적인 해결책을 확인하지 못했습니다. 사용 팁 자동 분류가 붙어 있어도 질문 자체를 추천으로 바꾸지 않습니다.<br><span class="meta"><a href="https://reddit.com/r/LocalLLaMA/comments/1wdl7vp/any_12gb_vram_users_out_there">후보 원문 1</a> · <a href="https://reddit.com/r/LocalLLaMA/comments/1wdlp6o/512gb_ddr4_2x_rtx3090_what_couldshould_i_be">후보 원문 2</a> · <a href="https://reddit.com/r/LocalLLaMA/comments/1wdooag/what_gpus_will_give_me_good_speeds_and_on_dsv4">후보 원문 3</a></span></li>
+<li><strong>여러 로컬 모델의 대기 메모리 절감</strong> — 작성자의 대기 상태 측정이며 공개 구현·재현 조건이 충분하지 않습니다. 댓글은 모델을 동시에 깨울 때의 최고 메모리 사용량을 따로 재야 한다고 지적합니다. 대기 절감 수치를 GPU 구매 판단으로 일반화하지 않았습니다.<br><span class="meta"><a href="https://reddit.com/r/LocalLLaMA/comments/1wdnncg/saving_79gb_of_idle_vram_on_a_multimodel_agent">후보 원문 1</a></span></li>
+<li><strong>추가 사전학습과 문서 검색 방식의 비교</strong> — 데이터·모델·질문 집합·실행 조건을 충분히 대조하지 못했습니다. 특정 결과를 모든 업무 데이터 처리의 우열로 소개하지 않습니다.<br><span class="meta"><a href="https://reddit.com/r/LocalLLaMA/comments/1wdqujp/comparing_continued_pretraining_to_rag_accuracy">후보 원문 1</a></span></li>
+<li><strong>사람 같은 대화를 표방한 개인 조정 모델</strong> — 소개 목적은 확인했으나 객관적 비교와 재현 조건을 대조하지 못해 실전 추천에서 제외했습니다.<br><span class="meta"><a href="https://reddit.com/r/LocalLLaMA/comments/1wdl2qa/qwen3827bhumanlikechat_a_model_i_tuned_to_imitate">후보 원문 1</a></span></li>
+<li><strong>소형 모델 학습 비용·점수 주장</strong> — 총비용 범위와 평가·학습 조건을 대조하지 못해 낮은 비용 수치만 전달하지 않습니다.<br><span class="meta"><a href="https://hugovergnes.github.io/little-lm-3-8b">후보 원문 1</a></span></li>
+<li><strong>학습 허용 설정이 다시 켜진다는 신고</strong> — 개인 신고의 재현 조건·현재 제품 상태·공식 확인을 대조하지 못했습니다. 모든 계정에서 일어나는 변경으로 단정하지 않습니다.<br><span class="meta"><a href="https://news.ycombinator.com/item?id=49643556">후보 원문 1</a></span></li>
+<li><strong>Anthropic의 AI 악용 위협 보고서</strong> — 공식 개요와 사이버 사례 일부를 확인했습니다. 작년 12월부터 올해 8월까지의 관찰 사례이며 일반적인 모든 악용을 대표하지 않는다는 한계가 있습니다. 개별 사건의 외부 근거와 전체 보고서를 충분히 검토하지 못해 별도 심층 검토 대상으로 남겼습니다.<br><span class="meta"><a href="https://anthropic.com/threat-intelligence-report-september-2026">후보 원문 1</a></span></li>
+<li><strong>Last Week in AI 주간 점검</strong> — 공개 설명과 주요 목록을 기존 보고와 대조했습니다. 새로 보완할 주요 사실이 확인되지 않아 오늘 소식으로 재전송하지 않았습니다.<br><span class="meta"><a href="https://lastweekin.ai/p/lwiai-podcast-256-fable-51-astra">후보 원문 1</a> · <a href="https://lastweekin.ai/p/last-week-in-ai-343-gpt-6-openais">후보 원문 2</a></span></li>
+<li><strong>음성 AI 구성·지연 시간 질문</strong> — 해결된 새 방법을 확인하지 못한 질문입니다. 목표 지연 시간을 실제 검증된 성능으로 소개하지 않습니다.<br><span class="meta"><a href="https://stackoverflow.com/questions/80002133/voice-ai-developers-what-architecture-delivers-the-best-latency-quality-and-c">후보 원문 1</a></span></li>
+</ul><h2>주간 교차 점검</h2>
+<p>제256회는 9월 9일 게시됐지만 9월 3일 녹음된 방송입니다. 공개 설명·항목 목록의 Fable 5.1, Astra 예고, 공개 위키 사고와 제343회의 주요 내용을 앞선 보고와 대조했습니다. 오늘 새로 확인한 발표로 반복하지 않았고, 공개 목록만 확인한 내용을 방송 전체 청취나 개별 사건 독립 검증으로 표현하지 않았습니다. <a href="https://lastweekin.ai/p/lwiai-podcast-256-fable-51-astra">Last Week in AI 원문</a></p>
+<h2>출처별 수집 상태</h2><p class="meta">후보 기여 수는 출처별 필터를 통과한 수입니다. 출처 간 중복·이전 발송 제외와 출처별 선정 상한 등의 후속 필터를 거친 최종 후보는 51개로, 아래 열의 합계와 다릅니다. Last Week in AI만 주간 점검용으로 240시간을 수집합니다.</p><div class="table-wrap"><table><thead><tr><th>출처</th><th>상태</th><th>확인한 항목 수</th><th>후보 기여 수</th><th>이번 선정</th><th>비고</th></tr></thead><tbody>
+<tr><td>OpenAI News</td><td>성공</td><td>1190</td><td>10</td><td>0</td><td></td></tr>
+<tr><td>Anthropic News</td><td>성공</td><td>13</td><td>0</td><td>0</td><td></td></tr>
+<tr><td>Google DeepMind</td><td>성공</td><td>100</td><td>0</td><td>0</td><td></td></tr>
+<tr><td>Hugging Face Blog</td><td>성공</td><td>861</td><td>2</td><td>1</td><td></td></tr>
+<tr><td>GitHub Changelog</td><td>성공</td><td>10</td><td>5</td><td>3</td><td></td></tr>
+<tr><td>Simon Willison LLM</td><td>성공</td><td>30</td><td>6</td><td>1</td><td></td></tr>
+<tr><td>Last Week in AI</td><td>성공</td><td>20</td><td>2</td><td>0</td><td>주간 점검용</td></tr>
+<tr><td>Hacker News AI</td><td>성공</td><td>11</td><td>11</td><td>0</td><td></td></tr>
+<tr><td>Stack Overflow AI 태그</td><td>성공</td><td>30</td><td>1</td><td>0</td><td></td></tr>
+<tr><td>arXiv AI/CL/LG</td><td>성공</td><td>541</td><td>242</td><td>0</td><td></td></tr>
+<tr><td>Reddit r/LocalLLaMA</td><td>성공</td><td>50</td><td>49</td><td>2</td><td></td></tr>
+<tr><td>Reddit r/MachineLearning</td><td>비활성</td><td>—</td><td>0</td><td>0</td><td></td></tr>
+<tr><td>DCinside AI 활용 갤러리</td><td>성공</td><td>45</td><td>45</td><td>0</td><td></td></tr>
+</tbody></table></div><footer>공식 출처라는 표시는 발표 내용의 확인 수준을 뜻하며 성능의 독립 재현을 뜻하지 않습니다. 이번 보고서는 원문·공개 코드·문서를 대조했으며 소개한 모델과 도구를 설치하거나 성능 시험을 하지는 않았습니다. 원문은 길게 복제하지 않고 요약했습니다.</footer></main></body></html>

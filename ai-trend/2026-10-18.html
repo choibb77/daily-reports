@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ko"><head><meta name="robots" content="noindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 트렌드 데일리 | 2026-10-18</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f8;color:#1c2938;font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif;font-size:16px;line-height:1.75}
+main{max-width:960px;margin:auto;padding:32px 22px 60px}header{border-bottom:4px solid #2856a3;margin-bottom:30px;padding-bottom:20px}
+h1{font-size:30px;line-height:1.35;margin:6px 0 18px}h2{font-size:23px;margin:36px 0 15px}h3{font-size:20px;line-height:1.5;margin:3px 0 10px}
+p{margin:10px 0;overflow-wrap:anywhere}a{color:#174f9c;text-underline-offset:3px;overflow-wrap:anywhere}article{background:#fff;border:1px solid #dce2eb;border-radius:12px;padding:24px;margin:18px 0}
+.meta{font-size:14px;color:#526278}.tag{font-size:13px;color:#174f9c;font-weight:700}.note{background:#e9eff9;border-left:4px solid #5176ad;padding:13px 17px;margin:18px 0}
+.sources{font-size:14px;border-top:1px solid #e2e7ef;padding-top:12px}.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;background:#fff;font-size:14px}th,td{text-align:left;border:1px solid #d6deea;padding:10px;vertical-align:top}th{background:#e6edf8}ul{padding-left:22px}li{margin:12px 0}footer{margin-top:35px;border-top:1px solid #d6deea;padding-top:15px;font-size:13px;color:#526278}
+@media(max-width:600px){main{padding:20px 14px 40px}h1{font-size:25px}article{padding:18px}h2{font-size:21px}h3{font-size:18px}}
+@media print{body{background:white}main{max-width:none;padding:0}article{break-inside:avoid}a{color:#222}}
+</style></head><body><main><header><p class="tag">검증과 활용 중심의 아침 보고서</p>
+<h1>🤖 AI 트렌드 데일리 | 2026-10-18</h1><p>새 기능·비용 조건·문서와 영상 활용·연구 10건입니다. 요청 문장은 편집자 예시이며 대괄호를 내 자료로 바꿔 쓰세요.</p>
+<p class="meta">작성 기준: 2026-10-18 07:27 KST · 정규 후보 61개 · 추가 조사 포함 67개 · 선정 10개</p></header>
+<div class="note">정규 최근 72시간 수집은 15개 출처 성공·0개 실패, 후보 61건입니다. 직접 조사 6건을 더해 총 67건을 선별했습니다. 결제 추가 수집은 서버 대기 후 다시 시도해 7개 성공·1개 실패, 42건을 얻었습니다. arXiv는 정상 빈 피드였습니다. DCinside의 등록 88개 목록을 찾지 못해 설정된 4개 갤러리만 수집했습니다.</div>
+<h2>주요 소식</h2>
+<article id="item-1"><p class="tag">모델 업데이트 · 공식 자료 확인</p>
+<h3>1. DeepSeek, 작업 시간과 답변 길이를 줄인 Flash 1017 공개</h3><p class="meta">10월 17일 가중치 저장소 생성·수정 · 18일 확인</p>
+<p>DeepSeek가 V4.1 Flash의 1017 수정판 가중치와 실행 참고 코드를 공개했습니다. 제작사는 추론·코딩·이미지 이해를 개선하면서 작업 시간과 출력 길이를 줄였다고 설명합니다. 스스로 운영하는 개발자는 모델뿐 아니라 대화·도구 호출 형식을 처리하는 코드도 함께 맞춰야 합니다. MIT 라이선스이며 대형 모델을 나눠 실행하는 설치 예제가 제공됩니다. 일반 PC에서 바로 쓸 수 있다는 뜻은 아니고, 성능 개선과 비용 감소는 제작사 평가입니다.</p>
+
+<details><summary>사용 조건과 근거</summary><p>모델 카드는 표준 Jinja 채팅 템플릿을 포함하지 않으며 encoding.py와 deepseek-recipe를 안내합니다. 참고 구현은 운영용 서버가 아니며 8개 병렬 프로세스 예제를 제시합니다. 이를 최소 GPU 수로 단정하지 않았습니다. Hugging Face의 Inference Providers에는 미배포로 표시됐습니다. 공식 API·앱이 이 수정판으로 언제 바뀌었는지는 확인하지 않았고, OpenCode 무료 모델이 반드시 1017이라고 연결하지 않았습니다.</p></details>
+<p class="sources"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017">모델 카드</a> · <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/blob/main/inference/README.md">실행 참고 문서</a></p></article>
+<article id="item-2"><p class="tag">로컬 실행 · 공식 자료 확인</p>
+<h3>2. Apple, Mac Studio 네 대로 Muse Spark Open 실행 결과 공개</h3><p class="meta">10월 15일 Apple 게시 · 17일 커뮤니티 재공유</p>
+<p>Apple이 MLX를 이용해 Mac Studio 여러 대에서 Muse Spark Open을 나눠 실행하는 방법을 공개했습니다. 각 512GB 메모리의 M5 Ultra 네 대를 연결한 자체 시험에서, 8,192토큰 입력 뒤 초당 36.73토큰을 생성했습니다. 모델 계산을 기계별로 나누고 Thunderbolt 5로 빠르게 주고받는 방식입니다. 소규모 서버를 직접 운영하려는 개발자가 살필 구성으로, Mac 한 대의 성능이나 일반 노트북 실행 사례로 읽으면 안 됩니다.</p>
+
+<details><summary>사용 조건과 근거</summary><p>36.73은 입력 8,192토큰 이후 128토큰 생성 구간의 제조사 측정입니다. 네 대의 M5 Ultra 구성으로, 각 기계 간 두 개의 Thunderbolt 연결을 쓰는 그물형 연결을 설명합니다. macOS 26.2의 RDMA 드라이버와 MLX 0.30.1 이상을 전제로 합니다. 글의 약 493GB는 해당 4비트 모델 메모리 규모이며 중간 계산까지 포함한 전체 요구량이 아닙니다. 16일 모델 공개 보고와 달리 이번에는 Apple의 실행 방법·측정 조건을 다룹니다. 직접 장비 시험은 하지 않았습니다.</p></details>
+<p class="sources"><a href="https://machinelearning.apple.com/research/mlx-distributed-inference">원문</a></p></article>
+<h2>결제·할인</h2>
+<article id="item-3"><p class="tag">무료 이용 · 공식 자료 확인</p>
+<h3>3. OpenCode에서 GLM·DeepSeek Flash의 무료 항목을 선택할 수 있습니다</h3><p class="meta">10월 15~16일 커뮤니티 공유 · 18일 공식 현재 조건 확인</p>
+<p>OpenCode가 GLM 5.3 Flash Free와 DeepSeek V4.1 Flash Free를 기간 한정 무료 모델로 안내합니다. 코딩 작업을 시험할 때 모델 목록에서 이름 끝에 Free가 붙은 항목을 골라야 하며, 같은 이름의 일반 모델은 별도 유료 항목입니다. 공식 문서에는 두 무료 모델의 입력·출력 요금이 무료로 표시돼 있습니다. 종료일과 보장된 무료 요청량은 확인되지 않았고, 실제 응답 여부와 계정별 이용 조건은 직접 시험하지 않았습니다.</p>
+
+<details><summary>사용 조건과 근거</summary><p>GLM은 opencode/glm-5.3-flash-free, DeepSeek는 opencode/deepseek-v4.1-flash-free입니다. 공식 안내는 두 제공사가 입력을 보관하거나 학습에 쓰지 않는다고 설명합니다. 일반 Console 연결 안내에는 로그인·결제 정보·크레딧 절차도 있으므로 모든 계정에서 무가입·무카드라고 단정하지 않았습니다. 유료 잔액을 쓰는 계정에는 자동 충전 설정이 별도로 있습니다. 커뮤니티의 작은 테스트 순위를 보편적 성능 순위로 쓰지 않았습니다.</p></details>
+<p class="sources"><a href="https://opencode.ai/v2/docs/console/models/#free-models">공식 무료 모델 조건</a> · <a href="https://www.reddit.com/r/opencode/comments/1x6p6gz/deepseek_v41_flash_is_free_on_opencode_5model/">사용자 소규모 시험과 한계</a></p></article>
+<h2>활용법</h2>
+<article id="item-4"><p class="tag">업무 설명서 · 개인 제작 후기</p>
+<h3>4. 설명서는 화면 순서로 만들고, 버튼을 가리키는 표시를 따로 검수</h3><p class="meta">10월 18일 일본어 회고 공개 · 실험 날짜 미표시</p>
+<p>한 Windows 앱 제작자는 설정 화면을 순서대로 AI에 보내 설명서 초안을 만들었지만, 버튼 위에 빨간 테두리를 자동으로 그리는 작업에는 실패했다고 공유했습니다. 화면을 작업 순서대로 모아 주면 AI가 설정값 표와 절차 초안을 만들고, 사람은 실제 화면과 대조할 수 있습니다. 이미지는 나눠 올리되 마지막 묶음을 보낼 때까지 작성을 기다리게 했습니다. 글은 Gemini 2.0 Flash-Lite를 쓴 개인 기록이며, 현재 같은 모델의 이용 가능 여부와 한국어 설명서 품질은 확인되지 않았습니다. 아래 요청은 이미지를 읽는 AI에 적용하는 예시입니다.</p>
+<p><strong>바로 쓸 요청</strong> — [작업 순서대로 번호를 붙인 화면 이미지]를 여러 번에 나눠 보낼게. 내가 첨부 완료라고 하면 설정 항목·화면에 보이는 값·조작 순서를 표와 절차로 정리해 줘. 보이지 않는 값은 추측하지 말고, 클릭 위치는 이미지 번호와 버튼 이름으로 적어 줘. (편집자 예시)</p>
+<details><summary>사용 조건과 근거</summary><p>대상은 제작자의 Robocopy Scheduler이고 캡처 도구는 ClickCapture입니다. 원문은 두 묶음 첨부 후 설정표·순서·체크리스트 초안이 나왔다고 설명합니다. 제작자의 2분·수작업 1~2시간 표현은 비교 실험이 아니어서 본문에서 제외했습니다. 모델의 좌표 처리 능력 전체를 이 사례만으로 일반화하지 않았습니다. 아래 요청은 실제 메뉴 이름과 설정값을 원자료에 묶어 두도록 편집자가 작성했습니다.</p></details>
+<p class="sources"><a href="https://zenn.dev/chililikobo/articles/b2bbc93b90b523">원문</a></p></article>
+<article id="item-5"><p class="tag">문서·검색 · 제작자 활용 설명·실행 미검증</p>
+<h3>5. PDF 질문 답이 이상하면, 추출한 두 단 문장과 표부터 확인</h3><p class="meta">10월 17일 제작자 포럼 게시</p>
+<p>한 PDF 변환 도구 제작자는 두 단 문장이 서로 섞이거나 표가 숫자 나열로 바뀌면, 검색 설정보다 글자 추출부터 고쳐야 한다고 설명했습니다. 문서를 AI가 찾기 좋게 나누기 전에, 글을 읽는 순서와 표의 행·열이 유지됐는지 먼저 보는 방법입니다. 제작자는 단별 영역을 나누고 제목을 보존한 뒤, 선이 있는 표를 표 형태로 옮기는 절차를 제시했습니다. 기존 글자층을 읽는 방식이라 스캔 이미지는 별도 문자 인식이 필요하고, 테두리 없는 표도 해결하지 못합니다. 공개 포럼 설명을 확인한 활용 제안이며 효과를 재현하지는 않았습니다.</p>
+<p><strong>바로 쓸 요청</strong> — [원본 PDF]와 [추출한 텍스트]를 대조해 두 단의 문장이 섞였는지, 표의 행·열과 제목이 사라졌는지 확인해 줘. 문제가 있는 페이지와 원문 예시를 적고, 스캔이라 글자를 못 읽는 페이지는 따로 표시해 줘. 한국어 띄어쓰기는 임의로 지우지 마. (편집자 예시)</p>
+<details><summary>사용 조건과 근거</summary><p>제작자는 pdfplumber·pdfminer.six를 사용하고 유료 Apify 제품도 운영한다고 공개했습니다. 상세 스크립트 실행·성능 수치는 확인하지 않았습니다. 중국어·일본어 문자 사이의 잘못 끼어든 공백을 제거한다는 제안을 한국어 띄어쓰기 제거로 확대하지 않았습니다. 아래 요청은 PDF와 추출문을 함께 읽을 수 있는 AI에서 검사할 때의 편집자 예시입니다.</p></details>
+<p class="sources"><a href="https://discuss.huggingface.co/t/getting-two-column-reading-order-ruled-tables-and-cjk-text-right-when-converting-pdfs-to-markdown-for-rag/190697">원문</a></p></article>
+<article id="item-6"><p class="tag">영상 제작 · 제작자 설명·공개 저장소</p>
+<h3>6. AnimLang, 설명용 애니메이션을 만들고 중간 화면부터 점검</h3><p class="meta">10월 17일 제작자 커뮤니티 공유</p>
+<p>AnimLang 제작자가 기존 코딩 AI로 애니메이션을 만들고 MP4로 내보내는 공개 도구를 소개했습니다. AI가 애니메이션 코드를 만들면 중간 시점의 화면을 먼저 확인하고, 완성된 장면을 영상 파일로 내보내는 방식입니다. 웹의 2D·3D 장면과 Manim 수학 애니메이션 예제가 있어 개념 설명 영상을 만들 때 살펴볼 수 있습니다. Node.js 22.12 이상과 FFmpeg·Chromium 등이 필요하며, Manim 방식에는 Python과 Manim도 설치해야 합니다. 공개 예제와 명령을 확인했으며 직접 영상을 생성하지는 않았습니다.</p>
+<p><strong>바로 쓸 요청</strong> — AnimLang이 설치된 [작업 폴더]에 [설명할 개념과 정확한 내용]으로 15초짜리 애니메이션을 만들어 줘. 먼저 장면 순서를 적고, 0·5·10초 화면을 뽑아 글자 겹침과 설명 오류를 보여 줘. 확인한 뒤 MP4로 내보내 줘. (편집자 예시)</p>
+<details><summary>사용 조건과 근거</summary><p>GSAP·Three.js·Vanta·Manim 템플릿을 지원합니다. inspect 명령은 지정한 시점의 프레임을 캡처하고 render 명령은 영상을 만듭니다. Apache-2.0 라이선스이며 코딩 AI의 이용료는 별도입니다. 제작자의 특정 중국 모델 선호와 영상 품질 주장은 모델 추천 순위로 옮기지 않았습니다. 문서 속 설치 스킬은 조사 자료로만 읽었고 이 작업 환경에 설치하지 않았습니다.</p></details>
+<p class="sources"><a href="https://github.com/komikndr/animlang">원문</a></p></article>
+<article id="item-7"><p class="tag">업무 기억 · 개인 운영 회고·공개 코드</p>
+<h3>7. AI에게 기억을 저장시켰다면, 다음 작업에서 실제로 읽는지도 확인</h3><p class="meta">10월 17일 회고 공개 · 주요 집계는 8월 20일</p>
+<p>MemShelf 제작자는 AI의 작업 기록을 파일로 남겼지만, 다음 대화에서 AI가 그 기록을 읽지 않아 같은 조사를 반복한 사례를 공개했습니다. 끝난 작업의 결정·버린 대안·남은 일을 짧게 저장하고, 다음 대화에서 필요한 기록만 찾아 읽게 합니다. 제작자는 읽기 규칙을 기록 목록 안에만 두었던 문제를 고치고, 공통 기록과 프로젝트별 기록도 나눴습니다. 다만 회고에서 확인한 비용 감소는 기억 저장 기능의 효과가 아니었다고 명시했습니다. 실제 회상 성공 여부를 확인할 기록이 함께 필요합니다.</p>
+<p><strong>바로 쓸 요청</strong> — [이번 작업 기록]에서 결정·버린 대안과 이유·남은 일을 [기억 파일] 초안으로 정리해 줘. 다음 작업을 시작할 때는 관련 기록부터 읽고, 이번 판단에 실제로 참고한 파일과 내용을 밝혀 줘. 기록이 없거나 못 읽었으면 그대로 말해 줘. (편집자 예시)</p>
+<details><summary>사용 조건과 근거</summary><p>주요 집계는 8월 20일의 157개 기록에 대한 것으로 오늘의 새 실험이 아닙니다. 제작자는 비용 감소를 대화 압축 기준과 실행 강도 변경에 돌렸습니다. 원문이 제시한 API 환산 비용을 구독 청구액으로 쓰지 않았습니다. 기본 저장은 외부 원격 저장소 없는 로컬 Git입니다. 셸 설치는 Python 3.10 이상이며 AI 연결 설정이 별도로 필요합니다. 아래 요청은 파일을 읽고 쓸 수 있는 AI에 적용하는 간단한 방식이며 MemShelf 설치를 대신하지 않습니다.</p></details>
+<p class="sources"><a href="https://habr.com/ru/companies/basis/articles/1093924/">운영 회고</a> · <a href="https://github.com/ignatenkofi/memshelf-mcp">설치와 회상 명령</a></p></article>
+<article id="item-8"><p class="tag">글쓰기 · 제작자 소규모 분석·공개 자료</p>
+<h3>8. AI가 만든 메일, 첫 문장과 끝 문장의 안내 말부터 덜어내기</h3><p class="meta">10월 17일 분석 공개 · 10월 수집 표본</p>
+<p>한 제작자가 AI 12종이 쓴 러시아어 업무 글 84개를 살펴보니, 32개에 글을 요청한 사람에게 하는 안내 말이 남아 있었습니다. 받는 사람에게 보낼 글과, 그 글을 요청한 나에게 하는 AI의 안내 말을 분리하는 편집입니다. “초안을 준비했습니다”나 “원하시면 고쳐드리겠습니다”가 실제 발송할 메일 안에 섞였는지 살펴보는 데 쓸 수 있습니다. 모델마다 받은 과제와 글 수가 달라 성능 순위로 볼 수 없으며, 아래 한국어 요청은 이 관찰을 응용한 편집자 예시입니다.</p>
+<p><strong>바로 쓸 요청</strong> — [발송할 메일 초안]에서 수신자에게 필요 없는 AI의 서두·후속 제안·버전 안내만 찾아 덜어 줘. 금액·날짜·이름·약속·불확실성은 그대로 두고, 바로 보낼 본문 하나와 삭제한 문장을 따로 보여 줘. (편집자 예시)</p>
+<details><summary>사용 조건과 근거</summary><p>모델별 4~10개, 과제별 한 번의 API 응답이며 채팅 서비스의 기본 지침을 적용하지 않은 표본입니다. 32/84를 한국어 전체 모델의 비율로 확대하지 않았습니다. 제작자가 따로 추가한 9개 붙여넣기 흔적은 모델 습관 집계에서 제외됐습니다. 대시나 이모지만으로 AI 작성 여부를 판별할 수 있다는 결론이 아닙니다. humanizer-ru의 러시아어 기능을 한국어 검증 완료 도구로 추천하지 않았습니다.</p></details>
+<p class="sources"><a href="https://habr.com/ru/articles/1095030/">분석과 한계</a> · <a href="https://github.com/Vladimir-Human/humanizer-ru">공개 자료·편집 도구</a></p></article>
+<h2>새 모델·연구</h2>
+<article id="item-9"><p class="tag">이미지 모델 · 공식 자료 확인</p>
+<h3>9. MOSS-Image, 그림 속 글자와 물체 위치를 지정하는 공개 모델</h3><p class="meta">10월 16일 공식 코드·모델 공개</p>
+<p>OpenMOSS가 이미지 속 문구와 물체의 위치를 좌표로 지정할 수 있는 MOSS-Image를 공개했습니다. 포스터처럼 제목·그림의 배치가 중요한 작업에 맞춰, 문장으로 설명하거나 항목과 위치를 적은 JSON을 입력할 수 있습니다. 공개 예제는 영어·중국어 중심이며 한국어 글자 품질은 확인하지 못했습니다. 가중치는 Apache 2.0으로 공개됐고, 로컬 실행은 CUDA GPU와 Python 환경이 필요합니다. 공식 체험 페이지는 실행 중으로 표시됐지만 생성 결과를 직접 시험하지는 않았습니다.</p>
+
+<details><summary>사용 조건과 근거</summary><p>SFT는 Base를 추가 학습한 모델입니다. 좌표는 그림 중심을 원점으로 하는 픽셀값이며 출력 크기와 맞아야 합니다. 공식 안내는 Python 3.10 이상, PyTorch 2.9 이상, Diffusers 0.38 이상과 NVIDIA CUDA 환경을 씁니다. 5B는 생성 핵심 모델 크기로 전체 메모리 요구량이 아닙니다. 메모리 부족 시 구성요소 이동·순차 이동 또는 해상도 감소를 안내합니다. ComfyUI 플러그인은 공개됐으나 본체 통합은 진행 중입니다. Space의 대기·로그인·무료 한도는 직접 확인하지 않았습니다.</p></details>
+<p class="sources"><a href="https://huggingface.co/OpenMOSS-Team/MOSS-Image-SFT">SFT 모델 카드</a> · <a href="https://github.com/OpenMOSS/MOSS-Image">설치와 좌표 예제</a> · <a href="https://huggingface.co/spaces/OpenMOSS-Team/MOSS-Image">공식 체험 페이지</a></p></article>
+<article id="item-10"><p class="tag">검산 가능한 연구 · 연구진 발표·재현 코드 공개</p>
+<h3>10. Anthropic, Claude로 오래된 전자서명 규격의 숫자 생성 경로 추적</h3><p class="meta">10월 16일 연구 발표</p>
+<p>Anthropic 연구진이 내부 연구용 Claude로 ECDSA 전자서명 규격의 일부 기준 숫자가 어떻게 만들어졌는지 찾아내고 재현 코드를 공개했습니다. 공개된 숫자에서 옛 난수 생성기의 패턴을 찾아, 시간을 초기값으로 넣으면 같은 숫자가 나온다는 설명입니다. 암호를 깨거나 새 공격을 발견한 결과는 아닙니다. 일부 숫자와 기준점의 생성 경로는 여전히 미해결이며, 일반 서비스에 공개된 모델로 똑같이 재현할 수 있다는 뜻도 아닙니다.</p>
+
+<details><summary>사용 조건과 근거</summary><p>P-192·P-224·P-256·P-384·P-521 등의 시드 생성 경로를 설명하며, B-163과 일부 기준점은 해결하지 못했다고 명시합니다. 일부 적합한 후보가 건너뛰어진 이유도 모릅니다. 공개 코드의 CC0 표시는 확인했으나 이 실행에서 코드를 돌리지 않았습니다. 회사의 백도어 가능성 해석을 독립적인 보안 증명으로 바꾸지 않았습니다. 사용자가 암호 설정을 바꿔야 한다는 발표가 아닙니다.</p></details>
+<p class="sources"><a href="https://anthropic.com/research/ecdsa-curve-origins">원문</a></p></article>
+<h2>이번에 제외한 중요 항목</h2><p>제외·주간 점검 57개 후보를 아래와 같이 정리했습니다.</p><ul>
+<li><strong>이미 보낸 코드 검토 운영법</strong> — 17일 보고의 Anthropic 코드 검토 사례를 재인용한 글이므로 같은 사실을 반복하지 않았습니다.<br><span class="meta"><a href="https://simonwillison.net/2026/Oct/16/code-review">후보 원문 1</a></span></li>
+<li><strong>주간 교차 점검</strong> — 제346회는 과거 보고 누락 점검에만 썼습니다. 기존 모델·수학·출처 표시 소식을 새 발표로 반복하지 않았습니다.<br><span class="meta"><a href="https://lastweekin.ai/p/last-week-in-ai-346-719-math-manuscripts">후보 원문 1</a></span></li>
+<li><strong>Cursor 결제·통합 후속 신고</strong> — Notion 실행에 10달러 충전이 필요했다는 개인 신고에는 자동 분류 답변만 있어 새 정책·권장 해결법으로 확정하지 않았습니다. 구독 통합의 Grok Bot 손실은 17일 커뮤니티 보고와 대조해 반복을 피했습니다.<br><span class="meta"><a href="https://forum.cursor.com/t/notion-cloud-agent-requires-prepaid-credits-even-when-grok-4-7-is-set-and-weekly-pool-has-plenty-left/175127">후보 원문 1</a> · <a href="https://forum.cursor.com/t/thinking-about-migrating-to-x-subscription-dont/175117">후보 원문 2</a></span></li>
+<li><strong>추가 에이전트 사고 보도</strong> — 기사 발견 단계이며 공식 사건별 원문과 발생 범위를 대조하지 못했습니다. 자극적인 제목만으로 피해 내용을 확정하지 않았습니다.<br><span class="meta"><a href="https://fortune.com/2026/10/16/openai-discloses-four-more-rogue-incidents-involving-financial-medical-and-government-data">후보 원문 1</a></span></li>
+<li><strong>속도 미리보기·게임 비교</strong> — 하드웨어 속도 모사와 게임 성능은 해당 입력·측정·재현 조건을 추가 확인해야 하므로 이번에는 실제 조건이 공개된 Apple 측정 설명을 우선했습니다.<br><span class="meta"><a href="https://llmspeed.dev/">후보 원문 1</a> · <a href="https://starskirmish.com/bench/v0-2">후보 원문 2</a></span></li>
+<li><strong>국내 짧은 반응·밈·구독 질문</strong> — 구독 해지 글 본문은 사용량 초기화 반응이며 할인 수락 결과가 아니었습니다. 이미지 밈과 논쟁, 경로·금액·성공 여부가 없는 결제 글은 제외했습니다.<br><span class="meta"><a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=138405">후보 원문 1</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=138394">후보 원문 2</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=138428">후보 원문 3</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=138426">후보 원문 4</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=138427">후보 원문 5</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=138420">후보 원문 6</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=138400">후보 원문 7</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=138398">후보 원문 8</a></span></li>
+<li><strong>추가 제품 질문·오류·개발 도구</strong> — 제목·수집 발췌를 분류했습니다. 계정 제한·요청 실패·UI 오류는 공식 해결 여부가 확인되지 않았고 추가 도구의 재현 조건 검토를 마치지 못했습니다. 개인 신고를 전체 장애로 바꾸지 않았습니다.<br><span class="meta"><a href="https://discuss.ai.google.dev/t/request-for-manual-review-gemini-api-http-403-and-restricted-project/190192">후보 원문 1</a> · <a href="https://forum.cursor.com/t/allow-grok-bot-users-to-define-agent-md-memory-md-like-hermes-openclaw/175141">후보 원문 2</a> · <a href="https://discuss.huggingface.co/t/crux-an-open-source-toolbox-for-agentic-computational-research/190714">후보 원문 3</a> · <a href="https://discuss.ai.google.dev/t/eror-404-can-you-help-me/190208">후보 원문 4</a> · <a href="https://forum.cursor.com/t/duplicate-agents-section-shows-no-agents-yet-remove-from-sidebar-hides-chats/175142">후보 원문 5</a> · <a href="https://discuss.ai.google.dev/t/strange-project-in-my-google-ai-cloud/190147">후보 원문 6</a> · <a href="https://discuss.ai.google.dev/t/arquitectura-de-prompts-de-10-capas-para-llms-de-chatbot-a-agente-tecnico-y-legal-autonomo-framework-v7-2/190098">후보 원문 7</a> · <a href="https://discuss.ai.google.dev/t/propuesta-arquitectura-de-prompts-de-9-capas-para-llms-de-chatbot-a-agente-tecnico-y-legal-autonomo-framework-v6-0/190093">후보 원문 8</a> · <a href="https://forum.cursor.com/t/grok-bot-ios-1-14-0-tool-call-bubbles-show-this-message-cant-be-shown-in-this-version-of-grok-bot-update-grok-bot-to-see-it-while-the-app-reports-its-up-to-date/175131">후보 원문 9</a> · <a href="https://forum.cursor.com/t/a-local-record-of-the-tool-calls-cursors-agent-made/175129">후보 원문 10</a> · <a href="https://discuss.ai.google.dev/t/understanding-the-real-hurdle-of-encryption/190196">후보 원문 11</a> · <a href="https://discuss.ai.google.dev/t/frustratingly-hyper-aggressive-guardrail-on-3-8-flash/190194">후보 원문 12</a> · <a href="https://forum.cursor.com/t/security-request-revoke-exposed-cursor-git-token/175146">후보 원문 13</a> · <a href="https://forum.cursor.com/t/grok-bot-issues/175143">후보 원문 14</a> · <a href="https://discuss.ai.google.dev/t/problemi-con-google-ai-studio/190164">후보 원문 15</a> · <a href="https://discuss.huggingface.co/t/vynelixai-agent-studio-seeking-open-source-contributors-for-ai-and-data-workflows/190703">후보 원문 16</a> · <a href="https://discuss.huggingface.co/t/how-to-get-around-web-agent-limitations/190691">후보 원문 17</a> · <a href="https://discuss.huggingface.co/t/vaezip-store-vae-encoded-latent-datasets-in-5-10x-fewer-space-with-almost-no-quality-loss/190688">후보 원문 18</a> · <a href="https://discuss.huggingface.co/t/stock-pile-dataset/190699">후보 원문 19</a> · <a href="https://discuss.huggingface.co/t/account-locked-after-old-space-was-flagged-appeal-pending-47084-47517-47520/190689">후보 원문 20</a> · <a href="https://discuss.huggingface.co/t/i-built-a-small-language-model-from-scratch-heres-how-it-works/190696">후보 원문 21</a> · <a href="https://stackoverflow.com/questions/80010427/make-my-local-qwen-3-8-use-tools-like-use-computer">후보 원문 22</a></span></li>
+<li><strong>산업·고객 성과·전문 연구 후보</strong> — 발표 대상과 일반 독자의 직접 활용성을 기준으로 제목·발췌를 선별했습니다. 고객사의 성장 수치를 독립 검증된 효과로 쓰지 않았으며, 특정 산업 연구와 평가 정책은 추가 원문 검토 대상으로 남겼습니다.<br><span class="meta"><a href="https://openai.com/index/stack-overflow-chatgpt-plugin">후보 원문 1</a> · <a href="https://openai.com/index/itau-generative-ai">후보 원문 2</a> · <a href="https://openai.com/index/benefit-street-partners">후보 원문 3</a> · <a href="https://huggingface.co/blog/nvidia/scaling-indic-pretraining">후보 원문 4</a> · <a href="https://openai.com/index/introducing-the-rosalind-academic-plan">후보 원문 5</a> · <a href="https://openai.com/index/sullivan-cromwell">후보 원문 6</a> · <a href="https://anthropic.com/news/an-update-on-independent-evaluators">후보 원문 7</a> · <a href="https://deepmind.google/blog/accelerating-antimicrobial-discovery">후보 원문 8</a></span></li>
+<li><strong>개별 장비 속도·모델 비교와 설정 신고</strong> — 장비·실행 프로그램·입력 조건이 다른 수치를 합쳐 순위를 만들지 않았습니다. Strata 기본 설정 신고는 글별 RSS 429로 원문을 끝까지 확인하지 못해 수정 완료로 쓰지 않았습니다.<br><span class="meta"><a href="https://reddit.com/r/LocalLLaMA/comments/1x8m9rg/qwen_flash_next_on_mac_mini_is_runnable_without">후보 원문 1</a> · <a href="https://reddit.com/r/LocalLLaMA/comments/1x8m0jj/xolotl_strata_based_deepseekv41flash_552b_on_a">후보 원문 2</a> · <a href="https://reddit.com/r/LocalLLaMA/comments/1x8e813/finetuned_minicpm5_1b_testing">후보 원문 3</a> · <a href="https://reddit.com/r/LocalLLaMA/comments/1x8mq6f/deepseek_v41_flash_1017_vs_v41_flash_pi_vs">후보 원문 4</a> · <a href="https://reddit.com/r/LocalLLaMA/comments/1x8lwa1/if_youre_on_strata_before_0145_and_your_client">후보 원문 5</a> · <a href="https://reddit.com/r/LocalLLaMA/comments/1x8l18e/32gb_to_64gb_of_ram_took_qwen38flashnext_from_iq2">후보 원문 6</a> · <a href="https://reddit.com/r/LocalLLaMA/comments/1x8ley0/2_gaming_pcs_an_m4_pro_macbook_over_ethernet_2">후보 원문 7</a></span></li>
+<li><strong>다른 미선정 후보</strong> — 논평·기업 가치 평가·추가 연구는 발견 단계에서 우선순위를 검토했으며, 이번에 본문까지 확인한 활용 자료와 연구에 집중했습니다. 미선정이 철회·오류 확인을 뜻하지는 않습니다.<br><span class="meta"><a href="https://ft.com/content/5a310aee-f555-4266-874c-b1b4db20186d">후보 원문 1</a> · <a href="https://simonwillison.net/2026/Oct/15/chirp-pong">후보 원문 2</a> · <a href="https://equator.org/articles/arundhati-roy-artificial-intelligence">후보 원문 3</a> · <a href="https://anthropic.com/research/designing-efficient-quantum-circuits">후보 원문 4</a> · <a href="https://simonwillison.net/2026/Oct/15/anthropic-tells-investors">후보 원문 5</a></span></li>
+</ul>
+<h2>허깅페이스·커뮤니티 확인</h2><p>허깅페이스 인기 모델·체험 도구·논문 세 목록을 직접 확인했습니다. DeepSeek 1017·MOSS-Image를 선정했고, Muse·FLUX 3·MiniCPM·Iris·ATAS·RSI의 같은 발표는 반복하지 않았습니다. AutoDev 등 오래된 인기 논문을 새 발표로 쓰지 않았습니다. 국내 GeekNews·DCinside, 중국 V2EX, 일본 Zenn, 러시아 Habr도 살폈습니다. 인기 수치는 효과 입증과 구분했습니다.</p>
+<h2>주간 교차 점검</h2>
+<p>10월 9일 제346회에 실린 수학 원고·Mistral·Beam·출처 표시·Haiku 흐름을 기존 보고와 대조했습니다. Beam의 실제 가중치 공개는 17일에 이미 보냈습니다. 주간 기사 자체는 새 소식으로 재전송하지 않았습니다. <a href="https://lastweekin.ai/p/last-week-in-ai-346-719-math-manuscripts">Last Week in AI 원문</a></p>
+<h2>결제·할인 별도 조사</h2>
+<p>3번 OpenCode 무료 모델은 기간 한정이며 일반 유료 모델과 ID가 다릅니다. 일부 Reddit 결제 피드는 요청 제한으로 확인하지 못했습니다.</p>
+<p class="meta">아래 추가 조사 출처는 정규 수집 성공률에 포함하지 않습니다. 후보 기여 수는 출처별 초기 필터 통과 수이며, 출처별 상한 등을 거친 추가 조사 후보는 42개입니다. 최근 목록 수집과 제품별 공개 검색을 병행했으며 14일 전체 글을 빠짐없이 수집한 결과는 아닙니다.</p>
+<div class="table-wrap"><table><thead><tr><th>출처</th><th>상태</th><th>후보 기여 수</th><th>이번 선정</th></tr></thead><tbody>
+<tr><td>Reddit ChatGPT 결제·할인</td><td>성공</td><td>62</td><td>0</td></tr>
+<tr><td>Reddit ClaudeAI 결제·할인</td><td>성공</td><td>23</td><td>0</td></tr>
+<tr><td>Reddit GeminiAI 결제·할인</td><td>요청 제한</td><td>0</td><td>0</td></tr>
+<tr><td>Reddit perplexity_ai 결제·할인</td><td>성공</td><td>4</td><td>0</td></tr>
+<tr><td>DCinside AI 활용 결제·할인</td><td>성공</td><td>1</td><td>0</td></tr>
+<tr><td>DCinside ChatGPT 결제·할인</td><td>성공</td><td>4</td><td>0</td></tr>
+<tr><td>DCinside Claude 결제·할인</td><td>성공</td><td>3</td><td>0</td></tr>
+<tr><td>DCinside Gemini 결제·할인</td><td>성공</td><td>6</td><td>0</td></tr>
+</tbody></table></div>
+<h2>출처별 수집 상태</h2><p class="meta">후보 기여 수는 출처별 필터를 통과한 수입니다. 출처 간 중복·이전 발송 제외와 출처별 상한 등의 후속 필터를 거친 정규 후보는 61개로, 아래 열의 합계와 다릅니다. Last Week in AI만 주간 점검용으로 240시간을 수집합니다.</p><div class="table-wrap"><table><thead><tr><th>출처</th><th>상태</th><th>가져온 항목 수</th><th>후보 기여 수</th><th>이번 선정</th><th>비고</th></tr></thead><tbody>
+<tr><td>OpenAI News</td><td>성공</td><td>1299</td><td>6</td><td>0</td><td></td></tr>
+<tr><td>Anthropic News</td><td>성공</td><td>11</td><td>1</td><td>0</td><td></td></tr>
+<tr><td>Google DeepMind</td><td>성공</td><td>100</td><td>1</td><td>0</td><td></td></tr>
+<tr><td>Hugging Face Blog</td><td>성공</td><td>880</td><td>5</td><td>0</td><td></td></tr>
+<tr><td>GitHub Changelog</td><td>성공</td><td>10</td><td>2</td><td>0</td><td></td></tr>
+<tr><td>Simon Willison LLM</td><td>성공</td><td>30</td><td>4</td><td>0</td><td></td></tr>
+<tr><td>Last Week in AI</td><td>성공</td><td>20</td><td>1</td><td>0</td><td>주간 점검용</td></tr>
+<tr><td>Hacker News AI</td><td>성공</td><td>10</td><td>10</td><td>2</td><td></td></tr>
+<tr><td>Stack Overflow AI 태그</td><td>성공</td><td>30</td><td>1</td><td>0</td><td></td></tr>
+<tr><td>arXiv AI/CL/LG</td><td>성공</td><td>0</td><td>0</td><td>0</td><td></td></tr>
+<tr><td>Reddit r/LocalLLaMA</td><td>성공</td><td>50</td><td>50</td><td>1</td><td></td></tr>
+<tr><td>Reddit r/MachineLearning</td><td>비활성</td><td>—</td><td>0</td><td>0</td><td></td></tr>
+<tr><td>DCinside AI 활용 갤러리</td><td>성공</td><td>44</td><td>42</td><td>0</td><td></td></tr>
+<tr><td>Google AI Developers Forum</td><td>성공</td><td>30</td><td>30</td><td>0</td><td></td></tr>
+<tr><td>Hugging Face 포럼</td><td>성공</td><td>30</td><td>23</td><td>1</td><td></td></tr>
+<tr><td>Cursor Community Forum</td><td>성공</td><td>30</td><td>30</td><td>0</td><td></td></tr>
+</tbody></table></div>
+<h2>접근 제한과 수집 범위</h2><p class="meta">아래 항목은 수집 성공 출처로 세지 않았습니다.</p><div class="table-wrap"><table><thead><tr><th>대상</th><th>제한 사유</th></tr></thead><tbody>
+<tr><td>DCinside 등록 88개 갤러리</td><td>출처 설정과 작업 공간 파일 검색에서 88개 등록 목록을 찾지 못했습니다. 정규·결제 설정에 있는 고유 4개 갤러리만 수집했습니다.</td></tr>
+<tr><td>아카라이브</td><td>이전 실행의 사이트 보안 정책 차단을 유지해 재접속하지 않았습니다.</td></tr>
+<tr><td>Reddit 일부 피드·댓글</td><td>첫 결제 수집은 서버 대기로 4곳 보류, 대기 시간이 지난 뒤 재수집에서 7곳 성공·1곳 실패했습니다. 개별 RSS는 발췌 범위이며 전체 댓글을 읽은 것은 아닙니다.</td></tr>
+<tr><td>PDF 변환 상세 블로그</td><td>Hashnode 원문은 HTTP 403, Chrome에서는 보안 확인 화면이 나왔습니다. 제작자가 공개 포럼에 쓴 설명만 읽었으며 상세 코드 실행은 검증하지 못했습니다.</td></tr>
+</tbody></table></div>
+<footer>공식 출처라는 표시는 발표 내용의 확인 수준을 뜻하며 성능의 독립 재현을 뜻하지 않습니다. 이번 보고서는 공개 원문과 공식 문서를 대조했으며 소개한 모델과 도구를 설치하거나 성능 시험을 하지는 않았습니다. 원문은 길게 복제하지 않고 요약했습니다.</footer></main></body></html>

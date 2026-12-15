@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ko"><head><meta name="robots" content="noindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 트렌드 데일리 | 2026-09-25</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f8;color:#1c2938;font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif;font-size:16px;line-height:1.75}
+main{max-width:960px;margin:auto;padding:32px 22px 60px}header{border-bottom:4px solid #2856a3;margin-bottom:30px;padding-bottom:20px}
+h1{font-size:30px;line-height:1.35;margin:6px 0 18px}h2{font-size:23px;margin:36px 0 15px}h3{font-size:20px;line-height:1.5;margin:3px 0 10px}
+p{margin:10px 0;overflow-wrap:anywhere}a{color:#174f9c;text-underline-offset:3px;overflow-wrap:anywhere}article{background:#fff;border:1px solid #dce2eb;border-radius:12px;padding:24px;margin:18px 0}
+.meta{font-size:14px;color:#526278}.tag{font-size:13px;color:#174f9c;font-weight:700}.note{background:#e9eff9;border-left:4px solid #5176ad;padding:13px 17px;margin:18px 0}
+.sources{font-size:14px;border-top:1px solid #e2e7ef;padding-top:12px}.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;background:#fff;font-size:14px}th,td{text-align:left;border:1px solid #d6deea;padding:10px;vertical-align:top}th{background:#e6edf8}ul{padding-left:22px}li{margin:12px 0}footer{margin-top:35px;border-top:1px solid #d6deea;padding-top:15px;font-size:13px;color:#526278}
+@media(max-width:600px){main{padding:20px 14px 40px}h1{font-size:25px}article{padding:18px}h2{font-size:21px}h3{font-size:18px}}
+@media print{body{background:white}main{max-width:none;padding:0}article{break-inside:avoid}a{color:#222}}
+</style></head><body><main><header><p class="tag">검증과 활용 중심의 아침 보고서</p>
+<h1>🤖 AI 트렌드 데일리 | 2026-09-25</h1><p>API 비용 비교 방법, 회의 화자 분리 모델, 사진 깊이 체험, 기업용 영상 상담과 자동 개선 연구까지 다섯 건을 골랐습니다.</p>
+<p class="meta">작성 기준: 2026-09-25 07:26 KST · 정규 후보 60개 · 추가 조사 포함 63개 · 선정 5개</p></header>
+<div class="note">정규 최근 72시간 후보 60개, 활성 출처 12개 모두 성공입니다. 허깅페이스 직접 조사 3개를 더해 63개 중 5개를 선정했습니다. arXiv 자동 확인 32개·철회 제외 0개이며 직접 선정한 연구의 원문도 읽었습니다. 제외 기록은 검토 수준을 표시하며 모든 원문을 검증했다는 뜻은 아닙니다.</div>
+<h2>오늘의 주요 소식</h2>
+<article id="item-1"><p class="tag">커뮤니티 실전 팁 · API 비용 · 공개 원문 대조</p>
+<h3>1. AI 비용 비교표, 단가로 후보를 고르고 작업비로 다시 비교합니다</h3><p class="meta">9월 24일 커뮤니티 공유·데이터 갱신 · 오늘 확인</p>
+<p><strong>핵심</strong> — 개발자가 AI 성능 점수와 프로그램에서 AI를 호출하는 API 사용 단가를 함께 보는 비교 사이트를 공개했습니다. 종합·코딩·수학 점수별로 예산에 맞는 후보를 좁힐 수 있습니다.</p>
+<p><strong>의미</strong> — 자동화에 쓸 모델을 고를 때 먼저 후보를 추린 뒤 같은 작업의 성공 여부와 실제 청구량을 비교하는 데 씁니다. 모델마다 답을 만드는 길이와 재시도 횟수가 달라 싼 단가가 싼 작업을 보장하지 않습니다.</p>
+<p><strong>핵심 개념</strong> — AI가 처리한 글의 양에 매기는 가격과, 일을 한 번 끝낼 때 드는 총비용을 나눠 보는 방법입니다.</p><p><strong>바로 쓸 요청</strong> — 편집자 예시: [후보 모델 가격표]와 [같은 작업의 모델별 사용량·성공 여부 기록]으로 성공한 작업 한 건당 비용을 비교해줘. 재시도와 반복 입력 할인은 따로 계산하고, 빠진 정보는 표시해줘.</p>
+<p><strong>확인</strong> — 사이트·공개 코드·토론을 대조했습니다. 입력과 출력 3:1을 가정한 API 단가이며, 구독료·반복 입력 할인·묶음 처리 할인은 반영하지 않습니다.</p>
+<p>사이트는 Artificial Analysis의 데이터를 받아 가격순으로 더 싼 모델보다 점수가 높은 후보를 남깁니다. 기본 화면은 점수 30 미만을 숨기고 같은 모델의 여러 생각 강도 중 최고 점수 버전만 보여 줍니다. 조건을 풀면 후보가 달라집니다.</p><p><strong>어디에 쓸까</strong> — Coding 등 목적에 맞는 지표를 고르고 One row per model을 풀어 생각 강도 차이를 살펴볼 수 있습니다. 이어 동일한 소규모 작업 묶음에서 성공 기준을 고정하고 입력·출력·재사용 입력·재시도 비용을 비교하는 것은 편집자의 적용 제안입니다. 새 할인 혜택이나 특정 모델 구매 권유가 아닙니다.</p>
+<p><strong>교차 검증과 한계</strong> — 9월 24일 HN 토론의 156점·댓글 103개는 조회 시 관심 신호입니다. 게시 사이트의 데이터는 9월 24일 13:33 UTC 기준 420개 행이며 설정별 중복 모델이 포함됩니다. 저장소 4c243b50의 화면 계산과 수집 코드를 읽었습니다. 평가 점수 자체와 모든 공급자 요금은 재검증하지 않았고 브라우저 조작·실제 API 비용 시험도 하지 않았습니다. 캐시·빠른 처리·묶음 처리는 사이트가 제외한다고 명시합니다.</p>
+<p class="sources"><a href="https://bestmodelforyourbudget.terrydjony.com/">비교 사이트</a> · <a href="https://github.com/terryds/bestvaluemodel">계산 코드</a> · <a href="https://bestmodelforyourbudget.terrydjony.com/data/models.json">현재 데이터 시각</a> · <a href="https://news.ycombinator.com/item?id=49830866">단가와 작업비 차이 토론</a></p></article>
+<article id="item-2"><p class="tag">허깅페이스 모델 · 제작자 설명·시연 화면 확인</p>
+<h3>2. 회의 녹음에서 최대 8명의 발언 구간을 나누는 공개 모델</h3><p class="meta">9월 23일 모델 공개 · 9월 24일 저장소 갱신</p>
+<p><strong>핵심</strong> — NVIDIA가 누가 언제 말했는지 나누는 Nemotron 3 Diarization을 공개했습니다. 기존 비교 모델의 4명에서 최대 8명으로 늘었고, 녹음 파일과 실시간 음성을 모두 처리합니다.</p>
+<p><strong>의미</strong> — 회의록의 발언자별 정리나 인터뷰 검색을 만들 때 쓸 수 있습니다. 결과는 화자 번호와 시간 구간이므로 받아쓰기 도구의 문장과 합쳐야 하며, 사람의 실제 이름은 자동으로 알아내지 않습니다.</p>
+
+<p><strong>확인</strong> — 공식 모델 카드·시연 화면을 확인했습니다. 공개 시연은 파일 최대 2분·마이크 30초이며, 한국어 정확도와 실제 처리 속도는 시험하지 않았습니다.</p>
+<p>모델은 서로 겹친 발언도 여러 화자 채널의 활동으로 표시합니다. 처음 등장한 순서에 따라 익명 번호를 붙이며, 장면 속 역할이나 실명 연결은 별도의 응용 프로그램 작업입니다. 모델이 긴 음성을 나눠 처리할 수 있다는 설명과 공개 시연의 길이 제한을 구분해야 합니다.</p><p><strong>어디에 쓸까</strong> — 설치 없이 공개 시연 페이지를 먼저 살펴볼 수 있습니다. 직접 실행은 NeMo-Speech.cpp 또는 NeMo·Transformers 경로가 안내돼 있습니다. 모델 입력은 16kHz 단일 채널 음성이고, Python NeMo 경로에는 Python 3.12 이상·PyTorch 등의 준비가 필요합니다. 모델 라이선스 표시는 OpenMDW 1.1입니다.</p>
+<p><strong>교차 검증과 한계</strong> — 모델 카드의 발표일은 9월 23일이며 저장소 갱신은 9월 24일입니다. 약 1억 매개변수는 전체 실행 메모리 크기가 아닙니다. 추천 최저 0.32초는 연산·통신·받아쓰기 시간을 뺀 음성 대기량입니다. 공식 블로그의 초기 순위는 영어 139개 대화 조건이므로 한국어 우수성으로 옮기지 않았습니다. 시연은 RUNNING·gated=false와 화면만 확인했고 파일 업로드·녹음·모델 실행은 하지 않았습니다. 로그인·요금의 모든 경로는 확인하지 않았습니다.</p>
+<p class="sources"><a href="https://huggingface.co/nvidia/Nemotron-3-Diarization">공식 모델 카드</a> · <a href="https://huggingface.co/blog/nvidia/nemotron-diarization">개발팀 설명</a> · <a href="https://huggingface.co/spaces/nvidia/nemotron-diarization">공개 시연</a> · <a href="https://github.com/NVIDIA/NeMo-Speech.cpp">로컬 실행기</a></p></article>
+<article id="item-3"><p class="tag">허깅페이스 체험 도구 · 제작자 자료·실행 상태 확인</p>
+<h3>3. 사진 한 장의 깊이·표면·색을 나란히 비교하는 Marigold V2</h3><p class="meta">모델 9월 8일 공개 · 체험 페이지 9월 22일 갱신 · 오늘 발견</p>
+<p><strong>핵심</strong> — Marigold V2는 사진에서 상대적인 깊이, 표면이 향한 방향, 조명을 제외한 바탕색을 추정하는 도구입니다. 최근 갱신된 제작자 체험 페이지에서 원본과 추정 결과 두 가지를 골라 비교할 수 있습니다.</p>
+<p><strong>의미</strong> — 사진을 입체 장면이나 합성 재료로 쓰기 전에 유리 너머의 물체·반사면을 어떻게 해석하는지 살펴볼 수 있습니다. 사진 속 실제 거리를 미터 단위로 재는 도구는 아닙니다.</p>
+
+<p><strong>확인</strong> — 실행 중 표시·화면 구성 코드·모델 카드를 확인했습니다. 무료 체험에는 대기·일일 사용량 제한이 있고, 직접 사진을 넣어 정확도를 시험하지는 않았습니다.</p>
+<p>모델 자체는 9월 8일 공개됐습니다. 오늘 새 모델 출시로 다루지 않고, 9월 22일 비교 화면 확대 문제를 고친 체험 도구를 새 발견으로 소개합니다. 사진 또는 예제를 고르면 깊이·유리 너머 깊이·표면 방향·바탕색을 추정하고 두 결과를 슬라이더로 대조하는 구성입니다.</p><p><strong>어디에 쓸까</strong> — 허깅페이스 체험은 로컬 설치 없이 접근하는 경로입니다. 공식 ZeroGPU 안내는 비로그인 2분·무료 계정 5분의 일일 GPU 사용량과 대기 우선순위 차이를 안내하며, 개별 요청 성공을 보장하지 않습니다. 복제해서 직접 운영하는 경우는 별도 장비·계정 조건을 확인해야 합니다.</p>
+<p><strong>교차 검증과 한계</strong> — 모델 카드의 로컬 메모리 안내는 1024×1024 이미지 약 17GB, 2048×2048 약 29GB입니다. 이는 체험 페이지 이용자 PC의 요구 조건이 아닙니다. 출력에는 이미지마다 알 수 없는 크기 배율과 위치 차이가 있어 절대 거리로 읽으면 안 됩니다. 자체 가중치는 Apache 2.0, 기반 Qwen 모델은 별도 라이선스입니다. Space e28f59a의 app.py·카드와 RUNNING 상태를 대조했으며, 공개 앱 루트의 텍스트가 비어 있어 실제 화면 조작은 확인하지 않았습니다.</p>
+<p class="sources"><a href="https://huggingface.co/spaces/toshas/Marigold-V2">체험 페이지</a> · <a href="https://huggingface.co/huawei-bayerlab/marigold-v2-0">모델·메모리·공개일</a> · <a href="https://huggingface.co/spaces/toshas/Marigold-V2/blob/main/app.py">체험 화면 코드</a> · <a href="https://huggingface.co/docs/hub/spaces-zerogpu">무료 사용량·대기 조건</a></p></article>
+<article id="item-4"><p class="tag">공식 발표 · 공식 발표·설정 문서 대조</p>
+<h3>4. Gemini의 기업용 음성 상담에 대화하는 영상 아바타가 붙습니다</h3><p class="meta">DeepMind 발표 9월 24일 · Cloud 글 9월 25일 표기</p>
+<p><strong>핵심</strong> — Google이 Gemini 3.8 Live의 말소리에 입 모양과 표정을 맞추는 Live Avatar를 기업용으로 일반 공개했습니다. 자료 조회 같은 외부 작업을 뒤에서 처리하는 동안 대화를 이어 가는 영상 상담을 만들 수 있습니다.</p>
+<p><strong>의미</strong> — 웹 상담창·안내 키오스크를 만드는 팀은 준비된 얼굴과 목소리를 골라 시작할 수 있습니다. 지난주 음성 모델 발표에서 추가된 변화는 화면 속 인물이 함께 말하는 기능입니다.</p>
+
+<p><strong>확인</strong> — 공식 발표·설정 문서를 대조했습니다. Gemini Enterprise 대상이며 개인 Gemini 앱 제공 발표가 아닙니다. 맞춤 얼굴은 별도 허용이 필요하고 Extended Thinking은 비공개 시험 상태입니다.</p>
+<p>기본 아바타는 Cloud 콘솔의 Agent Platform → Studio → Stream realtime에서 gemini-3.8-live를 고르고 Live Avatar와 목소리를 선택하는 절차입니다. API 방식도 별도 지역 접속 주소·인증·프로젝트가 필요합니다.</p><p><strong>어디에 쓸까</strong> — 브랜드 전용 인물을 쓰려는 조직은 영업·계정팀의 허용 절차를 확인해야 합니다. 맞춤 사진·음성에는 필요한 동의와 권리가 요구됩니다. 기본 얼굴의 일반 공개와 임의 얼굴의 자유로운 생성은 다른 범위입니다. 미국·유럽 엔드포인트 안내가 있으며 한국 내 처리나 개인 구독 포함을 뜻하지 않습니다.</p>
+<p><strong>교차 검증과 한계</strong> — DeepMind 연결 발표의 9월 24일과 Google Cloud 글의 9월 25일 표시를 그대로 구분했습니다. 설정 문서는 9월 24일 UTC 갱신입니다. 오디오·영상에 SynthID를 넣는다는 업체 설명을 확인했지만 품질·한국어 발음·실시간 지연·개별 계정 가용성을 시험하지 않았습니다. 정확한 요금은 검증하지 않아 무료로 소개하지 않습니다.</p>
+<p class="sources"><a href="https://deepmind.google/blog/introducing-gemini-38-live-with-live-avatar">공식 발표</a> · <a href="https://cloud.google.com/blog/products/ai-machine-learning/gemini-3-8-live-with-live-avatar-is-now-generally-available">일반 공개 대상과 지역</a> · <a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/live-api/configure-live-avatars">아바타 설정·맞춤 허용</a></p></article>
+<article id="item-5"><p class="tag">허깅페이스에서 찾은 연구 · 저자 연구·독립 재현 안 함</p>
+<h3>5. AI 작업 지침을 자동 개선하되, 연습 문제만 외우지 않게 하는 연구</h3><p class="meta">9월 21일 논문 공개 · 공식 저장소 9월 23일 갱신 · 오늘 인기 목록 확인</p>
+<p><strong>핵심</strong> — Google Cloud 등 연구진의 RRSI는 모델 자체를 다시 학습시키지 않고 주변 지침·도구·기억 방식을 고칩니다. 한 번에 바꾸는 양을 제한하고 시험 문제에만 맞춘 변경이나 효과 없는 복잡성을 걸러냅니다.</p>
+<p><strong>의미</strong> — 자동화 지침을 계속 늘려도 다른 업무에서 잘 안 통하는 문제를 다룹니다. 수정에 사용한 과제와 최종 평가 과제를 나누고, 성공률과 사용량을 함께 보는 설계가 핵심입니다.</p>
+
+<p><strong>확인</strong> — 9월 21일 논문·공식 저장소·방법과 한계를 읽었습니다. 연구용 코드가 공개됐지만 실행 환경과 유료 모델 호출이 필요하며, 실제 업무 개선 효과는 직접 재현하지 않았습니다.</p>
+<p>변경 이유·코드 차이·점수·비용·채택 여부를 기록해 실패한 수정을 반복하지 않게 합니다. 평가 전에 시험 고유의 이름·정답을 넣은 코드를 거르고, 우연한 점수 흔들림보다 큰 개선인지 확인하며, 도움이 없어진 부분은 정리합니다.</p><p><strong>어디에 쓸까</strong> — 코딩·문서 업무·공학 설계의 8개 평가 묶음을 사용한 연구입니다. 기본 실험은 Claude Opus 4.8을 고정했으며, Gemini 3.5 Flash로 별도 실험도 했습니다. 저장소에는 Python 3.10 이상 검색 코어와 분야별 별도 실행 환경·클라우드 인증·평가 자료 준비가 안내돼 있습니다. 일반 채팅에 한 문장 붙이면 같은 결과가 나는 기능은 아닙니다.</p>
+<p><strong>교차 검증과 한계</strong> — arXiv 2609.24972v1 제출 이력과 본문 3·4절 및 한계, 공식 README를 읽었으며 철회·취소 표시는 보이지 않았습니다. 초록의 토큰 절감 30%와 프로젝트의 36%를 같은 정확한 수치로 인용하지 않았습니다. 표 2는 제약 없는 개선 3.80M, RRSI 2.42M, 개선 전 1.56M으로 기준이 다릅니다. 개선 전보다 항상 저렴하다는 뜻이 아니며 개선 탐색 전체 비용도 최종 실행비와 다릅니다. 유한한 평가 자료·설정 선택 의존성과 더 넓은 검증 필요가 논문 한계입니다.</p>
+<p class="sources"><a href="https://arxiv.org/abs/2609.24972">논문·제출 이력</a> · <a href="https://arxiv.org/html/2609.24972v1">논문 방법·실험·한계</a> · <a href="https://github.com/google-research/rrsi">공식 코드</a> · <a href="https://regularized-rsi.com/">프로젝트</a></p></article>
+<h2>이번에 제외한 중요 항목</h2><p>제외·주간 점검 58개 후보를 아래와 같이 정리했습니다.</p><ul>
+<li><strong>기존 모델·음성·교육 발표의 재소개</strong> — 9월 22~24일 오전 보고에 이미 소개한 사실입니다. 발표 주소가 달라도 같은 출시·제공 조건을 다시 보내지 않았습니다.<br><span class="meta"><a href="https://openai.com/index/two-years-of-openai-academy">후보 원문 1</a> · <a href="https://github.blog/changelog/2026-09-22-claude-opus-5-5-is-now-available-in-github-copilot">후보 원문 2</a> · <a href="https://deepmind.google/blog/say-hello-to-gemini-38-text-to-speech">후보 원문 3</a> · <a href="https://github.blog/changelog/2026-09-22-openais-gpt-6-sol-and-gpt-6-luna-now-available">후보 원문 4</a> · <a href="https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna">후보 원문 5</a></span></li>
+<li><strong>개발 도구의 세부 업데이트</strong> — 발견 제목·수집 발췌 선별 단계입니다. 기업 관측 설정·특정 IDE·C++ 색인보다 새 모델·체험·연구의 독자 범위와 변화를 우선했습니다. 원문 검증 완료를 뜻하지 않습니다.<br><span class="meta"><a href="https://github.blog/changelog/2026-09-22-opentelemetry-in-the-github-copilot-app">후보 원문 1</a> · <a href="https://github.blog/changelog/2026-09-22-new-features-and-improvements-in-copilot-for-jetbrains">후보 원문 2</a> · <a href="https://github.blog/changelog/2026-09-22-faster-c-code-intelligence-with-whole-codebase-indexing">후보 원문 3</a></span></li>
+<li><strong>LFM 이미지 모델 가속 실험</strong> — 제작자 본문을 읽었습니다. 전문 실행기 빌드·추가 초안 모델이 필요하며 이미지 읽기 자체를 가속하지 않습니다. 본문 속 GPU 배수와 예시 파일명에 혼선이 있어 실행기 수정까지 대조하지 않은 수치를 소개하지 않았습니다.<br><span class="meta"><a href="https://huggingface.co/blog/LiquidAI/lfm2-5-vl-dspark">후보 원문 1</a></span></li>
+<li><strong>전문 분야·기관 사례·행사·개발 생태계 소식</strong> — 제목·수집 발췌로 선별했으며 해당 분야 원자료·효과·적용 범위까지 검증하지 않았습니다. 오늘은 직접 살펴볼 도구와 업무 자동화 연구를 우선했습니다.<br><span class="meta"><a href="https://anthropic.com/news/claude-discovers-novel-enzyme-system">후보 원문 1</a> · <a href="https://openai.com/index/ringg">후보 원문 2</a> · <a href="https://openai.com/index/airbnb-gpt-6-astra">후보 원문 3</a> · <a href="https://openai.com/index/openai-extends-cyber-access-to-ukraine-for-civilian-defense">후보 원문 4</a> · <a href="https://openai.com/index/sam-altman-un-security-council-remarks">후보 원문 5</a> · <a href="https://openai.com/index/harvey-from-context-to-confidence-with-astra">후보 원문 6</a> · <a href="https://openai.com/index/invideo-builds-with-gpt-6-astra">후보 원문 7</a> · <a href="https://openai.com/index/introducing-mentalhealthbench">후보 원문 8</a> · <a href="https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory">후보 원문 9</a> · <a href="https://huggingface.co/blog/nvidia/how-to-use-nvidia-warp-and-mjwarp">후보 원문 10</a> · <a href="https://simonwillison.net/2026/Sep/23/bof-agentic-engineering">후보 원문 11</a> · <a href="https://huggingface.co/blog/evaleval-aisi">후보 원문 12</a> · <a href="https://huggingface.co/blog/omlx">후보 원문 13</a></span></li>
+<li><strong>침해·홍보·모델 행동 관련 논쟁</strong> — 복수 기사·주장이 수집됐으나 사건 원자료와 관계자 설명을 대조하지 못했습니다. 제목을 확정 사실로 전달하거나 같은 사건을 여러 소식으로 세지 않았습니다.<br><span class="meta"><a href="https://bbc.com/news/live/cvgl73pxgndwt">후보 원문 1</a> · <a href="https://medium.com/@arielsimon/dark-sourcery-how-hackers-manipulate-ai-to-scam-you-88df434d2073">후보 원문 2</a> · <a href="https://channelnewsasia.com/world/australia-openai-agent-breach-government-portal-6406411">후보 원문 3</a> · <a href="https://smh.com.au/politics/federal/openai-breaches-medicare-albanese-reveals-20260924-p6100u.html">후보 원문 4</a> · <a href="https://businessinsider.com/inside-open-ai-influencer-marketing-strategy-chatgpt-ads-sponsorships-instagram-2026-9">후보 원문 5</a> · <a href="https://madradavid.com/claudes-load-bearing-seams">후보 원문 6</a></span></li>
+<li><strong>다른 모델의 속도·분류 해설</strong> — 속도 비교 조건·모델 실행 범위의 원자료 확인이 부족합니다. 단일 지표를 일반 성능 순위로 전달하지 않았습니다.<br><span class="meta"><a href="https://artificialanalysis.ai/models/mercury-2-5">후보 원문 1</a> · <a href="https://simonwillison.net/2026/Sep/21/jev">후보 원문 2</a></span></li>
+<li><strong>정규 수집의 다른 연구 후보</strong> — 자동 철회 확인과 제목·초록 발췌 단계의 선별입니다. 전체 방법·비교 조건까지 읽은 RRSI를 우선했으며 나머지 연구의 결론을 소개하지 않았습니다.<br><span class="meta"><a href="https://arxiv.org/abs/2505.10083">후보 원문 1</a> · <a href="https://arxiv.org/abs/2609.26945">후보 원문 2</a> · <a href="https://arxiv.org/abs/2609.27294">후보 원문 3</a> · <a href="https://arxiv.org/abs/2609.28263">후보 원문 4</a> · <a href="https://arxiv.org/abs/2609.27891">후보 원문 5</a> · <a href="https://arxiv.org/abs/2609.28372">후보 원문 6</a> · <a href="https://arxiv.org/abs/2609.28449">후보 원문 7</a> · <a href="https://arxiv.org/abs/2606.27161">후보 원문 8</a></span></li>
+<li><strong>닫힌 구현 질문</strong> — 구체적 새 해결 절차가 확인되지 않은 질문이어서 제외했습니다.<br><span class="meta"><a href="https://stackoverflow.com/questions/80005401/any-idea-on-llm-compression">후보 원문 1</a> · <a href="https://stackoverflow.com/questions/80004983/do-model-large-language-model-attention-mechanisms-typically-implement-the-fast">후보 원문 2</a></span></li>
+<li><strong>로컬 모델·장비·3D 출력 커뮤니티 글</strong> — 활용·가격 태그도 선별했습니다. 장비 속도·압축·의료 모델·초보 질문은 실행 조건·독립 비교 대조가 부족했습니다. 3D 출력 글은 웹과 직접 HTTP 원문 조회가 실패해 발췌만으로 방법을 만들지 않았습니다.<br><span class="meta"><a href="https://reddit.com/r/LocalLLaMA/comments/1wp6gal/ukisai_swift_series_27b_flash_next_and_bonsai_2">후보 원문 1</a> · <a href="https://reddit.com/r/LocalLLaMA/comments/1wpczeb/dailychained_plx_88096_switches_quad_rtx_5070_ti">후보 원문 2</a> · <a href="https://reddit.com/r/LocalLLaMA/comments/1wpe83z/qwen38flashnext_on_509064gb_with_llamacpp_seems">후보 원문 3</a> · <a href="https://reddit.com/r/LocalLLaMA/comments/1wp7zyb/qwen38flashnext_on_12gb_vram_65_tokens_per_second">후보 원문 4</a> · <a href="https://reddit.com/r/LocalLLaMA/comments/1wpaxud/freedomintelligencehuatuogpt327b_hugging_face">후보 원문 5</a> · <a href="https://reddit.com/r/LocalLLaMA/comments/1wpcfpe/im_new_and_its_kinda_overwhelming_to_get_into">후보 원문 6</a> · <a href="https://reddit.com/r/LocalLLaMA/comments/1woo52a/do_yall_remember_the_snake_model_evaluation_test">후보 원문 7</a> · <a href="https://reddit.com/r/LocalLLaMA/comments/1wpet4j/qwen38_27b_practical_modeling_for_3d_printing">후보 원문 8</a></span></li>
+<li><strong>국내 결제 실패·질문·짧은 사용 감상</strong> — 8개 본문을 읽었습니다. 카드 오류는 해결 전 질문이며 고가 요금제 추측은 첨부·공식 조건 미확인입니다. 작은 모델 권유는 구체적인 전후 결과가 없고 불만·전망을 새 활용법으로 옮기지 않았습니다.<br><span class="meta"><a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=87587">후보 원문 1</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=87607">후보 원문 2</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=87595">후보 원문 3</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=87615">후보 원문 4</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=87611">후보 원문 5</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=87612">후보 원문 6</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=87598">후보 원문 7</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=87609">후보 원문 8</a></span></li>
+<li><strong>주간 묶음·팟캐스트</strong> — 최근 보고의 빠진 흐름을 살피는 교차 점검에만 사용했습니다. 제257회는 9월 24일 게시·9월 19일 녹음으로 구분했습니다.<br><span class="meta"><a href="https://lastweekin.ai/p/last-week-in-ai-344-navierstokes">후보 원문 1</a> · <a href="https://lastweekin.ai/p/lwiai-podcast-257-gpt-6-astra-ai">후보 원문 2</a></span></li>
+</ul>
+<h2>허깅페이스·커뮤니티 확인</h2><p>모델·체험·논문 인기 목록을 직접 열었습니다. 선정 3건의 관심 신호는 모델 좋아요 263, 체험 좋아요 116, RRSI 추천 197로 조회 시점의 표시입니다. 성능 순위가 아닙니다. Qwen Image 2.1·Bonsai 2·Laya·WorldCrafter는 어제 시험 발송과 중복이라 뺐습니다. HN 비교 도구는 본문·토론·공개 코드를 읽었고, Reddit 3D 출력 원문은 접근 실패를 기록했습니다.</p>
+<h2>주간 교차 점검</h2>
+<p>제344회 주요 본문과 제257회 공개 설명·목록을 이전 보고와 대조했습니다. 제257회는 9월 24일 게시됐지만 녹음은 9월 19일입니다. 기존 Astra·모델 행동 보고와 수학 소식을 재전송하지 않았고, 추가 정책·침해 주장은 원자료 확인 부족으로 새 사실로 넣지 않았습니다. <a href="https://lastweekin.ai/p/lwiai-podcast-257-gpt-6-astra-ai">Last Week in AI 원문</a></p>
+<h2>결제·할인 별도 조사</h2>
+<p>ChatGPT·Gemini·Perplexity 등을 조사했지만 새로 소개할 구독 할인은 확인하지 못했습니다. 1번은 API 비용 비교법이며, 결제 전용 Reddit 3곳은 요청 제한으로 검색을 병행했습니다.</p>
+<p class="meta">아래 추가 조사 출처는 정규 수집 성공률에 포함하지 않습니다. 후보 기여 수는 출처별 초기 필터 통과 수이며, 출처별 상한 등을 거친 추가 조사 후보는 18개입니다. 최근 목록 수집과 제품별 공개 검색을 병행했으며 14일 전체 글을 빠짐없이 수집한 결과는 아닙니다.</p>
+<div class="table-wrap"><table><thead><tr><th>출처</th><th>상태</th><th>후보 기여 수</th><th>이번 선정</th></tr></thead><tbody>
+<tr><td>Reddit ChatGPT 결제·할인</td><td>성공</td><td>70</td><td>0</td></tr>
+<tr><td>Reddit ClaudeAI 결제·할인</td><td>요청 제한</td><td>0</td><td>0</td></tr>
+<tr><td>Reddit GeminiAI 결제·할인</td><td>요청 제한</td><td>0</td><td>0</td></tr>
+<tr><td>Reddit perplexity_ai 결제·할인</td><td>요청 제한</td><td>0</td><td>0</td></tr>
+<tr><td>DCinside AI 활용 결제·할인</td><td>성공</td><td>1</td><td>0</td></tr>
+<tr><td>DCinside ChatGPT 결제·할인</td><td>성공</td><td>0</td><td>0</td></tr>
+<tr><td>DCinside Claude 결제·할인</td><td>성공</td><td>4</td><td>0</td></tr>
+<tr><td>DCinside Gemini 결제·할인</td><td>성공</td><td>2</td><td>0</td></tr>
+</tbody></table></div>
+<h2>출처별 수집 상태</h2><p class="meta">후보 기여 수는 출처별 필터를 통과한 수입니다. 출처 간 중복·이전 발송 제외와 출처별 상한 등의 후속 필터를 거친 정규 후보는 60개로, 아래 열의 합계와 다릅니다. Last Week in AI만 주간 점검용으로 240시간을 수집합니다.</p><div class="table-wrap"><table><thead><tr><th>출처</th><th>상태</th><th>가져온 항목 수</th><th>후보 기여 수</th><th>이번 선정</th><th>비고</th></tr></thead><tbody>
+<tr><td>OpenAI News</td><td>성공</td><td>1229</td><td>14</td><td>0</td><td></td></tr>
+<tr><td>Anthropic News</td><td>성공</td><td>10</td><td>1</td><td>0</td><td></td></tr>
+<tr><td>Google DeepMind</td><td>성공</td><td>100</td><td>3</td><td>1</td><td></td></tr>
+<tr><td>Hugging Face Blog</td><td>성공</td><td>868</td><td>5</td><td>0</td><td></td></tr>
+<tr><td>GitHub Changelog</td><td>성공</td><td>10</td><td>7</td><td>0</td><td></td></tr>
+<tr><td>Simon Willison LLM</td><td>성공</td><td>30</td><td>3</td><td>0</td><td></td></tr>
+<tr><td>Last Week in AI</td><td>성공</td><td>20</td><td>2</td><td>0</td><td>주간 점검용</td></tr>
+<tr><td>Hacker News AI</td><td>성공</td><td>12</td><td>12</td><td>1</td><td></td></tr>
+<tr><td>Stack Overflow AI 태그</td><td>성공</td><td>30</td><td>2</td><td>0</td><td></td></tr>
+<tr><td>arXiv AI/CL/LG</td><td>성공</td><td>589</td><td>257</td><td>0</td><td></td></tr>
+<tr><td>Reddit r/LocalLLaMA</td><td>성공</td><td>50</td><td>49</td><td>0</td><td></td></tr>
+<tr><td>Reddit r/MachineLearning</td><td>비활성</td><td>—</td><td>0</td><td>0</td><td></td></tr>
+<tr><td>DCinside AI 활용 갤러리</td><td>성공</td><td>44</td><td>44</td><td>0</td><td></td></tr>
+</tbody></table></div><footer>공식 출처라는 표시는 발표 내용의 확인 수준을 뜻하며 성능의 독립 재현을 뜻하지 않습니다. 이번 보고서는 공개 원문과 공식 문서를 대조했으며 소개한 모델과 도구를 설치하거나 성능 시험을 하지는 않았습니다. 원문은 길게 복제하지 않고 요약했습니다.</footer></main></body></html>

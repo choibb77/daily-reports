@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ko"><head><meta name="robots" content="noindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 트렌드 데일리 | 2026-09-10</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f8;color:#1c2938;font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif;font-size:16px;line-height:1.75}
+main{max-width:960px;margin:auto;padding:32px 22px 60px}header{border-bottom:4px solid #2856a3;margin-bottom:30px;padding-bottom:20px}
+h1{font-size:30px;line-height:1.35;margin:6px 0 18px}h2{font-size:23px;margin:36px 0 15px}h3{font-size:20px;line-height:1.5;margin:3px 0 10px}
+p{margin:10px 0;overflow-wrap:anywhere}a{color:#174f9c;text-underline-offset:3px;overflow-wrap:anywhere}article{background:#fff;border:1px solid #dce2eb;border-radius:12px;padding:24px;margin:18px 0}
+.meta{font-size:14px;color:#526278}.tag{font-size:13px;color:#174f9c;font-weight:700}.note{background:#e9eff9;border-left:4px solid #5176ad;padding:13px 17px;margin:18px 0}
+.sources{font-size:14px;border-top:1px solid #e2e7ef;padding-top:12px}.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;background:#fff;font-size:14px}th,td{text-align:left;border:1px solid #d6deea;padding:10px;vertical-align:top}th{background:#e6edf8}ul{padding-left:22px}li{margin:12px 0}footer{margin-top:35px;border-top:1px solid #d6deea;padding-top:15px;font-size:13px;color:#526278}
+@media(max-width:600px){main{padding:20px 14px 40px}h1{font-size:25px}article{padding:18px}h2{font-size:21px}h3{font-size:18px}}
+@media print{body{background:white}main{max-width:none;padding:0}article{break-inside:avoid}a{color:#222}}
+</style></head><body><main><header><p class="tag">검증과 활용 중심의 아침 보고서</p>
+<h1>🤖 AI 트렌드 데일리 | 2026-09-10</h1><p>오늘은 Copilot의 조직별 실행 권한, JetBrains와 터미널의 연결, IBM의 업무 수치 예측 모델을 골랐습니다. 상세 자료에는 사내 GitHub 서버에서 자체 모델을 연결하는 시험 기능을 덧붙였습니다.</p>
+<p class="meta">작성 기준: 2026-09-10 07:24 KST · 최근 72시간 후보 39개 · 선정 4개</p></header>
+<div class="note">활성 출처 12곳 중 11곳 수집 성공, 1곳 실패. 최근 72시간 후보 39개에서 4개를 선정했습니다. arXiv 수집은 응답 파싱 오류로 실패해 자동 철회 검증도 실행되지 않았습니다. IBM 모델 카드에 연결된 기존 논문의 원문 페이지는 직접 확인했으며 철회·취소 표시는 발견하지 못했습니다. 주간 뉴스는 이전 보고와 교차 점검하는 데만 사용했습니다.</div>
+<h2>오늘의 핵심 소식</h2>
+<article id="item-1"><p class="tag">공식 발표·개발 자동화 관리 · 공식 변경 공지·설정 규칙 대조</p>
+<h3>1. 기업이 Copilot의 자동 실행과 승인 대상을 직접 정합니다</h3><p class="meta">공식 발표 2026-09-09 · 지원 앱의 세부 실행 권한 정식 제공</p>
+<p><strong>핵심</strong> — GitHub가 기업용 Copilot의 명령 실행·파일 읽기와 수정·접속 도메인을 조직 정책으로 관리하는 기능을 정식 제공했습니다. 작업별로 차단, 매번 승인, 자동 허용을 나눌 수 있습니다.</p>
+<p><strong>의미</strong> — 예를 들어 테스트는 자동 실행하고 원격 저장소에 코드를 반영할 때는 매번 승인을 받도록 정할 수 있습니다. 사용자의 자동 승인 설정이나 과거 승인이 조직의 제한을 풀지는 못합니다.</p>
+<p><strong>확인</strong> — 공식 공지·설정 문서 확인. Copilot Business·Enterprise 대상이며, 앱·터미널 도구(CLI)와 VS Code의 특정 실행 방식(Agent Host)에 적용됩니다.</p>
+<p>CLI는 터미널에서 명령으로 사용하는 Copilot입니다. 조직 관리자는 실행 명령, 파일 경로, 네트워크 접속 대상을 지정합니다. 문서상 차단이 승인 요구보다, 승인 요구가 자동 허용보다 우선합니다. 여러 관리 정책이 자동 허용 목록을 지정하면 모두가 허용한 작업만 자동 실행됩니다.</p><p><strong>어디에 쓸까</strong> — 관리자가 회사의 관리 설정에 반복 테스트와 코드 반영을 서로 다른 규칙으로 지정하고, 적용된 세션에서 승인 동작을 점검하는 용도입니다. 팀별 예외는 관리자가 해당 설정을 팀별로 바꿀 수 있게 구성한 경우에만 정의합니다.</p>
+<p><strong>교차 검증과 한계</strong> — 공식 문서에서 매번 승인을 요구하는 규칙은 이전 승인·자동 승인·후크로 충족되지 않는다고 확인했습니다. VS Code의 세부 규칙은 Agent Host 사용 세션에 한정됩니다. 실행 전 권한 판단과 운영체제의 실행 격리 기능은 별개이며, 이 보고서가 실제 강제 동작이나 모든 우회 가능성을 시험한 것은 아닙니다.</p>
+<p class="sources"><a href="https://github.blog/changelog/2026-09-09-enterprise-managed-permissions-for-github-copilot-agent-operations">GitHub 변경 공지</a> · <a href="https://docs.github.com/enterprise-cloud@latest/copilot/reference/enterprise-administrators/enterprise-managed-settings#deny-ask-allow">공식 권한 규칙과 적용 범위</a></p></article>
+<article id="item-2"><p class="tag">공식 소개·업무 데이터 예측 · IBM 작성 원문·모델 카드·원 저장소 확인</p>
+<h3>2. IBM이 수요·센서 기록을 예측하는 공개 모델의 사용법을 소개했습니다</h3><p class="meta">상세 소개 2026-09-09 · 글의 평가 기준일 9월 8일, 모델 카드의 평가 기준일 8월 31일</p>
+<p><strong>핵심</strong> — IBM이 시간 순서로 쌓인 수치를 예측하는 Granite PatchTST-FM-r2의 구조·학습 자료·사용법을 공개 글로 설명했습니다. 기존 모델을 개선했으며, 새 데이터마다 재학습하지 않고 과거 기록으로 미래 값과 예상 범위를 구할 수 있습니다.</p>
+<p><strong>의미</strong> — 시간별 수요나 서버 사용량을 예측할 때 데이터별 모델을 먼저 학습시키는 부담을 줄여 시험할 수 있습니다. 회사 데이터에서 기존 예측 방식보다 오차가 줄어드는지는 따로 비교해야 합니다.</p>
+<p><strong>확인</strong> — 발표·모델 카드·코드 저장소를 대조했습니다. 상업 이용을 허용하는 두 라이선스 중 선택 가능하며, 정확도는 직접 재현하지 않았습니다.</p>
+<p>이 도구는 일반 대화 모델이 아니라 일정한 간격으로 기록된 수치의 미래를 예측하는 모델입니다. 공개 예시는 최근 512개 시간별 관측값으로 다음 64개를 예측하고, 낮은 쪽·중간·높은 쪽의 예상값도 함께 출력합니다. 이는 사용 예시의 설정이며 모든 업무에 맞는 권장 기간을 뜻하지 않습니다.</p><p><strong>어디에 쓸까</strong> — 공식 예시는 granite-tsfm 0.3.9 이상에서 모델을 불러옵니다. 시간 열·예측할 수치 열·관측 간격을 지정한 뒤 과거 일부를 가려 예측과 실제 값을 비교하는 방식으로 검토할 수 있습니다. 이 비교 절차는 보고서의 적용 제안이며 실험을 수행한 결과는 아닙니다.</p>
+<p><strong>교차 검증과 한계</strong> — 모델 카드의 본문은 Apache 2.0 또는 OpenMDW 1.0 중 선택 가능하다고 명시합니다. 성능 표에는 평가 범주를 제한하는 조건과 결과 반영을 기다리는 요청 표시가 있어 &#x27;전체 모델 1위&#x27;나 확정 순위를 쓰지 않았습니다. 9월 9일을 모델의 최초 업로드일로 단정하지 않았습니다. 연결 논문 2602.06909는 2월 6일 v1의 기존 연구로 철회 표시가 없으며, 이번 개선판 전체의 독립 검증으로 사용하지 않았습니다.</p>
+<p class="sources"><a href="https://huggingface.co/blog/ibm-research/ibm-releases-sota-granite-time-series">IBM의 상세 소개</a> · <a href="https://huggingface.co/ibm-granite/granite-timeseries-patchtst-fm-r2">모델 카드와 이용 조건</a> · <a href="https://github.com/ibm-granite/granite-tsfm">코드와 예제 저장소</a> · <a href="https://arxiv.org/abs/2602.06909">모델 카드에 연결된 기존 연구</a></p></article>
+<article id="item-3"><p class="tag">공식 발표·개발 환경 연결 · 공식 변경 공지·연결된 설정 문서 확인</p>
+<h3>3. JetBrains에서 보고 있는 코드를 터미널 Copilot에 연결합니다</h3><p class="meta">공식 공지 본문 2026-09-08 · 수집 피드 시각 2026-09-09 UTC</p>
+<p><strong>핵심</strong> — GitHub가 JetBrains용 Copilot 업데이트에서 터미널과 편집기를 연결하는 기능을 공개했습니다. Copilot CLI의 /ide 명령으로 선택한 코드·오류 표시·파일 참조를 연결할 수 있습니다.</p>
+<p><strong>의미</strong> — 편집기에서 오류를 찾고 터미널의 AI에 수정을 맡길 때 같은 코드와 오류 내용을 다시 붙여 넣는 일을 줄입니다. 프로젝트 전체에 공통으로 쓸 파일·폴더를 채팅에 넣는 기능도 추가됐습니다.</p>
+<p><strong>확인</strong> — 공식 변경 공지 확인. /ide 연결은 시험 공개 단계이며 최신 JetBrains용 Copilot 플러그인이 필요합니다. 실제 동작은 시험하지 않았습니다.</p>
+<p>여러 파일에 이어지는 코드 수정 제안에서 다음 파일의 해당 위치로 이동하는 기능도 추가됐습니다. 연결된 실행 명령은 편집기 터미널의 환경 변수와 프로젝트의 Python 실행 환경을 사용할 수 있다고 안내합니다.</p><p><strong>어디에 쓸까</strong> — 최신 플러그인을 적용한 JetBrains 프로젝트에서 필요한 코드를 선택하고, 터미널 Copilot CLI에서 /ide 연결을 사용하는 흐름입니다. 연결 뒤 선택 영역과 오류 정보가 올바른 프로젝트를 가리키는지 확인합니다. 실제 업데이트 설치나 연결 실행은 이 보고서에서 수행하지 않았습니다.</p>
+<p><strong>교차 검증과 한계</strong> — 같은 공지의 조직 관리 실행 격리 기능도 시험 공개입니다. 관련 설정은 조직이 Editor Preview를 켰거나 관리 정책으로 격리 사용 여부를 지정했을 때 표시된다고 명시합니다. 연결된 일반 격리 문서는 CLI 중심이며 Windows에서는 Insiders 빌드가 필요하다고 안내하므로, 모든 JetBrains·운영체제에서 같은 격리 기능이 바로 제공된다고 확대하지 않았습니다.</p>
+<p class="sources"><a href="https://github.blog/changelog/2026-09-08-enterprise-managed-sandbox-in-copilot-for-jetbrains">JetBrains용 Copilot 변경 공지</a> · <a href="https://plugins.jetbrains.com/plugin/17718-github-copilot--your-ai-pair-programmer/versions">공식 플러그인 버전 목록</a> · <a href="https://docs.github.com/copilot/how-tos/cloud-and-local-sandboxes/configuring-local-sandbox-settings">연결된 로컬 실행 격리 설정 문서</a></p></article>
+<h2>더 읽을 실전 자료</h2>
+<article id="item-4"><p class="tag">공식 발표·사내 개발 환경 · 공식 출시 공지·관리자 및 사용자 설정 문서 대조</p>
+<h3>4. 사내 GitHub 서버가 자체 모델을 쓰는 Copilot CLI 연결을 시험 제공합니다</h3><p class="meta">서버 3.22 정식 출시 2026-09-08 · Copilot CLI 연결은 기술 시험 제공</p>
+<p><strong>핵심</strong> — GitHub Enterprise Server 3.22가 정식 출시됐고, GitHub Cloud 연결 없이 Copilot CLI를 쓰는 기능이 시험 제공됩니다. 관리자가 모델 제공자를 서버에 설정하면 직원은 사내 GitHub 자격 증명으로 연결합니다.</p>
+<p><strong>의미</strong> — 외부 GitHub 서비스에 접속할 수 없는 개발 환경에서도 사내에서 접근 가능한 모델을 연결하는 구성을 검토할 수 있습니다. 모델 자체를 제공하는 기능은 아니므로 답변을 생성할 별도 모델 서버가 필요합니다.</p>
+<p><strong>확인</strong> — 발표·공식 설치 문서를 대조했습니다. 서버 3.22 출시는 정식이지만 Copilot 연결은 기술 시험 단계이며, 클라우드 의존 기능은 제한됩니다.</p>
+<p>관리자는 서버에 모델 주소·인증 정보·모델 식별자를 한 번 설정합니다. 공식 문서는 OpenAI·Azure·Anthropic 유형과 호환 서버를 안내하며, 호환 서버 예시에는 Ollama·vLLM도 포함합니다. 연결한 모델이 어디에 있는지에 따라 실제 데이터 이동 범위가 결정되므로, 기능을 켰다는 사실만으로 완전한 내부 처리를 뜻하지 않습니다.</p><p><strong>어디에 쓸까</strong> — 서버 관리자가 지원 모델의 주소와 인증을 준비한 뒤, 사용자는 설치된 Copilot CLI와 GitHub CLI를 사내 서버에 연결합니다. Copilot 쪽에는 서버 호스트·사내 인증 토큰·오프라인 모드가 필요하고, 이슈나 코드 변경 요청을 다루려면 GitHub CLI도 같은 서버에 인증돼 있어야 합니다.</p>
+<p><strong>교차 검증과 한계</strong> — GitHub Cloud 연결 없이 작동한다는 설명과 모델 추론 연결이 항상 필요하다는 조건을 함께 확인했습니다. 문서는 클라우드 연결에 의존하는 기능이 제공되지 않는다고 명시합니다. 네트워크 분리 상태, 설치 성공, 모델 품질, 비용은 직접 확인하지 않았으며 서버 업그레이드를 즉시 권하는 안내로 쓰지 않았습니다.</p>
+<p class="sources"><a href="https://github.blog/changelog/2026-09-08-github-enterprise-server-3-22-is-now-generally-available">GitHub Enterprise Server 3.22 공지</a> · <a href="https://docs.github.com/en/enterprise-server@3.22/admin/github-copilot/copilot-cli/set-up-and-use-copilot-cli">Copilot CLI 설정과 제한</a> · <a href="https://docs.github.com/en/enterprise-server@3.22/admin/all-releases">서버 버전별 공식 출시일</a></p></article>
+<h2>이번에 제외한 중요 항목</h2><p>제외·주간 점검 35개 후보를 아래와 같이 정리했습니다.</p><ul>
+<li><strong>Astra 소개·사업 전망·고객사 성과·연구 자동화 재공유</strong> — 이미 보고한 모델·연구 자동화와 겹칩니다. 새 Astra 후보 주소는 접근이 막혔고 공식 검색에서 확인한 대체 자료는 기존 모델 소개였습니다. 별도의 새 기능을 확인하지 못했으며 고객사 생산성 수치를 독립 재현 결과로 옮기지 않았습니다.<br><span class="meta"><a href="https://openai.com/index/gpt-6-astra-next-generation-work">후보 원문 1</a> · <a href="https://openai.com/index/the-work-now-within-reach">후보 원문 2</a> · <a href="https://openai.com/index/1password">후보 원문 3</a> · <a href="https://simonwillison.net/2026/Sep/6/research-acceleration-the-view-inside-openai">후보 원문 4</a></span></li>
+<li><strong>이사회 인사·연구 지원·언론사 지원</strong> — 조직 인사와 특정 대상 지원 소식으로 이번 독자의 도구 사용·업무 자동화에 직접 연결되는 변화가 적습니다. 언론사 지원은 기존 보고와도 겹칩니다.<br><span class="meta"><a href="https://openai.com/index/paul-christiano-joins-openai-foundation-board">후보 원문 1</a> · <a href="https://openai.com/index/teen-development-research-grants">후보 원문 2</a> · <a href="https://openai.com/index/supporting-journalism-from-classrooms-to-newsrooms">후보 원문 3</a></span></li>
+<li><strong>전문 유전체·거절 범위·거시경제 시나리오</strong> — 전문 연구와 장기 시나리오보다 이번에는 직접 적용 조건이 명확한 도구 자료를 우선했습니다. Anthropic 원문은 가정에 따른 미국 경제 시나리오 탐색 도구로, 확정된 고용·성장 전망이 아닙니다.<br><span class="meta"><a href="https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome">후보 원문 1</a> · <a href="https://huggingface.co/blog/MultiverseComputingCAI/safety-for-whom">후보 원문 2</a> · <a href="https://anthropic.com/institute/econ-scenarios">후보 원문 3</a></span></li>
+<li><strong>주간 뉴스·팟캐스트</strong> — 주간 교차 점검에만 사용했습니다. 새 제256회도 9월 3일 녹음한 지난주 소식이며 Fable 5.1·Astra·공개 위키 사고 등은 기존 보고와 중복됩니다.<br><span class="meta"><a href="https://lastweekin.ai/p/lwiai-podcast-256-fable-51-astra">후보 원문 1</a> · <a href="https://lastweekin.ai/p/last-week-in-ai-343-gpt-6-openais">후보 원문 2</a> · <a href="https://lastweekin.ai/p/lwiai-podcast-255-gemini-37-jalapeno">후보 원문 3</a></span></li>
+<li><strong>게임·밈·홍보성 공유</strong> — 버튼 색상만 바꾸라는 게임 화면과 밈·홍보성 공유는 확인 가능한 새 업무 해결책으로 선정하지 않았습니다.<br><span class="meta"><a href="https://opusfived.dev/">후보 원문 1</a> · <a href="https://reddit.com/r/LocalLLaMA/comments/1wbwvfw/chicken_factories">후보 원문 2</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=62108">후보 원문 3</a></span></li>
+<li><strong>퇴사 글과 Anthropic 감시 관련 보도</strong> — 퇴사 단독 글은 사용자 도구의 변화와 직접 연결되지 않습니다. 감시 보도 원문은 채용·인터뷰와 과거 사건을 연결해 문제를 제기하지만, 원 인터뷰·채용 자료와 현재 운영 범위까지 별도 대조하지 못해 제목을 확정 사실로 재전송하지 않았습니다.<br><span class="meta"><a href="https://twitter.com/hilbertspaess/status/2097476196791709843">후보 원문 1</a> · <a href="https://prospect.org/2026/09/09/anthropic-artificial-intelligence-surveillance-system-monitor-activists">후보 원문 2</a></span></li>
+<li><strong>음성 감정 제어와 Windows 백그라운드 속도 팁</strong> — 실전 팁 후보로 검토했으나 Reddit 원문 접근이 막혔습니다. 대체 검색에서도 해당 글의 코드·재현 조건을 확인하지 못해 감정 제어 사용법이나 속도 배수를 검증된 해법으로 싣지 않았습니다. 음성 글의 요금 관련 자동 분류는 실제 할인 정보로 취급하지 않았습니다.<br><span class="meta"><a href="https://reddit.com/r/LocalLLaMA/comments/1wbvrjg/adding_emotion_control_tags_to_qwen3tts">후보 원문 1</a> · <a href="https://reddit.com/r/LocalLLaMA/comments/1wbtmjg/solved_llm_inference_on_windows_was_23x_slower">후보 원문 2</a></span></li>
+<li><strong>구독 결제·사용량 초기화·팀 요금제 질문</strong> — 원문을 읽으니 개인의 사용량 부족·초기화 요구·추가 구독 질문입니다. 새로운 공식 할인·환불·사용량 복원 조건을 제시하는 글이 아니어서 절약 팁으로 만들지 않았습니다.<br><span class="meta"><a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=62104">후보 원문 1</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=62091">후보 원문 2</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=62086">후보 원문 3</a></span></li>
+<li><strong>나비에–스토크스 공로·데이터 논쟁 재공유</strong> — 전날 당사자 입장문과 회사 설명을 함께 소개한 사건입니다. 이번 후보만으로 새로 확정할 근거가 없어 같은 논쟁을 반복하지 않았습니다.<br><span class="meta"><a href="https://reddit.com/r/LocalLLaMA/comments/1wby2cm/surveillance_plagiarism_by_openai">후보 원문 1</a> · <a href="https://techcrunch.com/2026/09/08/openai-fought-dirty-on-career-making-math-problem-says-nyu-mathematician">후보 원문 2</a></span></li>
+<li><strong>AI 매매 에이전트 저장소 재공유</strong> — 전날 검토한 저장소와 동일하며 새로운 배포나 검증된 성과를 확인한 후보가 아닙니다.<br><span class="meta"><a href="https://github.com/TauricResearch/TradingAgents">후보 원문 1</a></span></li>
+<li><strong>장비 구매 의견·대용량 모델 구성·메모리 실험</strong> — 개인 의견과 특정 장비의 실험 후보입니다. 본문·실행 조건·재현 자료의 대조가 충분하지 않아 구매 판단이나 일반적인 속도·메모리 개선책으로 추천하지 않았습니다.<br><span class="meta"><a href="https://reddit.com/r/LocalLLaMA/comments/1wbufx5/dont_let_fomo_win_if_youre_interested_in_local">후보 원문 1</a> · <a href="https://reddit.com/r/LocalLLaMA/comments/1wbxyhs/qwen38_flash_next_best_quant_fitting_in_128gb">후보 원문 2</a> · <a href="https://reddit.com/r/LocalLLaMA/comments/1wbyhg4/experimenting_with_an_adaptive_memory_governor">후보 원문 3</a></span></li>
+<li><strong>음악 제작용 오디오 모델</strong> — 음원 제작이 중심이며 원 모델·실행 흐름을 충분히 검증하지 못했습니다. 코딩·업무 자동화와 적용 조건이 더 직접적인 자료를 우선했습니다.<br><span class="meta"><a href="https://reddit.com/r/LocalLLaMA/comments/1wbtqt7/i_trained_an_audio_model_that_can_generate">후보 원문 1</a></span></li>
+<li><strong>사용량 체감·만족 후기·추측·샘플링 질문</strong> — 개인의 체감·출시 운영 추측과 미해결 질문입니다. 확인된 새 정책이나 재현 가능한 해결책이 없어 제외했습니다.<br><span class="meta"><a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=62093">후보 원문 1</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=62109">후보 원문 2</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=62118">후보 원문 3</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=62116">후보 원문 4</a> · <a href="https://stackoverflow.com/questions/80001483/what-does-normal-random-sampling-mean-in-llm-text-generation">후보 원문 5</a></span></li>
+</ul><h2>주간 교차 점검</h2>
+<p>9월 9일 게시된 Last Week in AI 제256회의 공개 설명과 목록을 읽었습니다. 녹음은 9월 3일이며 Fable 5.1·Astra 예고·위키 사고는 기존 보고에 포함돼 있습니다. 제343회와 제255회도 이전 점검 기록과 겹칩니다. 새 게시일을 사건 발생일로 바꾸지 않았고, 추가 원문 검증을 마치지 않은 평가 도구나 정책 이야기는 새 소식으로 보완하지 않았습니다. <a href="https://lastweekin.ai/p/lwiai-podcast-256-fable-51-astra">Last Week in AI 원문</a></p>
+<h2>출처별 수집 상태</h2><p class="meta">후보 기여 수는 출처별 필터를 통과한 수입니다. 출처 간 중복·이전 발송 제외와 출처별 선정 상한 등의 후속 필터를 거친 최종 후보는 39개로, 아래 열의 합계와 다릅니다. Last Week in AI만 주간 점검용으로 240시간을 수집합니다.</p><div class="table-wrap"><table><thead><tr><th>출처</th><th>상태</th><th>확인한 항목 수</th><th>후보 기여 수</th><th>이번 선정</th><th>비고</th></tr></thead><tbody>
+<tr><td>OpenAI News</td><td>성공</td><td>1182</td><td>10</td><td>0</td><td></td></tr>
+<tr><td>Anthropic News</td><td>성공</td><td>13</td><td>0</td><td>0</td><td></td></tr>
+<tr><td>Google DeepMind</td><td>성공</td><td>100</td><td>1</td><td>0</td><td></td></tr>
+<tr><td>Hugging Face Blog</td><td>성공</td><td>860</td><td>2</td><td>1</td><td></td></tr>
+<tr><td>GitHub Changelog</td><td>성공</td><td>10</td><td>4</td><td>3</td><td></td></tr>
+<tr><td>Simon Willison LLM</td><td>성공</td><td>30</td><td>2</td><td>0</td><td></td></tr>
+<tr><td>Last Week in AI</td><td>성공</td><td>20</td><td>3</td><td>0</td><td>주간 점검용</td></tr>
+<tr><td>Hacker News AI</td><td>성공</td><td>10</td><td>10</td><td>0</td><td></td></tr>
+<tr><td>Stack Overflow AI 태그</td><td>성공</td><td>30</td><td>1</td><td>0</td><td></td></tr>
+<tr><td>arXiv AI/CL/LG</td><td>실패</td><td>—</td><td>0</td><td>0</td><td>수집 오류</td></tr>
+<tr><td>Reddit r/LocalLLaMA</td><td>성공</td><td>50</td><td>49</td><td>0</td><td></td></tr>
+<tr><td>Reddit r/MachineLearning</td><td>비활성</td><td>—</td><td>0</td><td>0</td><td></td></tr>
+<tr><td>DCinside AI 활용 갤러리</td><td>성공</td><td>45</td><td>43</td><td>0</td><td></td></tr>
+</tbody></table></div><footer>공식 출처라는 표시는 발표 내용의 확인 수준을 뜻하며 성능의 독립 재현을 뜻하지 않습니다. 이번 보고서는 원문·공개 코드·문서를 대조했으며 소개한 모델과 도구를 설치하거나 성능 시험을 하지는 않았습니다. 원문은 길게 복제하지 않고 요약했습니다.</footer></main></body></html>

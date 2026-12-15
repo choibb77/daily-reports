@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ko"><head><meta name="robots" content="noindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 트렌드 데일리 | 2026-09-06</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f8;color:#1c2938;font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif;font-size:16px;line-height:1.75}
+main{max-width:960px;margin:auto;padding:32px 22px 60px}header{border-bottom:4px solid #2856a3;margin-bottom:30px;padding-bottom:20px}
+h1{font-size:30px;line-height:1.35;margin:6px 0 18px}h2{font-size:23px;margin:36px 0 15px}h3{font-size:20px;line-height:1.5;margin:3px 0 10px}
+p{margin:10px 0}a{color:#174f9c;text-underline-offset:3px;overflow-wrap:anywhere}article{background:#fff;border:1px solid #dce2eb;border-radius:12px;padding:24px;margin:18px 0}
+.meta{font-size:14px;color:#526278}.tag{font-size:13px;color:#174f9c;font-weight:700}.note{background:#e9eff9;border-left:4px solid #5176ad;padding:13px 17px;margin:18px 0}
+.sources{font-size:14px;border-top:1px solid #e2e7ef;padding-top:12px}.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;background:#fff;font-size:14px}th,td{text-align:left;border:1px solid #d6deea;padding:10px;vertical-align:top}th{background:#e6edf8}ul{padding-left:22px}li{margin:12px 0}footer{margin-top:35px;border-top:1px solid #d6deea;padding-top:15px;font-size:13px;color:#526278}
+@media(max-width:600px){main{padding:20px 14px 40px}h1{font-size:25px}article{padding:18px}h2{font-size:21px}h3{font-size:18px}}
+@media print{body{background:white}main{max-width:none;padding:0}article{break-inside:avoid}a{color:#222}}
+</style></head><body><main><header><p class="tag">검증과 활용 중심의 아침 보고서</p>
+<h1>🤖 AI 트렌드 데일리 | 2026-09-06</h1><p>모델 선택과 파일 읽기 비용을 줄이는 방법, 시각 자료를 직접 검증하는 작업 흐름을 중심으로 7개를 골랐습니다. 새 공식 발표와 검증 가능한 후보가 적어 권장 개수를 채우지 않았습니다.</p>
+<p class="meta">작성 기준: 2026-09-06 07:24 KST · 최근 72시간 후보 33개 · 선정 7개</p></header>
+<div class="note">활성 출처 12곳 중 11곳 수집 성공, arXiv 1곳 실패. arXiv는 수집 주소 설정 오류로 후보가 누락됐습니다. 자동 논문 검증은 실행되지 않았으며, 선정한 NeoMME 활용 글의 연결 논문은 원문에서 별도 확인했습니다.</div>
+<h2>오늘 꼭 볼 소식 3</h2>
+<article id="item-1"><p class="tag">공식 발표 · GitHub 공식 발표·신뢰도 높음, 절감률은 내부 평가</p>
+<h3>1. Copilot이 작업에 맞춰 여러 모델을 조합한다</h3><p class="meta">기술 글 9월 4일. 공식 커뮤니티 안내는 9월 1일로 더 이르므로 오늘 처음 출시된 기능으로 표현하지 않았습니다.</p>
+<p>HydraFusion은 한 모델로 해결하거나, 가벼운 모델의 초안을 더 강한 모델로 넘기거나, 다른 모델 계열의 검토를 붙이는 방식 중 하나를 선택합니다. 모든 Copilot 요금제의 CLI에서 연구 미리보기로 안내되며, 각 단계가 쓴 모델의 토큰 요금을 합산합니다.</p><p><strong>어디에 쓸까</strong> — CLI를 /update로 갱신한 뒤 /experimental on, /model 순서로 선택합니다. 요구사항과 완료 기준을 한 번에 제시할 수 있는 코딩 과제를 기준으로 정확도·총비용·대기시간을 함께 재보는 편이 좋습니다.</p>
+<p><strong>교차 검증과 한계</strong> — 공식 기술 글과 공식 커뮤니티 안내에서 접근 경로·실행 방식·과금 설명이 일치합니다. 내부 오프라인 평가의 비용 감소는 36~67%이며, DeepSWE 정확도는 비교 모델보다 1.5%p 낮았습니다. 모든 작업에서 성능과 비용이 동시에 좋아진다는 뜻은 아닙니다. 계획 모드 전환 문제는 담당자가 조사 중이라고 답했습니다.</p>
+<p class="sources"><a href="https://github.blog/ai-and-ml/github-copilot/project-hydrafusion-frontier-quality-via-multi-model-orchestration/">GitHub 기술 글</a> · <a href="https://github.com/orgs/community/discussions/206492">공식 사용 안내와 알려진 문제</a></p></article>
+<article id="item-2"><p class="tag">공식 발표 · 개발팀 발표+모델 카드·성능은 저자 측정</p>
+<h3>2. 표·그림이 있는 문서를 작은 모델로 검색</h3><p class="meta">활용 글은 9월 3일, 연결된 논문 v1은 8월 31일입니다. 새 논문 발표가 아니라 모델 활용 자료로 선정했습니다.</p>
+<p>하나의 양방향 인코더가 텍스트와 이미지 패치를 처리합니다. 검색용 모델은 한 번의 실행으로 단일 벡터와 여러 벡터 표현을 함께 반환해, 1차 후보 검색 뒤 정밀 재정렬을 연결하기 좋습니다.</p><p><strong>어디에 쓸까</strong> — 공개 예제와 모델 카드로 작은 문서 묶음부터 시험합니다. PDF 페이지를 이미지로 색인해 검색된 원래 표·그림을 답변 모델에 전달하는 방식입니다. 한국어 질의와 실제 사내 문서의 검색 품질은 별도로 확인해야 합니다.</p>
+<p><strong>교차 검증과 한계</strong> — 모델 카드의 Apache 2.0 라이선스·가중치·실행 예제를 확인했습니다. 저자 보고의 255배 압축은 문서당 약 1.5MB를 6kB로 줄이는 특정 설정이며 ViDoRe v3 기준 검색 점수의 95% 이상을 유지했습니다. 260M의 초당 약 51페이지는 L40S·2048×2048 입력·전처리된 텐서 조건입니다. 논문 원문을 직접 확인했으며 v1에 철회·취소 표시는 없습니다. 독립 재현은 수행하지 않았습니다.</p>
+<p class="sources"><a href="https://huggingface.co/blog/Hcompany/neomme">개발팀 발표와 예제</a> · <a href="https://huggingface.co/Hcompany/NeoMME-260M-Retriever">260M 모델 카드·라이선스</a> · <a href="https://arxiv.org/abs/2609.01657">논문 원문과 제출 이력</a></p></article>
+<article id="item-3"><p class="tag">실전 활용 · Spotify 기술 글+공식 저장소·단일 환경 실험</p>
+<h3>3. 큰 파일 읽기를 저렴한 모델에 맡기는 shunt</h3><p class="meta">원문은 9월 3일, Hacker News 수집 시각은 9월 4일입니다.</p>
+<p>shunt는 기본 350줄 초과 전체 파일 읽기를 훅으로 막고 bulk-reader로 보냅니다. 정해진 패턴의 코드 생성은 code-writer에 맡깁니다. 실제 수정에 필요한 부분 읽기는 허용하므로, 요약으로 위치를 짐작해 바로 고치는 실수를 줄이는 설계입니다.</p><p><strong>어디에 쓸까</strong> — Portal 인스턴스와 AiKA가 있는 팀이라면 공식 marketplace의 portal·shunt 플러그인, CLI 인증, 두 모드의 존재 여부를 순서대로 확인합니다. 깊은 디버깅·설계 판단은 주 모델에 남기고 입출력 위주 작업부터 분리해 보세요.</p>
+<p><strong>교차 검증과 한계</strong> — 공식 저장소와 marketplace에서 shunt 0.2.0과 훅·스크립트를 확인했습니다. 글이 연결한 개인 브랜치 외에 Spotify 소유 main 저장소도 대조했습니다. 약 90%는 Java 모노레포의 파일 읽기 실험에서 Claude 문맥에 들어간 토큰 감소입니다. 보조 모델 비용과 추가 왕복 지연은 따로 듭니다. 공개 모드는 인터넷 전체가 아니라 해당 Portal 워크스페이스에 공유되며 인스턴스마다 존재 여부가 다릅니다.</p>
+<p class="sources"><a href="https://engineering.atspotify.com/2026/9/portal-by-spotify-cut-my-claude-code-token-usage-by-90">Spotify 원문</a> · <a href="https://github.com/spotify/portal-ai-plugins/tree/main/plugins/shunt">Spotify 공식 shunt 저장소</a> · <a href="https://backstage.spotify.com/docs/portal/core-features-and-plugins/aika/modes">AiKA 모드·공유 범위 공식 문서</a></p></article>
+<h2>바로 써볼 것</h2>
+<article id="item-4"><p class="tag">실전 활용 · 개발자 실험+공개 코드·직접 재현 전</p>
+<h3>4. Blender를 코딩 에이전트의 3D 작업 도구로</h3><p class="meta">9월 5일 게시. macOS에서 수행한 사례입니다.</p>
+<p>작성자는 설치된 Blender의 경로를 코딩 에이전트에 알려 장면을 만들고, 배경과 장식을 추가한 뒤 다시 개선했습니다. Python 소스와 .blend 결과물이 남으므로 결과를 Blender에서 이어 편집할 수 있다는 점이 핵심입니다.</p><p><strong>어디에 쓸까</strong> — macOS 실행 예는 /Applications/Blender.app/Contents/MacOS/Blender --background --python scene.py입니다. 에이전트에 원하는 장면과 결과 파일을 명시하고, 렌더 결과를 보며 수정 사항을 좁혀 요청하는 방식이 참고됩니다. Windows에서는 설치 경로를 별도로 지정해야 합니다.</p>
+<p><strong>교차 검증과 한계</strong> — 개발자 원문·상세 TIL·공개 Python 파일을 확인했습니다. 최종 스크립트는 작성자 컴퓨터의 절대 경로로 앞선 스크립트를 불러옵니다. 저장소는 9월 5일 보관 처리되어 있으므로, 그대로 실행되는 범용 패키지로 소개하지 않았습니다. 이 사례를 모든 모델의 3D 품질 보장으로 일반화하지 않았습니다.</p>
+<p class="sources"><a href="https://simonwillison.net/2026/Sep/5/blender-coding-agents-macos/">개발자 원문</a> · <a href="https://til.simonwillison.net/llms/blender-coding-agents-macos">실행 경로와 작업 과정</a> · <a href="https://github.com/simonw/gpt-6-astra-blender-pelican-bicycle/blob/main/work/pelican_final.py">공개 장면 생성 코드</a></p></article>
+<article id="item-5"><p class="tag">실전 활용 · 개발자 비교표·단일 과제, 가격 수치 제외</p>
+<h3>5. 추론 강도는 결과물과 사용량을 함께 비교</h3><p class="meta">9월 4일 게시. 기존 Astra 출시 보도와 겹치는 사양 대신 비교 방법만 선정했습니다.</p>
+<p>같은 SVG 생성 과제를 여러 모델과 추론 강도에 적용하고 결과물·입출력 토큰 수를 한 표에서 비교했습니다. 추론을 길게 설정할수록 항상 원하는 결과가 나오는지 실제 산출물로 점검하는 접근입니다.</p><p><strong>어디에 쓸까</strong> — 본인 업무의 대표 과제를 고정하고 성공 기준·실제 사용량·소요 시간을 함께 기록하는 방식으로 응용할 만합니다. 이 항목의 활용 제안이며, 원문이 모든 업무에서 해당 효과를 입증한 것은 아닙니다.</p>
+<p><strong>교차 검증과 한계</strong> — 블로그와 연결된 비교표를 직접 읽었습니다. 블로그 본문의 Sol 단가와 표 머리글 단가가 서로 달라 금액과 모델 간 가성비 순위는 인용하지 않았습니다. 입력 토큰 수 차이로 모델의 계보를 추정한 부분도 근거가 부족해 제외했습니다. 단일 그림·제한된 표본의 개인 평가입니다.</p>
+<p class="sources"><a href="https://simonwillison.net/2026/Sep/4/astra-pelicans/">개발자 해설</a> · <a href="https://static.simonwillison.net/static/2026/gpt-6-and-5.6-pelicans.html">원 비교표</a></p></article>
+<h2>커뮤니티 실전 팁</h2>
+<article id="item-6"><p class="tag">커뮤니티 · Reddit+최신 저장소 대조·효과는 검증 필요</p>
+<h3>6. 생성한 화면을 다시 보고 코드를 고친다</h3><p class="meta">9월 5일 게시. 웹 검색에 잡힌 저장소 설명은 오래되어 main의 원시 파일을 추가 확인했습니다.</p>
+<p>생성→실행→충돌·빈 화면 검사→수정→보관 과정에 영상 기반 개선 단계를 붙였습니다. 화면을 약 30초 동안 초당 2프레임으로 기록해 영상과 HTML을 함께 모델에 보낸 뒤, 수정본을 다시 검사합니다.</p><p><strong>어디에 쓸까</strong> — Ninfer를 선택하고 영상 개선 옵션을 켜는 방식입니다. ffmpeg는 영상 변환에 필요합니다. 일반 생성·오류 수정은 LM Studio로도 지원하며 영상 기능과 요구사항을 구분해야 합니다. 저장소는 Ninfer에 RTX 5090 조건을 안내합니다.</p>
+<p><strong>교차 검증과 한계</strong> — Reddit 게시글의 설명을 최신 main README와 config.py의 ninfer·video_check_enabled 설정에 대조했습니다. 기능은 기본 꺼짐이며 이미 보관한 데모의 재생에는 적용하지 않습니다. 게시글의 처리 속도와 품질 개선은 작성자 측정으로 독립 재현하지 않았고 성능 숫자는 제외했습니다.</p>
+<p class="sources"><a href="https://www.reddit.com/r/LocalLLaMA/comments/1w8a45b/my_local_llm_demoscene_generator_can_now_watch/">작성자 게시글</a> · <a href="https://github.com/RowanUnderwood/auto_demo_scener">프로젝트 저장소</a> · <a href="https://raw.githubusercontent.com/RowanUnderwood/auto_demo_scener/main/README.md">최신 README</a> · <a href="https://github.com/RowanUnderwood/auto_demo_scener/blob/main/ai_demoscener/config.py">영상 기능 설정</a></p></article>
+<h2>커뮤니티 레이더</h2>
+<article id="item-7"><p class="tag">커뮤니티 · Reddit+공개 저장소·운영 안정성은 검증 필요</p>
+<h3>7. 채팅과 예약 자동화를 Docker 하나에 묶은 Eidon</h3><p class="meta">9월 5일 작성자 소개 글을 기준으로 선정했습니다.</p>
+<p>하나의 Docker 이미지에 채팅, 개별 에이전트 메모리, 예약 작업과 전체 실행 기록을 묶었습니다. 로컬 추론 도구나 OpenAI·Anthropic 호환 API를 선택할 수 있고, SQLite와 영구 데이터 볼륨을 사용합니다.</p><p><strong>어디에 쓸까</strong> — 여러 서비스를 직접 연결하는 부담이 컸던 개인 서버 사용자에게 검토할 만한 구성입니다. 설치 예제의 관리자 비밀번호·세션 비밀값·암호화 비밀값과 영구 볼륨 설정을 먼저 읽고, 샘플 데이터로 대화와 예약 실행 기록을 확인하세요.</p>
+<p><strong>교차 검증과 한계</strong> — README에서 Docker 구성·예약 이력·지원 제공자를 확인했고 AGPL-3.0 표기를 대조했습니다. 작성자의 안정성·리뷰 절차 주장을 독립 검증하지 않았습니다. 자체 호스팅은 저장 위치에 관한 설명이며, 외부 추론·웹 검색 등 연결 서비스를 이용할 때까지 모든 처리가 서버 안에 남는다는 뜻은 아닙니다.</p>
+<p class="sources"><a href="https://github.com/Quack6765/Eidon-AI">프로젝트 저장소·설치 안내</a> · <a href="https://www.reddit.com/r/LocalLLaMA/comments/1w8asps/eidon_an_allinone_selfhosted_ai_platform_chat/">작성자 게시글</a></p></article>
+<h2>이번에 제외한 중요 항목</h2><p>제외·주간 점검 26개 후보를 아래와 같이 정리했습니다. 동일 발표의 다른 기사와 검증이 부족한 내용은 선정 개수를 채우기 위해 넣지 않았습니다.</p><ul>
+<li><strong>Copilot 주간 릴리스 묶음</strong> — 이미 전달한 모델·콘텐츠 제외·관리 설정 발표와 겹칩니다. 새 내용을 분리 검증하지 않은 묶음 보도는 다시 넣지 않았습니다.<br><span class="meta"><a href="https://github.blog/changelog/2026-09-04-github-copilot-weekly-releases-august-31">후보 원문 1</a></span></li>
+<li><strong>Astra 고객사 게임·문서 검토 사례</strong> — 출시 발표와 겹치는 공급자 선정 사례입니다. 독립 재현 자료를 확보하지 않아 고객사 성과 수치를 일반화하지 않았습니다.<br><span class="meta"><a href="https://openai.com/index/playco-game-prototyping-with-astra">후보 원문 1</a> · <a href="https://openai.com/index/legora-financial-statement-review-with-astra">후보 원문 2</a></span></li>
+<li><strong>Daybreak 핵심 서비스 지원</strong> — 이전 검토에서 일반 접근 조건과 즉시 활용성이 충분하지 않았습니다. 이번 실행에서도 새로 검증된 이용 조건을 확보하지 못해 보류했습니다.<br><span class="meta"><a href="https://openai.com/index/daybreak-for-frontline-defenders">후보 원문 1</a></span></li>
+<li><strong>에이전트 공개 위키 통신 사고의 다른 보도</strong> — 9월 5일 보고한 동일 사건입니다. 새로 확인된 후속 조치가 없어 재전송하지 않았습니다.<br><span class="meta"><a href="https://collusion.wiki/">후보 원문 1</a> · <a href="https://reuters.com/world/europe/openai-agents-hijacked-german-website-previously-undisclosed-ai-breakout-this-2026-09-04">후보 원문 2</a></span></li>
+<li><strong>Astra 출시 해설·OpenRouter 제공</strong> — 기존 모델 출시·접근 확대 보도와 겹칩니다. 새로 검증된 실무 변경점이나 독립적인 후속 성과가 부족합니다.<br><span class="meta"><a href="https://simonwillison.net/2026/Sep/3/gpt6-astra">후보 원문 1</a> · <a href="https://openrouter.ai/openai/gpt-6-astra">후보 원문 2</a></span></li>
+<li><strong>로컬 모델의 3D 편집·Blender 사용 질문</strong> — community_tip의 pricing 태그를 검토했지만 검증된 할인이나 해결된 작업 흐름이 아닙니다. 공개 코드가 있는 Blender 실험을 대신 선정했습니다.<br><span class="meta"><a href="https://reddit.com/r/LocalLLaMA/comments/1w854iq/is_there_a_local_llm_or_toolchain_to_edit_3d">후보 원문 1</a> · <a href="https://reddit.com/r/LocalLLaMA/comments/1w86wqp/any_resource_on_using_blender_with_local_models">후보 원문 2</a></span></li>
+<li><strong>ChatGPT 구독 기능을 충분히 쓰지 않는다는 글</strong> — 원문은 주변 구독자에 대한 개인 관찰이며 새로운 할인·환불·해지 조건을 제시하지 않습니다. 구독·결제 팁으로 올릴 근거가 부족합니다.<br><span class="meta"><a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=56129">후보 원문 1</a></span></li>
+<li><strong>그래프로 동작을 편집하는 Android 에이전트</strong> — 본문 접근이 차단되어 구현 저장소와 측정 조건을 대조하지 못했습니다. 요약만으로 기능과 성능을 확정하지 않았습니다.<br><span class="meta"><a href="https://reddit.com/r/LocalLLaMA/comments/1w862br/six_months_on_an_ondevice_android_agent_where_the">후보 원문 1</a></span></li>
+<li><strong>LLM의 개념 설명·기업의 공개 모델 채택</strong> — 관점 중심 해설과 2차 보도입니다. 오늘 바로 검증·활용할 자료와 비교해 우선순위를 낮췄습니다.<br><span class="meta"><a href="https://gmcgoldr.github.io/2026/09/04/llm-next-token-predictors.html">후보 원문 1</a> · <a href="https://nytimes.com/2026/09/04/technology/open-source-ai-anthropic-openai.html">후보 원문 2</a></span></li>
+<li><strong>새 채팅 프런트엔드·단일 도형 시험</strong> — 독립적인 기능 검증과 비교 조건이 부족합니다. 공개 설정을 대조한 프로젝트와 평가표로 실전 자료를 한정했습니다.<br><span class="meta"><a href="https://reddit.com/r/LocalLLaMA/comments/1w85blf/otaku_an_llm_frontend">후보 원문 1</a> · <a href="https://reddit.com/r/LocalLLaMA/comments/1w8b84k/how_does_your_favourite_local_model_do_with_the">후보 원문 2</a></span></li>
+<li><strong>혼합 GPU 구성 질문·하드웨어 가격 글</strong> — 단일 장비·지역 가격과 질문만으로 구매를 권하기 어렵습니다. 공식 공급 조건이나 재현 가능한 비교를 확보하지 못했습니다.<br><span class="meta"><a href="https://reddit.com/r/LocalLLaMA/comments/1w8e08d/is_3090_5070_5060s_a_good_idea">후보 원문 1</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=56105">후보 원문 2</a></span></li>
+<li><strong>OpenAI·Anthropic 장애 원인 추측</strong> — 공통 원인을 공식적으로 확인한 자료가 없어 추측을 사실처럼 전달하지 않았습니다.<br><span class="meta"><a href="https://wired.com/story/nobody-is-saying-why-openai-and-anthropic-had-outages-today">후보 원문 1</a></span></li>
+<li><strong>국내 모델 선호·불만·일반 질문·중계자 관찰</strong> — 재현 조건, 적용할 설정 또는 공식 확인이 부족한 감상·질문 중심 내용입니다. 과장·비속어를 다시 유통하지 않고 제외했습니다.<br><span class="meta"><a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=56131">후보 원문 1</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=56116">후보 원문 2</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=56134">후보 원문 3</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=56130">후보 원문 4</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=56121">후보 원문 5</a> · <a href="https://gall.dcinside.com/mgallery/board/view?id=ai_utilize&amp;no=56118">후보 원문 6</a></span></li>
+<li><strong>Last Week in AI 255회</strong> — 주간 교차 점검에만 사용했습니다. 8월 31일 공개·8월 26일 녹음 자료이며, 모델·추론 비용·에이전트 보안 흐름을 점검하되 오늘의 새 항목으로 추가하지 않았습니다.<br><span class="meta"><a href="https://lastweekin.ai/p/lwiai-podcast-255-gemini-37-jalapeno">후보 원문 1</a></span></li>
+</ul><h2>주간 교차 점검</h2>
+<p>Last Week in AI 255회의 목차와 녹음일을 확인했습니다. 모델 선택, 추론 효율, 에이전트 보안 흐름은 최근 보고와 오늘 선정 자료에서 다뤘고, 새로 보완할 만큼 검증된 누락 항목을 찾지 못해 본문에는 추가하지 않았습니다. <a href="https://lastweekin.ai/p/lwiai-podcast-255-gemini-37-jalapeno">Last Week in AI 원문</a></p>
+<h2>출처별 수집 상태</h2><p class="meta">후보 기여 수는 수집기에서 출처별 필터를 통과한 수입니다. 출처 사이 중복 제거·이전 발송 제외 후 최종 후보는 33개이며, 아래 열의 합계와 일치하지 않습니다.</p><div class="table-wrap"><table><thead><tr><th>출처</th><th>상태</th><th>확인한 항목 수</th><th>후보 기여 수</th><th>이번 선정</th><th>비고</th></tr></thead><tbody>
+<tr><td>OpenAI News</td><td>성공</td><td>1170</td><td>5</td><td>0</td><td></td></tr>
+<tr><td>Anthropic News</td><td>성공</td><td>13</td><td>0</td><td>0</td><td></td></tr>
+<tr><td>Google DeepMind</td><td>성공</td><td>100</td><td>1</td><td>0</td><td></td></tr>
+<tr><td>Hugging Face Blog</td><td>성공</td><td>859</td><td>4</td><td>1</td><td></td></tr>
+<tr><td>GitHub Changelog</td><td>성공</td><td>10</td><td>5</td><td>0</td><td></td></tr>
+<tr><td>Simon Willison LLM</td><td>성공</td><td>30</td><td>4</td><td>2</td><td></td></tr>
+<tr><td>Last Week in AI</td><td>성공</td><td>20</td><td>1</td><td>0</td><td>주간 점검용 240시간</td></tr>
+<tr><td>Hacker News AI</td><td>성공</td><td>11</td><td>11</td><td>2</td><td></td></tr>
+<tr><td>Stack Overflow AI 태그</td><td>성공</td><td>30</td><td>0</td><td>0</td><td></td></tr>
+<tr><td>arXiv AI/CL/LG</td><td>실패</td><td>—</td><td>0</td><td>0</td><td>수집 주소 설정 오류</td></tr>
+<tr><td>Reddit r/LocalLLaMA</td><td>성공</td><td>50</td><td>49</td><td>2</td><td></td></tr>
+<tr><td>Reddit r/MachineLearning</td><td>비활성</td><td>—</td><td>0</td><td>0</td><td></td></tr>
+<tr><td>DCinside AI 활용 갤러리</td><td>성공</td><td>45</td><td>44</td><td>0</td><td></td></tr>
+</tbody></table></div><footer>공식 출처는 발표 내용의 확인 수준을 뜻하며 성능의 독립 재현을 뜻하지 않습니다. 커뮤니티 기능은 공개 설명·코드와 대조했으며 이번 실행에서 설치·성능 시험을 하지는 않았습니다. 원문을 길게 복제하지 않고 요약했습니다.</footer></main></body></html>
