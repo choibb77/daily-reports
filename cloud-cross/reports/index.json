@@ -2,11 +2,25 @@
   "reports": [
     {
       "date": "2026-12-15",
-      "generated_at": "2026-12-15T10:02+09:00",
+      "generated_at": "2026-12-15T10:17+09:00",
       "events": 2,
       "imminent": 0,
-      "up": 4,
-      "down": 3
+      "up": 5,
+      "down": 3,
+      "signals": [
+        {
+          "name": "에스피지",
+          "group": "코스닥",
+          "label": "구름대 위로 돌파",
+          "kind": "event"
+        },
+        {
+          "name": "Tesla, Inc.",
+          "group": "미국",
+          "label": "위에서 구름대로 재진입",
+          "kind": "event"
+        }
+      ]
     }
   ]
 }
