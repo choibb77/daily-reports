@@ -1,6 +1,58 @@
 {
   "reports": [
     {
+      "date": "2026-12-17",
+      "generated_at": "2026-12-17T08:00+09:00",
+      "events": 3,
+      "imminent": 4,
+      "up": 3,
+      "down": 2,
+      "signals": [
+        {
+          "name": "웹케시",
+          "group": "코스닥",
+          "label": "아래에서 구름대 진입 임박",
+          "kind": "imminent"
+        },
+        {
+          "name": "PS일렉트로닉스",
+          "group": "코스닥",
+          "label": "아래에서 구름대 진입 임박",
+          "kind": "imminent"
+        },
+        {
+          "name": "마크로젠",
+          "group": "코스닥",
+          "label": "구름대 위로 돌파",
+          "kind": "event"
+        },
+        {
+          "name": "Apple Inc.",
+          "group": "미국",
+          "label": "위에서 구름대로 재진입 임박",
+          "kind": "imminent"
+        },
+        {
+          "name": "Broadcom Inc.",
+          "group": "미국",
+          "label": "아래에서 구름대 진입",
+          "kind": "event"
+        },
+        {
+          "name": "Amazon.com, Inc.",
+          "group": "미국",
+          "label": "위에서 구름대로 재진입 임박",
+          "kind": "imminent"
+        },
+        {
+          "name": "KODEX CD금리액티브(합성)",
+          "group": "한국 ETF",
+          "label": "아래에서 구름대 진입",
+          "kind": "event"
+        }
+      ]
+    },
+    {
       "date": "2026-12-16",
       "generated_at": "2026-12-16T08:00+09:00",
       "events": 1,
