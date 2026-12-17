@@ -1,6 +1,40 @@
 {
   "reports": [
     {
+      "date": "2026-12-18",
+      "generated_at": "2026-12-18T08:00+09:00",
+      "events": 0,
+      "imminent": 4,
+      "up": 3,
+      "down": 1,
+      "signals": [
+        {
+          "name": "Apple Inc.",
+          "group": "미국",
+          "label": "위에서 구름대로 재진입 임박",
+          "kind": "imminent"
+        },
+        {
+          "name": "Broadcom Inc.",
+          "group": "미국",
+          "label": "구름대 위로 돌파 임박",
+          "kind": "imminent"
+        },
+        {
+          "name": "Amazon.com, Inc.",
+          "group": "미국",
+          "label": "위에서 구름대로 재진입 임박",
+          "kind": "imminent"
+        },
+        {
+          "name": "Meta Platforms, Inc.",
+          "group": "미국",
+          "label": "아래에서 구름대 진입 임박",
+          "kind": "imminent"
+        }
+      ]
+    },
+    {
       "date": "2026-12-17",
       "generated_at": "2026-12-17T08:00+09:00",
       "events": 3,
