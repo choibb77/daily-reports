@@ -1,6 +1,40 @@
 {
   "reports": [
     {
+      "date": "2026-12-25",
+      "generated_at": "2026-12-25T08:00+09:00",
+      "events": 3,
+      "imminent": 1,
+      "up": 16,
+      "down": 4,
+      "signals": [
+        {
+          "name": "현대차",
+          "group": "코스피",
+          "label": "아래에서 구름대 진입",
+          "kind": "event"
+        },
+        {
+          "name": "삼성전기",
+          "group": "코스피",
+          "label": "아래에서 구름대 진입 임박",
+          "kind": "imminent"
+        },
+        {
+          "name": "현대모비스",
+          "group": "코스피",
+          "label": "구름대 위로 돌파",
+          "kind": "event"
+        },
+        {
+          "name": "KODEX 인버스",
+          "group": "한국 ETF",
+          "label": "위에서 구름대로 재진입",
+          "kind": "event"
+        }
+      ]
+    },
+    {
       "date": "2026-12-24",
       "generated_at": "2026-12-24T08:00+09:00",
       "events": 2,
