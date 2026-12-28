@@ -1,6 +1,52 @@
 {
   "reports": [
     {
+      "date": "2026-12-29",
+      "generated_at": "2026-12-29T08:00+09:00",
+      "events": 1,
+      "imminent": 5,
+      "up": 11,
+      "down": 6,
+      "signals": [
+        {
+          "name": "OCI홀딩스",
+          "group": "코스피",
+          "label": "아래에서 구름대 진입 임박",
+          "kind": "imminent"
+        },
+        {
+          "name": "HL만도",
+          "group": "코스피",
+          "label": "구름대 위로 돌파 임박",
+          "kind": "imminent"
+        },
+        {
+          "name": "삼미금속",
+          "group": "코스닥",
+          "label": "아래에서 구름대 진입",
+          "kind": "event"
+        },
+        {
+          "name": "Meta Platforms, Inc.",
+          "group": "미국",
+          "label": "구름대 위로 돌파 임박",
+          "kind": "imminent"
+        },
+        {
+          "name": "KODEX 코스닥150레버리지",
+          "group": "한국 ETF",
+          "label": "아래에서 구름대 진입 임박",
+          "kind": "imminent"
+        },
+        {
+          "name": "iShares National Muni Bond ETF",
+          "group": "미국 ETF",
+          "label": "구름대 아래로 이탈 임박",
+          "kind": "imminent"
+        }
+      ]
+    },
+    {
       "date": "2026-12-28",
       "generated_at": "2026-12-28T08:00+09:00",
       "events": 3,
