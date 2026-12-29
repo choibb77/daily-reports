@@ -1,6 +1,28 @@
 {
   "reports": [
     {
+      "date": "2026-12-30",
+      "generated_at": "2026-12-30T08:00+09:00",
+      "events": 0,
+      "imminent": 2,
+      "up": 16,
+      "down": 5,
+      "signals": [
+        {
+          "name": "Apple Inc.",
+          "group": "미국",
+          "label": "구름대 아래로 이탈 임박",
+          "kind": "imminent"
+        },
+        {
+          "name": "Meta Platforms, Inc.",
+          "group": "미국",
+          "label": "구름대 위로 돌파 임박",
+          "kind": "imminent"
+        }
+      ]
+    },
+    {
       "date": "2026-12-29",
       "generated_at": "2026-12-29T08:00+09:00",
       "events": 1,
