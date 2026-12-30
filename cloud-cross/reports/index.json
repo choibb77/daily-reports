@@ -1,6 +1,94 @@
 {
   "reports": [
     {
+      "date": "2026-12-31",
+      "generated_at": "2026-12-31T08:00+09:00",
+      "events": 5,
+      "imminent": 8,
+      "up": 10,
+      "down": 4,
+      "signals": [
+        {
+          "name": "삼성SDI",
+          "group": "코스피",
+          "label": "아래에서 구름대 진입 임박",
+          "kind": "imminent"
+        },
+        {
+          "name": "삼성바이오로직스",
+          "group": "코스피",
+          "label": "구름대 위로 돌파",
+          "kind": "event"
+        },
+        {
+          "name": "Micron Technology, Inc.",
+          "group": "미국",
+          "label": "아래에서 구름대 진입",
+          "kind": "event"
+        },
+        {
+          "name": "Space Exploration Technologies",
+          "group": "미국",
+          "label": "구름대 위로 돌파 임박",
+          "kind": "imminent"
+        },
+        {
+          "name": "Apple Inc.",
+          "group": "미국",
+          "label": "구름대 아래로 이탈 임박",
+          "kind": "imminent"
+        },
+        {
+          "name": "Meta Platforms, Inc.",
+          "group": "미국",
+          "label": "구름대 위로 돌파",
+          "kind": "event"
+        },
+        {
+          "name": "KODEX 코스닥150레버리지",
+          "group": "한국 ETF",
+          "label": "아래에서 구름대 진입",
+          "kind": "event"
+        },
+        {
+          "name": "TIGER 200",
+          "group": "한국 ETF",
+          "label": "아래에서 구름대 진입 임박",
+          "kind": "imminent"
+        },
+        {
+          "name": "KODEX 200선물인버스2X",
+          "group": "한국 ETF",
+          "label": "구름대 아래로 이탈 임박",
+          "kind": "imminent"
+        },
+        {
+          "name": "State Street SPDR S&P 500 ETF T",
+          "group": "미국 ETF",
+          "label": "아래에서 구름대 진입 임박",
+          "kind": "imminent"
+        },
+        {
+          "name": "Invesco QQQ Trust, Series 1",
+          "group": "미국 ETF",
+          "label": "아래에서 구름대 진입",
+          "kind": "event"
+        },
+        {
+          "name": "Vanguard S&P 500 ETF",
+          "group": "미국 ETF",
+          "label": "아래에서 구름대 진입 임박",
+          "kind": "imminent"
+        },
+        {
+          "name": "iShares Core S&P 500 ETF",
+          "group": "미국 ETF",
+          "label": "아래에서 구름대 진입 임박",
+          "kind": "imminent"
+        }
+      ]
+    },
+    {
       "date": "2026-12-30",
       "generated_at": "2026-12-30T08:00+09:00",
       "events": 0,
